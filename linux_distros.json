@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-11-15T04:41:35Z",
+  "updated_utc": "2026-11-22T04:56:06Z",
   "source_repo": "https://github.com/tekdt/sezoybin",
   "note": "Data file for the SEZOY 'Linux Distro' download tab. SEZOY downloads urls[0] first and falls through to the next URL on failure. Run update_linux_distros.py to refresh automatically.",
   "distros": [
@@ -83,6 +83,15 @@
           "name": "Netinst (small net installer)",
           "versions": [
             {
+              "version": "13.8.0",
+              "arch": "amd64",
+              "iso": "debian-13.8.0-amd64-netinst.iso",
+              "urls": [
+                "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+              ],
+              "sha256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e"
+            },
+            {
               "version": "13.7.0",
               "arch": "amd64",
               "iso": "debian-13.7.0-amd64-netinst.iso",
@@ -99,6 +108,15 @@
           "id": "dvd",
           "name": "DVD (full offline set, disc 1)",
           "versions": [
+            {
+              "version": "13.8.0",
+              "arch": "amd64",
+              "iso": "debian-13.8.0-amd64-DVD-1.iso",
+              "urls": [
+                "https://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso"
+              ],
+              "sha256": "971a58f2dc7468bbefda667074d18703f7437e92ac375e5f2047d2fbed1c41a0"
+            },
             {
               "version": "13.7.0",
               "arch": "amd64",
@@ -592,6 +610,15 @@
           "name": "DVD snapshot",
           "versions": [
             {
+              "version": "20261120",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261120-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261120-Media.iso"
+              ],
+              "sha256": "d60d111e1ee2bdfe2501e6bf50167e1e49293c31a69a52ef37ffa75aa2eb1e55"
+            },
+            {
               "version": "20261111",
               "arch": "x86_64",
               "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso",
@@ -608,15 +635,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261105-Media.iso"
               ],
               "sha256": "eb1af503bf8984a0b7af754ff226e5041bfd674a2efea0e9bd95f74ba2d8522f"
-            },
-            {
-              "version": "20261030",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261030-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261030-Media.iso"
-              ],
-              "sha256": "a7f415f245216c5af589eb1ba5c9d1d783a6adb49d892c3e5369d47de6caf175"
             }
           ]
         },
@@ -624,6 +642,15 @@
           "id": "net",
           "name": "Net installer snapshot",
           "versions": [
+            {
+              "version": "20261120",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261120-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261120-Media.iso"
+              ],
+              "sha256": "ca5e54b8ce35f110f5309623d076ee5c4e8013f8d59d26e50d6e87baf384eed0"
+            },
             {
               "version": "20261111",
               "arch": "x86_64",
@@ -641,15 +668,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261106-Media.iso"
               ],
               "sha256": "5fda9f4070ae0d692db693b5ee359d995419b57066263daddf417251357ab134"
-            },
-            {
-              "version": "20261030",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261030-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261030-Media.iso"
-              ],
-              "sha256": "5bc739c3f2641c3ed66b64ebcdf360075673eddcab7fe71ebfdac0f84caaf3a9"
             }
           ]
         }
@@ -1089,6 +1107,15 @@
           "name": "Dr460nized (KDE gaming)",
           "versions": [
             {
+              "version": "261122",
+              "arch": "x86_64",
+              "iso": "garuda-dr460nized-linux-garuda-261122.iso",
+              "urls": [
+                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261122/garuda-dr460nized-linux-garuda-261122.iso"
+              ],
+              "sha256": "900b563e3782b7c5886d4166759731398a2ed37203afcb13b4acab5ce1b4771e"
+            },
+            {
               "version": "261111",
               "arch": "x86_64",
               "iso": "garuda-dr460nized-linux-garuda-261111.iso",
@@ -1096,15 +1123,6 @@
                 "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261111/garuda-dr460nized-linux-garuda-261111.iso"
               ],
               "sha256": "b6b514d4ed4a77e02abf18e46a8a3e0450a08933cfef2d28b17d885330bb8976"
-            },
-            {
-              "version": "261108",
-              "arch": "x86_64",
-              "iso": "garuda-dr460nized-linux-garuda-261108.iso",
-              "urls": [
-                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261108/garuda-dr460nized-linux-garuda-261108.iso"
-              ],
-              "sha256": "ce7b4db2976af94798ff8da90ca53e7bdb8ce98f0e6996de27a96cb7efdaa962"
             }
           ]
         },
@@ -1419,6 +1437,16 @@
           "name": "Boot (net installer)",
           "versions": [
             {
+              "version": "9.9",
+              "arch": "amd64",
+              "iso": "AlmaLinux-9.9-x86_64-boot.iso",
+              "urls": [
+                "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+              ],
+              "sha256": "b42da86274caabc56294ab9bc37d1bb8b2298fcf4304dca40c21d4cfb938f651",
+              "size": 1596456960
+            },
+            {
               "version": "9.8",
               "arch": "amd64",
               "iso": "AlmaLinux-9.8-x86_64-boot.iso",
@@ -1427,6 +1455,16 @@
               ],
               "sha256": "445f99e24399bbe98aab86111d60751c142eda049d2444fd76da5eb03472e4ab",
               "size": 1519271936
+            },
+            {
+              "version": "10.3",
+              "arch": "amd64",
+              "iso": "AlmaLinux-10.3-x86_64-boot.iso",
+              "urls": [
+                "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+              ],
+              "sha256": "d842df0dca98a3bf79c84cfcce49505ba7a7f56f03dcb02639b8377410154f4d",
+              "size": 953014272
             },
             {
               "version": "10.2",
@@ -1445,6 +1483,16 @@
           "name": "DVD (full)",
           "versions": [
             {
+              "version": "9.9",
+              "arch": "amd64",
+              "iso": "AlmaLinux-9.9-x86_64-dvd.iso",
+              "urls": [
+                "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+              ],
+              "sha256": "e591228288e323e1ca8939f07354d547419c384e3ec83ea5206c9cbe93a88478",
+              "size": 15895363584
+            },
+            {
               "version": "9.8",
               "arch": "amd64",
               "iso": "AlmaLinux-9.8-x86_64-dvd.iso",
@@ -1453,6 +1501,16 @@
               ],
               "sha256": "7a392bdc879afd159b30da39a356b7b26c1ddf618b01549164da9aadbc40d814",
               "size": 15151923200
+            },
+            {
+              "version": "10.3",
+              "arch": "amd64",
+              "iso": "AlmaLinux-10.3-x86_64-dvd.iso",
+              "urls": [
+                "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+              ],
+              "sha256": "f74ae9c4a8e7e3e70147534856ea276f71649d16c70b7d3ec80d0905a7b93982",
+              "size": 10824908800
             },
             {
               "version": "10.2",
@@ -1471,6 +1529,16 @@
           "name": "Minimal",
           "versions": [
             {
+              "version": "9.9",
+              "arch": "amd64",
+              "iso": "AlmaLinux-9.9-x86_64-minimal.iso",
+              "urls": [
+                "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+              ],
+              "sha256": "0a0929bd4bbad481fe30066278aa66534a1d7a219a39c0495f0d51f82511bfd5",
+              "size": 2985295872
+            },
+            {
               "version": "9.8",
               "arch": "amd64",
               "iso": "AlmaLinux-9.8-x86_64-minimal.iso",
@@ -1479,6 +1547,16 @@
               ],
               "sha256": "7762a4b45a66235726db145a573658964bf77bf7b9bc1c018afe86a4cf37cc2e",
               "size": 2838495232
+            },
+            {
+              "version": "10.3",
+              "arch": "amd64",
+              "iso": "AlmaLinux-10.3-x86_64-minimal.iso",
+              "urls": [
+                "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+              ],
+              "sha256": "3fa350594c8b3d8200b5bb4c7bda23a8e05607ea482a06f9cc862f6f477c4965",
+              "size": 1567490048
             },
             {
               "version": "10.2",
@@ -1805,6 +1883,16 @@
           "name": "Boot (net installer)",
           "versions": [
             {
+              "version": "9.9",
+              "arch": "amd64",
+              "iso": "Rocky-9.9-x86_64-boot.iso",
+              "urls": [
+                "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+              ],
+              "sha256": "2fda244142dcf746dcbfb476acd66f3ca757081edfa560f907c125142c47617c",
+              "size": 1563197440
+            },
+            {
               "version": "9.8",
               "arch": "amd64",
               "iso": "Rocky-9.8-x86_64-boot.iso",
@@ -1813,6 +1901,16 @@
               ],
               "sha256": "d6eeefdc8437c593d41a3150fcca4a734c55642ed472eecdda99720bb1370881",
               "size": 1480048640
+            },
+            {
+              "version": "10.3",
+              "arch": "amd64",
+              "iso": "Rocky-10.3-x86_64-boot.iso",
+              "urls": [
+                "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+              ],
+              "sha256": "3018fdb8c0a648dbf3e13798b9afadae4f739b79d817b05d20277cfcb2dd7ada",
+              "size": 955719680
             },
             {
               "version": "10.2",
@@ -1831,6 +1929,16 @@
           "name": "DVD (full)",
           "versions": [
             {
+              "version": "9.9",
+              "arch": "amd64",
+              "iso": "Rocky-9.9-x86_64-dvd.iso",
+              "urls": [
+                "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+              ],
+              "sha256": "ace30c575470160d8f6bad42e751bde492d117034da63d4ec55c9b9f04da9263",
+              "size": 15918825472
+            },
+            {
               "version": "9.8",
               "arch": "amd64",
               "iso": "Rocky-9.8-x86_64-dvd.iso",
@@ -1839,6 +1947,16 @@
               ],
               "sha256": "d2bcbb64c2d67511adf80d40cd9543391a33aea5860a355b1d26d7f55236d01f",
               "size": 15194259456
+            },
+            {
+              "version": "10.3",
+              "arch": "amd64",
+              "iso": "Rocky-10.3-x86_64-dvd1.iso",
+              "urls": [
+                "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+              ],
+              "sha256": "de2e4426cd5177ff9f4760bfa2b5b4dea44f771dfef5daeffde1680d6223e1d0",
+              "size": 10823598080
             },
             {
               "version": "10.2",
@@ -1857,6 +1975,16 @@
           "name": "Minimal",
           "versions": [
             {
+              "version": "9.9",
+              "arch": "amd64",
+              "iso": "Rocky-9.9-x86_64-minimal.iso",
+              "urls": [
+                "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+              ],
+              "sha256": "56772c6c07464ea8e55b64cb5ec2448d16e1b4673b8041678dacfd540131401c",
+              "size": 2950234112
+            },
+            {
               "version": "9.8",
               "arch": "amd64",
               "iso": "Rocky-9.8-x86_64-minimal.iso",
@@ -1865,6 +1993,16 @@
               ],
               "sha256": "d338032cd1cdd41c67139f2f71b4c832c8e4a21943106519db9c7137df7a63d4",
               "size": 1480048640
+            },
+            {
+              "version": "10.3",
+              "arch": "amd64",
+              "iso": "Rocky-10.3-x86_64-minimal.iso",
+              "urls": [
+                "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+              ],
+              "sha256": "878a3f92281d3eb91ca9d1a195794d47b5bce4e02a85f351c606709e98481cc4",
+              "size": 1592983552
             },
             {
               "version": "10.2",
@@ -1889,6 +2027,16 @@
           "id": "boot",
           "name": "Boot (net installer)",
           "versions": [
+            {
+              "version": "9-20261118.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-9-20261118.0-x86_64-boot.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261118.0-x86_64-boot.iso"
+              ],
+              "sha256": "92d1d7497011d2e3e3895744932b2d31cc2f094423686c07bc9053816a85cfe7",
+              "size": 1605894144
+            },
             {
               "version": "9-20261109.0",
               "arch": "amd64",
@@ -1928,6 +2076,16 @@
               ],
               "sha256": "bcc679766490020b5a1cb068cccb80cde047592ac73b6c980c39897d4e62301e",
               "size": 1572438016
+            },
+            {
+              "version": "10-20261118.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-10-20261118.0-x86_64-boot.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261118.0-x86_64-boot.iso"
+              ],
+              "sha256": "379fceb21a7a973e220ee22e27877fad0b3710e9d50877fc7dbe3d3697d9c3a4",
+              "size": 984682496
             },
             {
               "version": "10-20261106.0",
@@ -1986,6 +2144,16 @@
           "name": "DVD (full)",
           "versions": [
             {
+              "version": "9-20261118.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-9-20261118.0-x86_64-dvd1.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261118.0-x86_64-dvd1.iso"
+              ],
+              "sha256": "04fa4267172abf844e0d66ac5764d02535668e62de4ec4e589e157c3c82070a5",
+              "size": 15987638272
+            },
+            {
               "version": "9-20261109.0",
               "arch": "amd64",
               "iso": "CentOS-Stream-9-20261109.0-x86_64-dvd1.iso",
@@ -2024,6 +2192,16 @@
               ],
               "sha256": "5e9abc51b4021029c988e5a7e8aecccdf4ad4558dd8d8f7d212437c6b0887b72",
               "size": 15728967680
+            },
+            {
+              "version": "10-20261118.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-10-20261118.0-x86_64-dvd1.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261118.0-x86_64-dvd1.iso"
+              ],
+              "sha256": "04ab4b8872f8d136e35c8a7624ce00a5cc81484a6424cd2da560c575b7068402",
+              "size": 10949492736
             },
             {
               "version": "10-20261106.0",
@@ -2234,6 +2412,17 @@
           "id": "live",
           "name": "Live (Amnesic Incognito)",
           "versions": [
+            {
+              "version": "7.17.1",
+              "arch": "amd64",
+              "iso": "tails-amd64-7.17.1.iso",
+              "size": 1894297600,
+              "sha256": "1571c61ed3542535e0edd1c04a6efaceb04bcc665f9d905be239f11398919cbe",
+              "urls": [
+                "https://download.tails.net/tails/stable/tails-amd64-7.17.1/tails-amd64-7.17.1.iso",
+                "https://mirrors.edge.kernel.org/tails/stable/tails-amd64-7.17.1.iso"
+              ]
+            },
             {
               "version": "7.17",
               "arch": "amd64",
@@ -2908,13 +3097,13 @@
           "name": "Minimal Installation CD",
           "versions": [
             {
-              "version": "20261108T170107Z",
+              "version": "20261115T170104Z",
               "arch": "amd64",
-              "iso": "install-amd64-minimal-20261108T170107Z.iso",
+              "iso": "install-amd64-minimal-20261115T170104Z.iso",
               "urls": [
-                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261108T170107Z.iso"
+                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261115T170104Z.iso"
               ],
-              "sha256": "cc228119819d2a3450b635bd1a39364099be6832a82580a2182bde864327777c"
+              "sha256": "82f4bd44330c9518e9264b88585c3af8a964a13cd185d867de469e1d6e798f00"
             }
           ]
         }
