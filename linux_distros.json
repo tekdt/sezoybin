@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-11-29T05:29:11Z",
+  "updated_utc": "2026-12-06T05:40:53Z",
   "source_repo": "https://github.com/tekdt/sezoybin",
   "note": "Data file for the SEZOY 'Linux Distro' download tab. SEZOY downloads urls[0] first and falls through to the next URL on failure. Run update_linux_distros.py to refresh automatically.",
   "distros": [
@@ -365,6 +365,16 @@
           "name": "Base ISO (monthly snapshot)",
           "versions": [
             {
+              "version": "2026.12.01",
+              "arch": "x86_64",
+              "iso": "archlinux-2026.12.01-x86_64.iso",
+              "urls": [
+                "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso",
+                "https://mirror.rackspace.com/archlinux/iso/latest/archlinux-2026.12.01-x86_64.iso"
+              ],
+              "sha256": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468"
+            },
+            {
               "version": "2026.11.01",
               "arch": "x86_64",
               "iso": "archlinux-2026.11.01-x86_64.iso",
@@ -610,6 +620,15 @@
           "name": "DVD snapshot",
           "versions": [
             {
+              "version": "20261204",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso"
+              ],
+              "sha256": "3a4061c2a9be7fcd0d3600ea0501e13e576dabf4d49fa42ff6c0660c9e94f90f"
+            },
+            {
               "version": "20261127",
               "arch": "x86_64",
               "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso",
@@ -626,15 +645,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261120-Media.iso"
               ],
               "sha256": "d60d111e1ee2bdfe2501e6bf50167e1e49293c31a69a52ef37ffa75aa2eb1e55"
-            },
-            {
-              "version": "20261111",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261111-Media.iso"
-              ],
-              "sha256": "5a824aa28c99ad0293e339f22d1fa1af52bff50d2636ec440f43afdddbc4c7b7"
             }
           ]
         },
@@ -642,6 +652,15 @@
           "id": "net",
           "name": "Net installer snapshot",
           "versions": [
+            {
+              "version": "20261204",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261204-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261204-Media.iso"
+              ],
+              "sha256": "1e4f8fd590308fd693ec896ad09dc85f4d200941af307f8cd5fe069d7c06df9c"
+            },
             {
               "version": "20261127",
               "arch": "x86_64",
@@ -659,15 +678,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261120-Media.iso"
               ],
               "sha256": "ca5e54b8ce35f110f5309623d076ee5c4e8013f8d59d26e50d6e87baf384eed0"
-            },
-            {
-              "version": "20261111",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261111-Media.iso"
-              ],
-              "sha256": "8cf4356064dfcc4c199fef95c3eff16c270f41a934e75896363768753de800ea"
             }
           ]
         }
@@ -1116,6 +1126,15 @@
           "name": "Dr460nized (KDE gaming)",
           "versions": [
             {
+              "version": "261206",
+              "arch": "x86_64",
+              "iso": "garuda-dr460nized-linux-garuda-261206.iso",
+              "urls": [
+                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261206/garuda-dr460nized-linux-garuda-261206.iso"
+              ],
+              "sha256": "165ad6ecb2daed31f786c2219e29d6cb734dfb7a986f0f9cd5e0cc1c43e62d21"
+            },
+            {
               "version": "261129",
               "arch": "x86_64",
               "iso": "garuda-dr460nized-linux-garuda-261129.iso",
@@ -1123,15 +1142,6 @@
                 "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261129/garuda-dr460nized-linux-garuda-261129.iso"
               ],
               "sha256": "a8b9999bc936f98ae27b60ac3864c8a184fa5ddbcd3f039ca66157ddbda394c0"
-            },
-            {
-              "version": "261122",
-              "arch": "x86_64",
-              "iso": "garuda-dr460nized-linux-garuda-261122.iso",
-              "urls": [
-                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261122/garuda-dr460nized-linux-garuda-261122.iso"
-              ],
-              "sha256": "900b563e3782b7c5886d4166759731398a2ed37203afcb13b4acab5ce1b4771e"
             }
           ]
         },
@@ -1276,19 +1286,19 @@
           "name": "Base (OpenRC)",
           "versions": [
             {
+              "version": "20261205",
+              "arch": "amd64",
+              "iso": "artix-base-openrc-20261205-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-base-openrc-20261205-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261110",
               "arch": "amd64",
               "iso": "artix-base-openrc-20261110-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-base-openrc-20261110-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261102",
-              "arch": "amd64",
-              "iso": "artix-base-openrc-20261102-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-base-openrc-20261102-x86_64.iso"
               ]
             }
           ]
@@ -1298,19 +1308,19 @@
           "name": "Cinnamon (OpenRC)",
           "versions": [
             {
+              "version": "20261202",
+              "arch": "amd64",
+              "iso": "artix-cinnamon-openrc-20261202-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261202-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261123",
               "arch": "amd64",
               "iso": "artix-cinnamon-openrc-20261123-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261123-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261110",
-              "arch": "amd64",
-              "iso": "artix-cinnamon-openrc-20261110-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261110-x86_64.iso"
               ]
             }
           ]
@@ -1320,19 +1330,19 @@
           "name": "MATE (OpenRC)",
           "versions": [
             {
+              "version": "20261202",
+              "arch": "amd64",
+              "iso": "artix-mate-openrc-20261202-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-mate-openrc-20261202-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261123",
               "arch": "amd64",
               "iso": "artix-mate-openrc-20261123-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-mate-openrc-20261123-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261110",
-              "arch": "amd64",
-              "iso": "artix-mate-openrc-20261110-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-mate-openrc-20261110-x86_64.iso"
               ]
             }
           ]
@@ -1342,19 +1352,19 @@
           "name": "Plasma (OpenRC)",
           "versions": [
             {
+              "version": "20261202",
+              "arch": "amd64",
+              "iso": "artix-plasma-openrc-20261202-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-plasma-openrc-20261202-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261110",
               "arch": "amd64",
               "iso": "artix-plasma-openrc-20261110-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-plasma-openrc-20261110-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261104",
-              "arch": "amd64",
-              "iso": "artix-plasma-openrc-20261104-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-plasma-openrc-20261104-x86_64.iso"
               ]
             }
           ]
@@ -1364,19 +1374,19 @@
           "name": "Xfce (OpenRC)",
           "versions": [
             {
+              "version": "20261202",
+              "arch": "amd64",
+              "iso": "artix-xfce-openrc-20261202-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-xfce-openrc-20261202-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261123",
               "arch": "amd64",
               "iso": "artix-xfce-openrc-20261123-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-xfce-openrc-20261123-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261110",
-              "arch": "amd64",
-              "iso": "artix-xfce-openrc-20261110-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-xfce-openrc-20261110-x86_64.iso"
               ]
             }
           ]
@@ -1620,6 +1630,32 @@
           "name": "Home",
           "versions": [
             {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-home-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_amd64.iso"
+              ],
+              "sha256": "f712c4ef0e0a47e4b32d67db74fc71d20e1b116a8a6e9f04fb735988a699da8d",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "0dcd044f73ec43ecd35978bb0875fbf47940077d061ad6bdaccbadc60028c14354b458bbfdc76ee8301886b2cf2f34294f8139986178ec1eceb6c13b5858399b"
+            },
+            {
+              "version": "7.5",
+              "arch": "arm64",
+              "iso": "Parrot-home-7.5_arm64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_arm64.iso"
+              ],
+              "sha256": "349e95ce617f6d2a6049c82aa7490e76e9ef440f198b9eaa39eb1fd869aaed56",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_arm64.iso.torrent"
+              ],
+              "sha512": "ba750c415b2b0d64e2ab779497ebc96497702cabaf1a755dff779f6a6168e961b641d99d37ceefc91d9740c2689f0059e383185fc29b6aeeeabfc6885ded4536"
+            },
+            {
               "version": "7.4",
               "arch": "amd64",
               "iso": "Parrot-home-7.4_amd64.iso",
@@ -1652,6 +1688,32 @@
           "name": "Security",
           "versions": [
             {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-security-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_amd64.iso"
+              ],
+              "sha256": "37336807e077fa709fb4d8db75ada9dce0316b64e0badb046d21e0e99c369f97",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "9cd13785214139067dff6d5b4ff041c8cebcf9c00e0bc93d605fab13aaa7582d5ebd77899a8f0fcf92ada3b0b77e9d54230ce847fc8fc8deb815c9cb49397012"
+            },
+            {
+              "version": "7.5",
+              "arch": "arm64",
+              "iso": "Parrot-security-7.5_arm64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_arm64.iso"
+              ],
+              "sha256": "a42ebb1a8d358162a6e6237d33d8c8ca44ac94dd40fc126be937b016b6ab6056",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_arm64.iso.torrent"
+              ],
+              "sha512": "180bba4633514b994fc5da31a2ece087b93d8a7f13709b6ac785f11617619a4817cefa618a20edb88d2dd315743f81efd01e5f45290ab3a8c45f02f9ef6d767f"
+            },
+            {
               "version": "7.4",
               "arch": "amd64",
               "iso": "Parrot-security-7.4_amd64.iso",
@@ -1683,6 +1745,19 @@
           "id": "security-tuned",
           "name": "Security Tuned",
           "versions": [
+            {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-security-tuned-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-tuned-7.5_amd64.iso"
+              ],
+              "sha256": "a32ae41bb72ca7483a38d64337ca20257f7b4d9b3ec9d9b80cbe081ff4d27089",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-tuned-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "7f74908d2bbbf2503426622fa0820f394cf7251a7c3364bfe0f1a87373f1a33f98e0fe72a2b7a3d8792ab6e79d36027068942514f4aa09dbd6c31f04474cb229"
+            },
             {
               "version": "7.4",
               "arch": "amd64",
@@ -1722,6 +1797,19 @@
           "name": "Spin HTB",
           "versions": [
             {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-spin-htb-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-htb-7.5_amd64.iso"
+              ],
+              "sha256": "43b63c18ad8127e670fd98c421cee47850ce11661709d031930cbc1d711a9a24",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-htb-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "08adb6f68e106b57e4c1ab6c8c58e0bb3845f88b460c2efaaee8e460906c53c6f730b7b7b9f7fad87d6a52acf6d8138cf7adf7591b83c6b189870c7279c86de6"
+            },
+            {
               "version": "7.4",
               "arch": "amd64",
               "iso": "Parrot-spin-htb-7.4_amd64.iso",
@@ -1740,6 +1828,19 @@
           "id": "spin-lxqt",
           "name": "Spin LXQt",
           "versions": [
+            {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-spin-lxqt-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-lxqt-7.5_amd64.iso"
+              ],
+              "sha256": "834b0210dbef8104441f5a62957b572ee27cf21b9b6f09050ef4a51dc099a3ff",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-lxqt-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "838951d18c4a0ee9a97f37874b9d1cd243a60c593f6a7810aa3b4f6dee493795c3ab16073f2074ebe3e70ea0531a3067417b0498dc9166b44e6509677d32bc86"
+            },
             {
               "version": "7.4",
               "arch": "amd64",
@@ -1760,6 +1861,19 @@
           "name": "Spin MATE",
           "versions": [
             {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-spin-mate-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-mate-7.5_amd64.iso"
+              ],
+              "sha256": "1e8ccfbb70d6aa172c8063907b70a67e650c898d94dc2bbd5139b62423dbaf46",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-mate-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "ff78eeafa35f20d7f3f7242f2013efb886ec3eaf5785b15fd1c2be88c070f6d0396df568524d8aaa4ecef24b9f40ed705fff3ae8716b36f22cb32b76ff9380f1"
+            },
+            {
               "version": "7.4",
               "arch": "amd64",
               "iso": "Parrot-spin-mate-7.4_amd64.iso",
@@ -1771,6 +1885,63 @@
                 "https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-mate-7.4_amd64.iso.torrent"
               ],
               "sha256": "57ae5527f2dc933616fe17b5b2a3b7936d65475b466de4cf1462bcb197618e32"
+            }
+          ]
+        },
+        {
+          "id": "ewm",
+          "name": "ewm",
+          "versions": [
+            {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-spin-ewm-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-ewm-7.5_amd64.iso"
+              ],
+              "sha256": "e1010f973ca9f4ee50706147762113176898da18ae1e4c0a01f05f768b95a0d2",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-ewm-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "f8944d3b5a9d5829ee8dc368aceaa3c63ba76f6856e5f07b51d2bcafa7635b99dc1e6eaa3ab61d21a7eca9d17dfd6cc6b7924958ee091c54f8880f83ca078dcd"
+            }
+          ]
+        },
+        {
+          "id": "hyprland",
+          "name": "hyprland",
+          "versions": [
+            {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-spin-hyprland-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-hyprland-7.5_amd64.iso"
+              ],
+              "sha256": "b561a7210a2672d328acb3953e74dae3f65735adc97b37b87cbb654a267be758",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-hyprland-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "b33391c4238d05f598ad17670577799c973083f498fedc6c246bf3cde8704964d2f2752772f2895b769dabfd7b2204f6826dff8f47c13e2b5328239354d2b9d8"
+            }
+          ]
+        },
+        {
+          "id": "xfce",
+          "name": "xfce",
+          "versions": [
+            {
+              "version": "7.5",
+              "arch": "amd64",
+              "iso": "Parrot-spin-xfce-7.5_amd64.iso",
+              "urls": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-xfce-7.5_amd64.iso"
+              ],
+              "sha256": "becbdf37bc6f3d97949d44cdb4e86e531b931d4ce56f7d91ccdf1319a8f9f21f",
+              "torrents": [
+                "https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-xfce-7.5_amd64.iso.torrent"
+              ],
+              "sha512": "0bbd4c67e3e1029dc8002d443c34fe34219e94afa73da0595179aa5e78a841fa70b0c74a6319f2a7a4195cf039d447a97412b8aa47029042a33067104bde20fb"
             }
           ]
         }
@@ -2066,6 +2237,16 @@
           "name": "Boot (net installer)",
           "versions": [
             {
+              "version": "9-20261130.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-9-20261130.0-x86_64-boot.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              ],
+              "sha256": "a59d3e5f6c8ceb1fb077e7deb7b5daf1965d3981100ba47e9ab622a6bd36f8cc",
+              "size": 1607467008
+            },
+            {
               "version": "9-20261124.0",
               "arch": "amd64",
               "iso": "CentOS-Stream-9-20261124.0-x86_64-boot.iso",
@@ -2124,6 +2305,16 @@
               ],
               "sha256": "bcc679766490020b5a1cb068cccb80cde047592ac73b6c980c39897d4e62301e",
               "size": 1572438016
+            },
+            {
+              "version": "10-20261130.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-10-20261130.0-x86_64-boot.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
+              ],
+              "sha256": "fe2723173be54a30dbae1158645490638a962bafa396d6d206657c0f6d1c91ee",
+              "size": 988053504
             },
             {
               "version": "10-20261124.0",
@@ -2202,6 +2393,16 @@
           "name": "DVD (full)",
           "versions": [
             {
+              "version": "9-20261130.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              ],
+              "sha256": "4a3c0b0c6da386907cac3ab0a5d334a9d954aa24177101fafa21d5f5e8a50269",
+              "size": 15993208832
+            },
+            {
               "version": "9-20261124.0",
               "arch": "amd64",
               "iso": "CentOS-Stream-9-20261124.0-x86_64-dvd1.iso",
@@ -2260,6 +2461,16 @@
               ],
               "sha256": "5e9abc51b4021029c988e5a7e8aecccdf4ad4558dd8d8f7d212437c6b0887b72",
               "size": 15728967680
+            },
+            {
+              "version": "10-20261130.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
+              ],
+              "sha256": "de83f1cd4a1b14df20cc649b08356091c40d15815f3f30276ca0f3b320a28a7d",
+              "size": 10969153536
             },
             {
               "version": "10-20261124.0",
@@ -2345,6 +2556,15 @@
           "name": "Extended (extra packages)",
           "versions": [
             {
+              "version": "3.25.0",
+              "arch": "x86_64",
+              "iso": "alpine-extended-3.25.0-x86_64.iso",
+              "urls": [
+                "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
+              ],
+              "sha256": "a02d9955b563fc6261a1814b485481e43d43a0834e25bb36493822ffd1e4a7e2"
+            },
+            {
               "version": "3.24.4",
               "arch": "x86_64",
               "iso": "alpine-extended-3.24.4-x86_64.iso",
@@ -2395,6 +2615,15 @@
           "id": "standard",
           "name": "Standard (console only)",
           "versions": [
+            {
+              "version": "3.25.0",
+              "arch": "x86_64",
+              "iso": "alpine-standard-3.25.0-x86_64.iso",
+              "urls": [
+                "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
+              ],
+              "sha256": "41e0182e9059c9732806a3ce648f9a39146ac30924d9bc87e187be87c052fa11"
+            },
             {
               "version": "3.24.4",
               "arch": "x86_64",
@@ -3206,13 +3435,13 @@
           "name": "Minimal Installation CD",
           "versions": [
             {
-              "version": "20261122T164601Z",
+              "version": "20261129T170102Z",
               "arch": "amd64",
-              "iso": "install-amd64-minimal-20261122T164601Z.iso",
+              "iso": "install-amd64-minimal-20261129T170102Z.iso",
               "urls": [
-                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261122T164601Z.iso"
+                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261129T170102Z.iso"
               ],
-              "sha256": "545ca28607ee452df170130f304d4aded502056cf32490e417dcd85ff101407c"
+              "sha256": "b967877a9116cc11068ad83b056458b3f987c309e3191bc374d936f57249e531"
             }
           ]
         }
