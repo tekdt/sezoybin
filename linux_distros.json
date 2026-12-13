@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-06T05:40:53Z",
+  "updated_utc": "2026-12-13T11:32:27Z",
   "source_repo": "https://github.com/tekdt/sezoybin",
   "note": "Data file for the SEZOY 'Linux Distro' download tab. SEZOY downloads urls[0] first and falls through to the next URL on failure. Run update_linux_distros.py to refresh automatically.",
   "distros": [
@@ -620,6 +620,15 @@
           "name": "DVD snapshot",
           "versions": [
             {
+              "version": "20261210",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso"
+              ],
+              "sha256": "231a92dcbe4bf78bd4c0528c77d1532489b06fd80560c3541b9c7e5761a4a153"
+            },
+            {
               "version": "20261204",
               "arch": "x86_64",
               "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso",
@@ -636,15 +645,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso"
               ],
               "sha256": "0229e7327da419300d06d98cbbfa9285c2e84f7c9b5d173c11bc5576595e0a45"
-            },
-            {
-              "version": "20261120",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261120-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261120-Media.iso"
-              ],
-              "sha256": "d60d111e1ee2bdfe2501e6bf50167e1e49293c31a69a52ef37ffa75aa2eb1e55"
             }
           ]
         },
@@ -652,6 +652,15 @@
           "id": "net",
           "name": "Net installer snapshot",
           "versions": [
+            {
+              "version": "20261210",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261210-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261210-Media.iso"
+              ],
+              "sha256": "2cc6b1ba8698f5562a01bf0d9aa54f8933a685ea56bece4711e40ea7acfd1f9b"
+            },
             {
               "version": "20261204",
               "arch": "x86_64",
@@ -669,15 +678,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261127-Media.iso"
               ],
               "sha256": "01c0a97025488ecbd61d1ea1e541631739bb71f7c61435e8d33aa09f31b42297"
-            },
-            {
-              "version": "20261120",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261120-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261120-Media.iso"
-              ],
-              "sha256": "ca5e54b8ce35f110f5309623d076ee5c4e8013f8d59d26e50d6e87baf384eed0"
             }
           ]
         }
@@ -1126,6 +1126,15 @@
           "name": "Dr460nized (KDE gaming)",
           "versions": [
             {
+              "version": "261213",
+              "arch": "x86_64",
+              "iso": "garuda-dr460nized-linux-garuda-261213.iso",
+              "urls": [
+                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261213/garuda-dr460nized-linux-garuda-261213.iso"
+              ],
+              "sha256": "2ca5d5155b5681c45ee478428908e52d361d7c3486c6eaac2290da989ad9ec96"
+            },
+            {
               "version": "261206",
               "arch": "x86_64",
               "iso": "garuda-dr460nized-linux-garuda-261206.iso",
@@ -1133,15 +1142,6 @@
                 "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261206/garuda-dr460nized-linux-garuda-261206.iso"
               ],
               "sha256": "165ad6ecb2daed31f786c2219e29d6cb734dfb7a986f0f9cd5e0cc1c43e62d21"
-            },
-            {
-              "version": "261129",
-              "arch": "x86_64",
-              "iso": "garuda-dr460nized-linux-garuda-261129.iso",
-              "urls": [
-                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261129/garuda-dr460nized-linux-garuda-261129.iso"
-              ],
-              "sha256": "a8b9999bc936f98ae27b60ac3864c8a184fa5ddbcd3f039ca66157ddbda394c0"
             }
           ]
         },
@@ -1957,6 +1957,16 @@
           "name": "Core",
           "versions": [
             {
+              "version": "18.2",
+              "arch": "amd64",
+              "iso": "Zorin-OS-18.2-Core-64-bit.iso",
+              "urls": [
+                "https://mirror.kumi.systems/zorinos/18/Zorin-OS-18.2-Core-64-bit.iso",
+                "https://mirror.clarkson.edu/zorinos/isos/18/Zorin-OS-18.2-Core-64-bit.iso"
+              ],
+              "sha256": "af074bb908490b31a9ccb0ae728b77a0928c8b53b35d0a527e772c94b01bbeac"
+            },
+            {
               "version": "18.1",
               "arch": "amd64",
               "iso": "Zorin-OS-18.1-Core-64-bit.iso",
@@ -2013,6 +2023,16 @@
           "name": "Education",
           "versions": [
             {
+              "version": "18.2",
+              "arch": "amd64",
+              "iso": "Zorin-OS-18.2-Education-64-bit.iso",
+              "urls": [
+                "https://mirror.kumi.systems/zorinos/18/Zorin-OS-18.2-Education-64-bit.iso",
+                "https://mirror.clarkson.edu/zorinos/isos/18/Zorin-OS-18.2-Education-64-bit.iso"
+              ],
+              "sha256": "f10227c7f8edc97b43a78975e3c88dad66d94ef36bd14bb688a56281015de6ef"
+            },
+            {
               "version": "18.1",
               "arch": "amd64",
               "iso": "Zorin-OS-18.1-Education-64-bit.iso",
@@ -2068,6 +2088,16 @@
           "id": "lite",
           "name": "Lite (Xfce)",
           "versions": [
+            {
+              "version": "18.2",
+              "arch": "amd64",
+              "iso": "Zorin-OS-18.2-Lite-64-bit.iso",
+              "urls": [
+                "https://mirror.kumi.systems/zorinos/18/Zorin-OS-18.2-Lite-64-bit.iso",
+                "https://mirror.clarkson.edu/zorinos/isos/18/Zorin-OS-18.2-Lite-64-bit.iso"
+              ],
+              "sha256": "6cdc7072ccd3c97ab90e5d98327b1a5002aca53f0af2f5f70ad3aa0621c60210"
+            },
             {
               "version": "18.1",
               "arch": "amd64",
@@ -2237,6 +2267,16 @@
           "name": "Boot (net installer)",
           "versions": [
             {
+              "version": "9-20261208.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-9-20261208.0-x86_64-boot.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
+              ],
+              "sha256": "f137820dc32f1227c107d426ca26012d60b50ed46273a45e6638204face0986d",
+              "size": 1607467008
+            },
+            {
               "version": "9-20261130.0",
               "arch": "amd64",
               "iso": "CentOS-Stream-9-20261130.0-x86_64-boot.iso",
@@ -2305,6 +2345,16 @@
               ],
               "sha256": "bcc679766490020b5a1cb068cccb80cde047592ac73b6c980c39897d4e62301e",
               "size": 1572438016
+            },
+            {
+              "version": "10-20261207.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-10-20261207.0-x86_64-boot.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
+              ],
+              "sha256": "8e5039139c0021ee8397bde9b232571acc648a8243360ee156cfdec846235a34",
+              "size": 989370368
             },
             {
               "version": "10-20261130.0",
@@ -2393,6 +2443,16 @@
           "name": "DVD (full)",
           "versions": [
             {
+              "version": "9-20261208.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
+              ],
+              "sha256": "018cdb7598f40d74238ff5d85e1a2cc4a37baa3e116ad2848da099b52acbbf36",
+              "size": 15996157952
+            },
+            {
               "version": "9-20261130.0",
               "arch": "amd64",
               "iso": "CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
@@ -2461,6 +2521,16 @@
               ],
               "sha256": "5e9abc51b4021029c988e5a7e8aecccdf4ad4558dd8d8f7d212437c6b0887b72",
               "size": 15728967680
+            },
+            {
+              "version": "10-20261207.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
+              ],
+              "sha256": "108b8940f2dd2fb307237b74da3f27e293714c3a1147f41728fad9f6a334640c",
+              "size": 10988158976
             },
             {
               "version": "10-20261130.0",
@@ -2728,6 +2798,17 @@
           "id": "live",
           "name": "Live (Amnesic Incognito)",
           "versions": [
+            {
+              "version": "7.19",
+              "arch": "amd64",
+              "iso": "tails-amd64-7.19.iso",
+              "size": 1897570304,
+              "sha256": "6c5dc826088a08f08bfa8515a6abda64be46e8b0ad6ffb7231eb0f016c5098d5",
+              "urls": [
+                "https://download.tails.net/tails/stable/tails-amd64-7.19/tails-amd64-7.19.iso",
+                "https://mirrors.edge.kernel.org/tails/stable/tails-amd64-7.19.iso"
+              ]
+            },
             {
               "version": "7.18",
               "arch": "amd64",
@@ -3413,6 +3494,15 @@
           "name": "Installation Disc (amd64)",
           "versions": [
             {
+              "version": "15.2",
+              "arch": "amd64",
+              "iso": "FreeBSD-15.2-RELEASE-amd64-disc1.iso",
+              "urls": [
+                "https://download.freebsd.org/releases/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-disc1.iso"
+              ],
+              "sha256": "ca434b4ab155ac8d68938ef19bcbbda18041dd7b67e3c9ce2ffa5ac2d5185b7a"
+            },
+            {
               "version": "15.1",
               "arch": "amd64",
               "iso": "FreeBSD-15.1-RELEASE-amd64-disc1.iso",
@@ -3435,13 +3525,13 @@
           "name": "Minimal Installation CD",
           "versions": [
             {
-              "version": "20261129T170102Z",
+              "version": "20261206T170153Z",
               "arch": "amd64",
-              "iso": "install-amd64-minimal-20261129T170102Z.iso",
+              "iso": "install-amd64-minimal-20261206T170153Z.iso",
               "urls": [
-                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261129T170102Z.iso"
+                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261206T170153Z.iso"
               ],
-              "sha256": "b967877a9116cc11068ad83b056458b3f987c309e3191bc374d936f57249e531"
+              "sha256": "24259e1f329bdd9d6d2efd0dd342bbedfc7b0810c793887196910f7c16ed4322"
             }
           ]
         }
