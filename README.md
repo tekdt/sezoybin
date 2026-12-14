@@ -3,7 +3,7 @@
 **English** | [Tiếng Việt](README.vi.md)
 
 This repository hosts SEZOY installers plus the ready-made VPN profile for the public test lab.
-Full documentation lives at **https://tekdt.xyz** (Docs page).
+Full documentation lives at **https://tekdt.org** (Docs page).
 
 > SEZOY is a Windows deployment platform: build bootable USB drives or a PXE/HTTP
 > boot server, manage Windows ISOs, inject drivers, answer installations unattended,
