@@ -3,7 +3,7 @@
 [Tiếng Anh - English](README.md) | **Tiếng Việt**
 
 Repo này chứa các bản cài SEZOY cùng profile VPN làm sẵn cho lab test công cộng.
-Tài liệu đầy đủ nằm ở **https://tekdt.xyz** (trang Docs).
+Tài liệu đầy đủ nằm ở **https://tekdt.org** (trang Docs).
 
 > SEZOY là nền tảng triển khai Windows: tạo USB boot hoặc máy chủ boot PXE/HTTP,
 > quản lý ISO Windows, nạp driver, cài đặt tự động không chạm tay, và giám sát
