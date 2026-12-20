@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-13T11:32:27Z",
+  "updated_utc": "2026-12-20T03:36:17Z",
   "source_repo": "https://github.com/tekdt/sezoybin",
   "note": "Data file for the SEZOY 'Linux Distro' download tab. SEZOY downloads urls[0] first and falls through to the next URL on failure. Run update_linux_distros.py to refresh automatically.",
   "distros": [
@@ -620,6 +620,15 @@
           "name": "DVD snapshot",
           "versions": [
             {
+              "version": "20261218",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso"
+              ],
+              "sha256": "dd18001021e966edc133d1a05c3a6a260ee939237f9064375ee0829d873722ff"
+            },
+            {
               "version": "20261210",
               "arch": "x86_64",
               "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso",
@@ -636,15 +645,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso"
               ],
               "sha256": "3a4061c2a9be7fcd0d3600ea0501e13e576dabf4d49fa42ff6c0660c9e94f90f"
-            },
-            {
-              "version": "20261127",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso"
-              ],
-              "sha256": "0229e7327da419300d06d98cbbfa9285c2e84f7c9b5d173c11bc5576595e0a45"
             }
           ]
         },
@@ -652,6 +652,15 @@
           "id": "net",
           "name": "Net installer snapshot",
           "versions": [
+            {
+              "version": "20261218",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261218-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261218-Media.iso"
+              ],
+              "sha256": "efa31b0e6a8c27f847a733b9484116a0655fc82a342a81a44caf18d9253c3b27"
+            },
             {
               "version": "20261210",
               "arch": "x86_64",
@@ -669,15 +678,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261204-Media.iso"
               ],
               "sha256": "1e4f8fd590308fd693ec896ad09dc85f4d200941af307f8cd5fe069d7c06df9c"
-            },
-            {
-              "version": "20261127",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261127-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261127-Media.iso"
-              ],
-              "sha256": "01c0a97025488ecbd61d1ea1e541631739bb71f7c61435e8d33aa09f31b42297"
             }
           ]
         }
@@ -1126,6 +1126,15 @@
           "name": "Dr460nized (KDE gaming)",
           "versions": [
             {
+              "version": "261220",
+              "arch": "x86_64",
+              "iso": "garuda-dr460nized-linux-garuda-261220.iso",
+              "urls": [
+                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261220/garuda-dr460nized-linux-garuda-261220.iso"
+              ],
+              "sha256": "20afae7b3ea96b0370ce52d23143433f41d2f14a8bb0721aa07b3fffbd2aa719"
+            },
+            {
               "version": "261213",
               "arch": "x86_64",
               "iso": "garuda-dr460nized-linux-garuda-261213.iso",
@@ -1133,15 +1142,6 @@
                 "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261213/garuda-dr460nized-linux-garuda-261213.iso"
               ],
               "sha256": "2ca5d5155b5681c45ee478428908e52d361d7c3486c6eaac2290da989ad9ec96"
-            },
-            {
-              "version": "261206",
-              "arch": "x86_64",
-              "iso": "garuda-dr460nized-linux-garuda-261206.iso",
-              "urls": [
-                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261206/garuda-dr460nized-linux-garuda-261206.iso"
-              ],
-              "sha256": "165ad6ecb2daed31f786c2219e29d6cb734dfb7a986f0f9cd5e0cc1c43e62d21"
             }
           ]
         },
@@ -1286,19 +1286,19 @@
           "name": "Base (OpenRC)",
           "versions": [
             {
+              "version": "20261214",
+              "arch": "amd64",
+              "iso": "artix-base-openrc-20261214-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-base-openrc-20261214-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261205",
               "arch": "amd64",
               "iso": "artix-base-openrc-20261205-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-base-openrc-20261205-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261110",
-              "arch": "amd64",
-              "iso": "artix-base-openrc-20261110-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-base-openrc-20261110-x86_64.iso"
               ]
             }
           ]
@@ -1308,19 +1308,19 @@
           "name": "Cinnamon (OpenRC)",
           "versions": [
             {
+              "version": "20261214",
+              "arch": "amd64",
+              "iso": "artix-cinnamon-openrc-20261214-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261214-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261202",
               "arch": "amd64",
               "iso": "artix-cinnamon-openrc-20261202-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261202-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261123",
-              "arch": "amd64",
-              "iso": "artix-cinnamon-openrc-20261123-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261123-x86_64.iso"
               ]
             }
           ]
@@ -1330,19 +1330,19 @@
           "name": "MATE (OpenRC)",
           "versions": [
             {
+              "version": "20261214",
+              "arch": "amd64",
+              "iso": "artix-mate-openrc-20261214-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-mate-openrc-20261214-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261202",
               "arch": "amd64",
               "iso": "artix-mate-openrc-20261202-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-mate-openrc-20261202-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261123",
-              "arch": "amd64",
-              "iso": "artix-mate-openrc-20261123-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-mate-openrc-20261123-x86_64.iso"
               ]
             }
           ]
@@ -1352,19 +1352,19 @@
           "name": "Plasma (OpenRC)",
           "versions": [
             {
+              "version": "20261214",
+              "arch": "amd64",
+              "iso": "artix-plasma-openrc-20261214-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-plasma-openrc-20261214-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261202",
               "arch": "amd64",
               "iso": "artix-plasma-openrc-20261202-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-plasma-openrc-20261202-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261110",
-              "arch": "amd64",
-              "iso": "artix-plasma-openrc-20261110-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-plasma-openrc-20261110-x86_64.iso"
               ]
             }
           ]
@@ -1374,19 +1374,19 @@
           "name": "Xfce (OpenRC)",
           "versions": [
             {
+              "version": "20261214",
+              "arch": "amd64",
+              "iso": "artix-xfce-openrc-20261214-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-xfce-openrc-20261214-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261202",
               "arch": "amd64",
               "iso": "artix-xfce-openrc-20261202-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-xfce-openrc-20261202-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261123",
-              "arch": "amd64",
-              "iso": "artix-xfce-openrc-20261123-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-xfce-openrc-20261123-x86_64.iso"
               ]
             }
           ]
@@ -2267,6 +2267,16 @@
           "name": "Boot (net installer)",
           "versions": [
             {
+              "version": "9-20261215.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-9-20261215.0-x86_64-boot.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso"
+              ],
+              "sha256": "e7a3a34732f1ecd4ef55d6d2c3ca43926bb3b9e8342c37f0bab2ce8fdce0a586",
+              "size": 1610612736
+            },
+            {
               "version": "9-20261208.0",
               "arch": "amd64",
               "iso": "CentOS-Stream-9-20261208.0-x86_64-boot.iso",
@@ -2345,6 +2355,16 @@
               ],
               "sha256": "bcc679766490020b5a1cb068cccb80cde047592ac73b6c980c39897d4e62301e",
               "size": 1572438016
+            },
+            {
+              "version": "10-20261215.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-10-20261215.0-x86_64-boot.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso"
+              ],
+              "sha256": "311620accec40721b3e3d57f2feec2d7c782c8581d13091db2f946c6d9438c26",
+              "size": 989523968
             },
             {
               "version": "10-20261207.0",
@@ -2443,6 +2463,16 @@
           "name": "DVD (full)",
           "versions": [
             {
+              "version": "9-20261215.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-9-20261215.0-x86_64-dvd1.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso"
+              ],
+              "sha256": "e7f1991bdabb6dbb7cb1fdb0a746d6d60b8d45e5e5421a7ba9b4458bc345f160",
+              "size": 16022175744
+            },
+            {
               "version": "9-20261208.0",
               "arch": "amd64",
               "iso": "CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
@@ -2521,6 +2551,16 @@
               ],
               "sha256": "5e9abc51b4021029c988e5a7e8aecccdf4ad4558dd8d8f7d212437c6b0887b72",
               "size": 15728967680
+            },
+            {
+              "version": "10-20261215.0",
+              "arch": "amd64",
+              "iso": "CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
+              "urls": [
+                "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso"
+              ],
+              "sha256": "644e0a870f81a7f133b54399ba9eba159c33e53dc3bd6aa3e093d73e63810427",
+              "size": 10992025600
             },
             {
               "version": "10-20261207.0",
@@ -2626,6 +2666,15 @@
           "name": "Extended (extra packages)",
           "versions": [
             {
+              "version": "3.25.1",
+              "arch": "x86_64",
+              "iso": "alpine-extended-3.25.1-x86_64.iso",
+              "urls": [
+                "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+              ],
+              "sha256": "13aafcc944ad8d6a57c1ebc1b1c732f898cf7a32a093109e06c58b665d110a08"
+            },
+            {
               "version": "3.25.0",
               "arch": "x86_64",
               "iso": "alpine-extended-3.25.0-x86_64.iso",
@@ -2685,6 +2734,15 @@
           "id": "standard",
           "name": "Standard (console only)",
           "versions": [
+            {
+              "version": "3.25.1",
+              "arch": "x86_64",
+              "iso": "alpine-standard-3.25.1-x86_64.iso",
+              "urls": [
+                "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+              ],
+              "sha256": "13057c3b790989a1a37a7543818545152a78d6eb7e90c8cbe7b48e98fc19fbc9"
+            },
             {
               "version": "3.25.0",
               "arch": "x86_64",
@@ -2798,6 +2856,17 @@
           "id": "live",
           "name": "Live (Amnesic Incognito)",
           "versions": [
+            {
+              "version": "7.19.1",
+              "arch": "amd64",
+              "iso": "tails-amd64-7.19.1.iso",
+              "size": 1897889792,
+              "sha256": "26722e1b1505997e10a661834f3c7d9c26b9da2970abae4fc27f6b97f2b29c0e",
+              "urls": [
+                "https://download.tails.net/tails/stable/tails-amd64-7.19.1/tails-amd64-7.19.1.iso",
+                "https://mirrors.edge.kernel.org/tails/stable/tails-amd64-7.19.1.iso"
+              ]
+            },
             {
               "version": "7.19",
               "arch": "amd64",
@@ -3525,13 +3594,13 @@
           "name": "Minimal Installation CD",
           "versions": [
             {
-              "version": "20261206T170153Z",
+              "version": "20261217T134558Z",
               "arch": "amd64",
-              "iso": "install-amd64-minimal-20261206T170153Z.iso",
+              "iso": "install-amd64-minimal-20261217T134558Z.iso",
               "urls": [
-                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261206T170153Z.iso"
+                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso"
               ],
-              "sha256": "24259e1f329bdd9d6d2efd0dd342bbedfc7b0810c793887196910f7c16ed4322"
+              "sha256": "c785ee6454deaa93165499bd65b18a3f78c73ae0b1ffa85782174102db071ca1"
             }
           ]
         }
@@ -3657,6 +3726,16 @@
           "id": "standard",
           "name": "Standard (amd64)",
           "versions": [
+            {
+              "version": "13.04",
+              "arch": "amd64",
+              "iso": "systemrescue-13.04-amd64.iso",
+              "urls": [
+                "https://fastly-cdn.system-rescue.org/releases/13.04/systemrescue-13.04-amd64.iso",
+                "https://sourceforge.net/projects/systemrescuecd/files/sysresccd-x86/13.04/systemrescue-13.04-amd64.iso/download"
+              ],
+              "sha256": "0bceef177de6a39b7088a2625ab9100b953470d02948a03fe81f5ee9dba68938"
+            },
             {
               "version": "13.03",
               "arch": "amd64",
