@@ -1,0 +1,301 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.888
+Mười máy, ba cấu hình khác nhau: máy văn
+
+2
+00:00:02.888 --> 00:00:05.350
+phòng, máy kiosk, và một máy cũ.
+
+3
+00:00:06.188 --> 00:00:08.662
+SEZOY giải quyết bằng profile — và bạn
+
+4
+00:00:08.662 --> 00:00:10.200
+không phải chọn tay cho từng máy.
+
+5
+00:00:12.100 --> 00:00:14.425
+Mỗi profile ghép hai thứ: điều kiện
+
+6
+00:00:14.425 --> 00:00:16.900
+phần cứng để nhận diện máy, và cấu hình cài đặt
+
+7
+00:00:16.900 --> 00:00:18.350
+sẽ áp dụng khi máy đó boot.
+
+8
+00:00:19.188 --> 00:00:21.200
+Danh sách hiển thị đủ để bạn nhìn ra ngay
+
+9
+00:00:21.200 --> 00:00:24.075
+profile nào đang thắng: độ ưu tiên, tên,
+
+10
+00:00:24.238 --> 00:00:26.425
+preset, điều kiện và các hành động trên
+
+11
+00:00:26.425 --> 00:00:29.488
+từng dòng. Dùng Create New Profile để thêm
+
+12
+00:00:29.488 --> 00:00:31.663
+mới, hoặc Test Match Sandbox để xem điều
+
+13
+00:00:31.663 --> 00:00:33.238
+gì sẽ xảy ra trước khi máy boot.
+
+14
+00:00:39.100 --> 00:00:42.487
+Điều kiện có thể là hãng, model, CPU, dung
+
+15
+00:00:42.487 --> 00:00:44.975
+lượng RAM, dung lượng ổ, tiền tố MAC,
+
+16
+00:00:45.200 --> 00:00:49.488
+vendor hoặc device PCI, hay nền tảng EFI hoặc Legacy.
+
+17
+00:00:50.325 --> 00:00:52.675
+Trong trình sửa profile, bạn thêm một dòng
+
+18
+00:00:52.675 --> 00:00:55.100
+điều kiện, chọn trường, toán tử và giá
+
+19
+00:00:55.100 --> 00:00:57.212
+trị, rồi đánh dấu điều kiện bắt buộc.
+
+20
+00:00:58.050 --> 00:01:00.600
+Với trường số như RAM hay ổ đĩa, bạn có
+
+21
+00:01:00.600 --> 00:01:02.700
+lớn hơn, nhỏ hơn và khoảng giữa.
+
+22
+00:01:03.538 --> 00:01:05.850
+Sau đó chọn chế độ khớp: ALL nghĩa là mọi
+
+23
+00:01:05.850 --> 00:01:08.062
+điều kiện phải đúng; ANY chỉ cần một điều
+
+24
+00:01:08.062 --> 00:01:11.013
+kiện đúng. Chọn đúng chế độ là điều quan
+
+25
+00:01:11.013 --> 00:01:12.700
+trọng nhất để không khớp nhầm máy.
+
+26
+00:01:17.100 --> 00:01:19.475
+Khi nhiều profile cùng khớp, SEZOY chọn
+
+27
+00:01:19.475 --> 00:01:21.200
+profile có độ ưu tiên nhỏ hơn —
+
+28
+00:01:21.338 --> 00:01:24.237
+first match wins. Gợi ý này cũng hiện ngay
+
+29
+00:01:24.237 --> 00:01:26.800
+dưới ô Priority: số nhỏ hơn được khớp
+
+30
+00:01:26.800 --> 00:01:29.963
+trước. Vì vậy hãy để profile đặc thù ở số
+
+31
+00:01:29.963 --> 00:01:32.725
+nhỏ, và một profile tổng quát ở số lớn làm
+
+32
+00:01:32.725 --> 00:01:35.663
+lưới an toàn. Bạn cũng có thể đổi thứ tự
+
+33
+00:01:35.663 --> 00:01:37.200
+dòng bằng nút lên và xuống.
+
+34
+00:01:42.100 --> 00:01:44.562
+Trước khi boot thật, hãy dùng Test Match Sandbox.
+
+35
+00:01:45.400 --> 00:01:47.500
+Nhập thông số phần cứng như máy sẽ báo:
+
+36
+00:01:47.700 --> 00:01:53.137
+hãng, model, CPU, RAM, ổ đĩa, tiền tố MAC và mã PCI.
+
+37
+00:01:53.975 --> 00:01:56.725
+SEZOY sẽ cho biết profile nào khớp, độ ưu
+
+38
+00:01:56.725 --> 00:01:58.887
+tiên thắng, và từng điều kiện cùng giá trị
+
+39
+00:01:58.887 --> 00:02:01.625
+thực tế. Đây là cách kiểm tra nhanh nhất
+
+40
+00:02:01.625 --> 00:02:04.650
+để phát hiện điều kiện quá rộng hoặc độ ưu tiên sai thứ tự.
+
+41
+00:02:12.100 --> 00:02:14.475
+Cuối cùng, gắn một preset Unattend vào
+
+42
+00:02:14.475 --> 00:02:17.975
+profile. Mở dropdown Unattend Preset Tag
+
+43
+00:02:17.975 --> 00:02:20.425
+trong trình sửa profile và chọn preset mà
+
+44
+00:02:20.425 --> 00:02:22.262
+máy dùng profile này sẽ được triển khai
+
+45
+00:02:22.262 --> 00:02:25.250
+cùng. Khi máy khớp profile và boot qua
+
+46
+00:02:25.250 --> 00:02:27.988
+mạng, preset đó được áp dụng — nên bạn
+
+47
+00:02:27.988 --> 00:02:29.538
+không cần chọn preset mỗi lần.
+
+48
+00:02:30.375 --> 00:02:32.788
+Thẻ preset cũng hiện ngay trên bảng Profiles.
+
+49
+00:02:38.100 --> 00:02:40.587
+Unattend Generator là nơi tạo preset.
+
+50
+00:02:41.425 --> 00:02:43.350
+Mỗi tab là một nhóm câu trả lời:
+
+51
+00:02:43.525 --> 00:02:45.987
+deployment profile, thông tin cơ bản,
+
+52
+00:02:46.150 --> 00:02:49.387
+ngôn ngữ và khu vực, domain và mạng, driver và
+
+53
+00:02:49.387 --> 00:02:51.925
+gói cài đặt, tài khoản người dùng, OOBE,
+
+54
+00:02:52.113 --> 00:02:54.475
+tweaks, lệnh đăng nhập đầu tiên, scripts,
+
+55
+00:02:54.663 --> 00:02:56.538
+tính năng Windows và cá nhân hoá.
+
+56
+00:02:57.375 --> 00:03:00.175
+Ví dụ, OOBE Behavior ẩn các màn hình riêng
+
+57
+00:03:00.175 --> 00:03:03.363
+tư và màn hình tài khoản trực tuyến, đồng thời đặt vị trí mạng.
+
+58
+00:03:04.200 --> 00:03:07.025
+Bạn luôn có thể mở XML Preview để xem file
+
+59
+00:03:07.025 --> 00:03:08.938
+unattend được sinh ra trước khi lưu hoặc
+
+60
+00:03:08.938 --> 00:03:10.900
+xuất, nên không có gì là hộp đen.
+
+61
+00:03:19.100 --> 00:03:22.300
+Catalog Manager quản lý những gì được cài kèm Windows.
+
+62
+00:03:23.138 --> 00:03:25.537
+Winget Packages duyệt ứng dụng WinGet trực
+
+63
+00:03:25.537 --> 00:03:27.550
+tiếp, có tìm kiếm và tải xuống.
+
+64
+00:03:28.387 --> 00:03:32.938
+CAB và MSU Updates lấy bản vá từ Microsoft Update Catalog.
+
+65
+00:03:33.775 --> 00:03:36.038
+Custom Entries cho phép bạn thêm driver
+
+66
+00:03:36.038 --> 00:03:38.825
+pack, gói CAB hoặc MSU và ứng dụng của
+
+67
+00:03:38.825 --> 00:03:41.538
+riêng mình, kèm đường dẫn và mã SHA-256.
+
+68
+00:03:42.375 --> 00:03:44.337
+Nhờ vậy một máy mới có thể ra khỏi quy
+
+69
+00:03:44.337 --> 00:03:47.200
+trình với đủ ứng dụng và bản vá, không cần cài tay.
+
+70
+00:03:51.100 --> 00:03:53.663
+Tóm lại: điều kiện nhận diện máy, độ ưu
+
+71
+00:03:53.663 --> 00:03:55.763
+tiên quyết định ai thắng, preset và
+
+72
+00:03:55.763 --> 00:03:57.213
+catalog quyết định cài gì.
+
+73
+00:03:58.050 --> 00:04:00.887
+Tập tiếp theo là vận hành: theo dõi, log,
+
+74
+00:04:01.050 --> 00:04:02.412
+báo cáo và sao lưu.
+
+75
+00:04:03.250 --> 00:04:05.262
+Xem thêm tại tekdt chấm org.

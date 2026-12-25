@@ -1,0 +1,235 @@
+﻿1
+00:00:00,100 --> 00:00:01,887
+Nếu máy khách không nằm trong LAN của
+
+2
+00:00:01,887 --> 00:00:04,350
+bạn — ở một chi nhánh khác, tại nhà khách
+
+3
+00:00:04,350 --> 00:00:07,812
+hàng, hay sau NAT — thì network boot thông thường không tới được.
+
+4
+00:00:08,650 --> 00:00:10,812
+Đó là lúc chế độ Internet xuất hiện.
+
+5
+00:00:13,100 --> 00:00:15,700
+Lý do rất thực tế: tường lửa và modem ở
+
+6
+00:00:15,700 --> 00:00:18,450
+khắp nơi đều đã cho phép cổng 80 và 443 đi
+
+7
+00:00:18,450 --> 00:00:22,000
+qua. Vì vậy chế độ Internet cố ý chỉ dùng
+
+8
+00:00:22,000 --> 00:00:24,938
+hai cổng này. Máy khách kết nối ra ngoài
+
+9
+00:00:24,938 --> 00:00:26,938
+tới dịch vụ SaaS tại tekdt chấm org;
+
+10
+00:00:27,113 --> 00:00:29,288
+Server Connector chạy cạnh máy chủ SEZOY
+
+11
+00:00:29,288 --> 00:00:31,712
+của bạn cũng kết nối tới cùng SaaS đó; và
+
+12
+00:00:31,712 --> 00:00:33,438
+connector chuyển tiếp lưu lượng vào các
+
+13
+00:00:33,438 --> 00:00:34,837
+dịch vụ nội bộ qua loopback.
+
+14
+00:00:35,675 --> 00:00:38,475
+Không cần mở thêm cổng inbound nào trên mạng của bạn.
+
+15
+00:00:41,100 --> 00:00:43,688
+Trong Settings, mục SaaS Connection là nơi
+
+16
+00:00:43,688 --> 00:00:45,975
+máy chủ này khai báo địa chỉ SaaS, tenant
+
+17
+00:00:45,975 --> 00:00:48,575
+UUID và tenant token — cùng với công tắc
+
+18
+00:00:48,575 --> 00:00:51,537
+bật kết nối. Ô token không bao giờ hiện
+
+19
+00:00:51,537 --> 00:00:55,150
+lại bí mật đã lưu; nó chỉ cho biết token đã được lưu mã hoá.
+
+20
+00:00:55,988 --> 00:00:58,700
+Hãy coi UUID và token như thông tin mật:
+
+21
+00:00:58,938 --> 00:01:01,762
+chúng thuộc về phần cài đặt, không thuộc về ảnh chụp màn hình.
+
+22
+00:01:05,100 --> 00:01:07,300
+Trước khi dùng tới nó, hãy bấm Test.
+
+23
+00:01:08,138 --> 00:01:10,088
+Máy chủ lab này hiện báo kiểm tra thất
+
+24
+00:01:10,088 --> 00:01:12,463
+bại — kết nối thất bại, token không hợp
+
+25
+00:01:12,463 --> 00:01:14,375
+lệ — và thể hiện trung thực trong bảng
+
+26
+00:01:14,375 --> 00:01:17,312
+trạng thái: đã bật, đã cấu hình, token đã
+
+27
+00:01:17,312 --> 00:01:20,988
+lưu, lỗi gần nhất, và connector chưa chạy trong chế độ LAN.
+
+28
+00:01:21,825 --> 00:01:24,975
+Sửa lại thông tin, kiểm tra lại, rồi bấm Save.
+
+29
+00:01:28,100 --> 00:01:30,538
+Tài khoản kỹ thuật viên nằm tại tekdt chấm
+
+30
+00:01:30,538 --> 00:01:33,263
+org/saas, trung tâm dịch vụ SEZOY.
+
+31
+00:01:34,100 --> 00:01:36,537
+Có hai khu vực: technician — những người
+
+32
+00:01:36,537 --> 00:01:38,800
+cấp boot token cho máy của khách hàng — và
+
+33
+00:01:38,800 --> 00:01:41,188
+provider, tức tenant sở hữu doanh nghiệp
+
+34
+00:01:41,188 --> 00:01:42,900
+và quản lý đội kỹ thuật viên của mình.
+
+35
+00:01:43,738 --> 00:01:45,938
+Cả hai khu dùng chung một CAPTCHA: giải
+
+36
+00:01:45,938 --> 00:01:49,600
+một lần ở trên, rồi đăng nhập hoặc đăng ký ở khu vực nào cũng được.
+
+37
+00:01:53,100 --> 00:01:55,575
+Để đăng ký technician, bạn cần provider
+
+38
+00:01:55,575 --> 00:01:57,588
+code — chính là tenant slug trong đường
+
+39
+00:01:57,588 --> 00:01:59,625
+link nhà cung cấp gửi cho bạn — cùng tên
+
+40
+00:01:59,625 --> 00:02:03,113
+đăng nhập, họ tên, địa chỉ email và mật khẩu nhập hai lần.
+
+41
+00:02:03,950 --> 00:02:05,475
+Tài khoản được kích hoạt ngay.
+
+42
+00:02:06,312 --> 00:02:08,537
+Form điền rất nhanh, nhưng hãy dùng email
+
+43
+00:02:08,537 --> 00:02:10,837
+thật do bạn quản lý: tài khoản này là thứ
+
+44
+00:02:10,837 --> 00:02:12,688
+cấp token cho các máy bạn triển khai.
+
+45
+00:02:17,100 --> 00:02:19,337
+Đây là portal của technician sau khi đăng
+
+46
+00:02:19,337 --> 00:02:20,837
+nhập, bằng tài khoản test.
+
+47
+00:02:21,675 --> 00:02:24,537
+Nó hiển thị tài khoản, quota còn lại — ở
+
+48
+00:02:24,537 --> 00:02:27,075
+đây là 0 trên 20 máy — và các máy đã được
+
+49
+00:02:27,075 --> 00:02:30,275
+cấp. Để trang bị cho một máy mới, bạn thêm
+
+50
+00:02:30,275 --> 00:02:34,375
+nhãn, ví dụ Accounting PC 01, rồi bấm Issue token.
+
+51
+00:02:35,212 --> 00:02:38,812
+Token gắn với đúng máy đó, nên không phải gõ lại mỗi lần boot.
+
+52
+00:02:42,100 --> 00:02:44,538
+Tóm lại: chế độ Internet chỉ đi ra ngoài
+
+53
+00:02:44,538 --> 00:02:47,025
+qua cổng 80 và 443; SaaS cùng với
+
+54
+00:02:47,025 --> 00:02:49,213
+Server Connector chuyển tải lưu lượng; và
+
+55
+00:02:49,213 --> 00:02:51,400
+tài khoản technician cấp một token riêng
+
+56
+00:02:51,400 --> 00:02:53,713
+cho từng máy. Tập tiếp theo:
+
+57
+00:02:53,863 --> 00:02:56,450
+sezoy-creator — công cụ ghi file boot và
+
+58
+00:02:56,450 --> 00:02:57,787
+token lên USB.
+
+59
+00:02:58,625 --> 00:03:00,625
+Xem thêm tại tekdt chấm org.

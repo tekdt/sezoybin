@@ -1,0 +1,261 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.312
+When you deploy many machines, the question is
+
+2
+00:00:02.325 --> 00:00:05.013
+always the same: which one is downloading, which
+
+3
+00:00:05.025 --> 00:00:07.013
+one is installing, which one is done?
+
+4
+00:00:07.375 --> 00:00:10.850
+SEZOY answers that from one place — and keeps the record, too.
+
+5
+00:00:13.100 --> 00:00:14.788
+The Monitor page is the live view.
+
+6
+00:00:15.150 --> 00:00:17.588
+It has two tabs: Deploying for machines
+
+7
+00:00:17.600 --> 00:00:19.912
+currently booting, and Deployed for machines
+
+8
+00:00:19.925 --> 00:00:22.200
+that checked in recently. The header shows how
+
+9
+00:00:22.213 --> 00:00:24.738
+many clients are online and how often the page
+
+10
+00:00:24.750 --> 00:00:27.588
+refreshes. When nothing is connected, it simply
+
+11
+00:00:27.600 --> 00:00:30.512
+waits. During a live deployment, each client
+
+12
+00:00:30.525 --> 00:00:33.325
+reports its status and progress, with actions
+
+13
+00:00:33.337 --> 00:00:36.150
+like shut down, restart, or start a remote
+
+14
+00:00:36.163 --> 00:00:38.538
+session — each behind a confirmation step.
+
+15
+00:00:44.100 --> 00:00:45.850
+For machines that are not in front of you,
+
+16
+00:00:46.163 --> 00:00:48.400
+Client Logs keeps a record of every boot.
+
+17
+00:00:48.763 --> 00:00:51.225
+The table shows the MAC address, hostname,
+
+18
+00:00:51.562 --> 00:00:54.137
+status, phase, and when the machine was last
+
+19
+00:00:54.150 --> 00:00:57.450
+seen. Search by name, or filter by status,
+
+20
+00:00:57.537 --> 00:00:59.050
+profile, or phase.
+
+21
+00:00:59.412 --> 00:01:01.500
+Then open the Log button on a machine to read
+
+22
+00:01:01.512 --> 00:01:04.575
+its WinPE status log, step by step, with
+
+23
+00:01:04.587 --> 00:01:05.900
+progress and messages.
+
+24
+00:01:11.100 --> 00:01:13.413
+When a rollout is finished, Reports turns the
+
+25
+00:01:13.425 --> 00:01:16.862
+record into a document. Choose a format — CSV,
+
+26
+00:01:17.287 --> 00:01:21.012
+HTML, or PDF — and optionally narrow it by MAC
+
+27
+00:01:21.025 --> 00:01:23.438
+address, date range, or event type.
+
+28
+00:01:23.800 --> 00:01:26.488
+SEZOY generates the file on the spot, and it
+
+29
+00:01:26.500 --> 00:01:29.163
+appears in the list, ready to download and share.
+
+30
+00:01:34.100 --> 00:01:36.450
+Audit Logs answer a different question: who
+
+31
+00:01:36.462 --> 00:01:37.837
+changed what, and when.
+
+32
+00:01:38.200 --> 00:01:40.388
+Filter by event type to see administrative
+
+33
+00:01:40.400 --> 00:01:43.188
+actions, such as creating a profile or issuing
+
+34
+00:01:43.200 --> 00:01:46.488
+an API key. Or filter by MAC address to follow
+
+35
+00:01:46.500 --> 00:01:48.975
+one machine's full history. You can change the
+
+36
+00:01:48.988 --> 00:01:52.475
+page size, move between pages, and export the current view.
+
+37
+00:01:58.100 --> 00:02:00.525
+Backup and Restore protects the configuration
+
+38
+00:02:00.538 --> 00:02:04.062
+itself: the database, profiles, presets, and
+
+39
+00:02:04.075 --> 00:02:06.900
+settings. The Backup tab takes a snapshot on
+
+40
+00:02:06.912 --> 00:02:09.325
+demand and shows whether the database is up to
+
+41
+00:02:09.338 --> 00:02:10.600
+date with the last backup.
+
+42
+00:02:10.963 --> 00:02:13.125
+Automatic backups can run on a schedule.
+
+43
+00:02:13.488 --> 00:02:16.175
+The Restore tab brings a snapshot back — and it
+
+44
+00:02:16.188 --> 00:02:18.238
+warns clearly that restoring overwrites the
+
+45
+00:02:18.250 --> 00:02:20.175
+current database before you proceed.
+
+46
+00:02:25.100 --> 00:02:27.663
+For integrations, API Keys give other systems
+
+47
+00:02:27.675 --> 00:02:29.850
+scoped access without sharing your dashboard
+
+48
+00:02:29.862 --> 00:02:32.162
+login. Create a key with the permissions it
+
+49
+00:02:32.175 --> 00:02:35.637
+needs — read only, read and write, or including
+
+50
+00:02:35.650 --> 00:02:37.700
+control — and optionally an expiry.
+
+51
+00:02:38.062 --> 00:02:40.725
+The key itself is shown only once, so store it
+
+52
+00:02:40.738 --> 00:02:43.962
+safely. The Documentation tab lists every public
+
+53
+00:02:43.975 --> 00:02:46.087
+endpoint and the header used to authenticate.
+
+54
+00:02:51.100 --> 00:02:53.538
+Finally, the Update page shows which version you
+
+55
+00:02:53.550 --> 00:02:55.412
+are running and which channel you are on.
+
+56
+00:02:55.775 --> 00:02:58.388
+Beta is the channel available here; Stable is
+
+57
+00:02:58.400 --> 00:03:00.863
+locked for now. When a newer build is available,
+
+58
+00:03:01.137 --> 00:03:03.887
+you can download and install it, or let SEZOY
+
+59
+00:03:03.900 --> 00:03:06.037
+install automatically after download.
+
+60
+00:03:06.400 --> 00:03:09.600
+And the Changes Log shows exactly what changed in each version.
+
+61
+00:03:15.100 --> 00:03:17.562
+Three habits for operations: watch live in
+
+62
+00:03:17.575 --> 00:03:20.787
+Monitor, trace with Client Logs, Reports, and
+
+63
+00:03:20.800 --> 00:03:23.150
+Audit Logs, and protect the configuration with
+
+64
+00:03:23.162 --> 00:03:26.050
+backups. Next up: Internet mode and the
+
+65
+00:03:26.062 --> 00:03:27.800
+technician account on tekdt dot org.

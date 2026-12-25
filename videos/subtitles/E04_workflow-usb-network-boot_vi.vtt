@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.562
+Mỗi máy một USB, mỗi USB một bản cài —
+
+2
+00:00:03.750 --> 00:00:04.950
+cách cũ rất dễ lẫn.
+
+3
+00:00:05.787 --> 00:00:08.387
+SEZOY gom tất cả vào một workflow ba bước.
+
+4
+00:00:10.100 --> 00:00:12.087
+Trang chủ chia workflow thành ba bước
+
+5
+00:00:12.087 --> 00:00:15.175
+rõ ràng: chọn thiết bị, chọn ISO và cách cài,
+
+6
+00:00:15.338 --> 00:00:18.000
+rồi hoàn tất. Trạng thái từng bước được
+
+7
+00:00:18.000 --> 00:00:21.600
+giữ lại, nên bạn có thể quay lại làm tiếp mà không mất cấu hình.
+
+8
+00:00:25.600 --> 00:00:26.900
+Bước một chọn thiết bị.
+
+9
+00:00:27.737 --> 00:00:30.763
+USB Drive dành cho máy lẻ, không cần mạng.
+
+10
+00:00:31.600 --> 00:00:33.938
+Network Boot dùng card mạng của máy chủ để
+
+11
+00:00:33.938 --> 00:00:35.900
+cả mạng cùng boot — máy khách phải nằm
+
+12
+00:00:35.900 --> 00:00:37.338
+cùng LAN hoặc cùng lớp 2.
+
+13
+00:00:38.175 --> 00:00:40.825
+Internet Boot dành cho máy ở xa, đi qua
+
+14
+00:00:40.825 --> 00:00:43.637
+SaaS và chỉ dùng cổng 443 hoặc 80.
+
+15
+00:00:48.600 --> 00:00:49.913
+Bước hai chọn ISO.
+
+16
+00:00:50.750 --> 00:00:52.562
+Danh sách giữ nhiều ISO cùng lúc —
+
+17
+00:00:52.763 --> 00:00:55.425
+Windows, nhiều bản Linux khác nhau, và cả
+
+18
+00:00:55.425 --> 00:00:57.637
+bộ chẩn đoán phần cứng — nên một máy chủ
+
+19
+00:00:57.637 --> 00:00:59.162
+phục vụ được nhiều môi trường boot.
+
+20
+00:01:00.000 --> 00:01:02.450
+Với Windows, bạn chọn đúng edition.
+
+21
+00:01:03.287 --> 00:01:05.225
+Rồi chọn cách cài: chế độ SEZOY
+
+22
+00:01:05.225 --> 00:01:07.850
+tự chuẩn bị ổ đĩa và áp dụng answer file để cài
+
+23
+00:01:07.850 --> 00:01:10.500
+không cần bấm; chế độ Microsoft Setup chỉ
+
+24
+00:01:10.500 --> 00:01:12.850
+đưa máy vào Windows Setup để bạn tự cài;
+
+25
+00:01:13.025 --> 00:01:14.675
+và chế độ thủ công cho các trường hợp
+
+26
+00:01:14.675 --> 00:01:18.750
+đặc biệt. Máy khách boot được cả Legacy lẫn UEFI.
+
+27
+00:01:23.100 --> 00:01:25.388
+Hai thứ nữa giúp cài đặt thật sự tự động.
+
+28
+00:01:26.225 --> 00:01:28.287
+Auto Disk Selection chọn đúng ổ thay vì
+
+29
+00:01:28.287 --> 00:01:31.262
+đoán, và trong Unattend Generator, preset
+
+30
+00:01:31.262 --> 00:01:33.887
+mang sẵn câu trả lời cho OOBE, tài khoản,
+
+31
+00:01:34.037 --> 00:01:35.275
+ngôn ngữ và driver.
+
+32
+00:01:36.113 --> 00:01:39.387
+Với USB, preset đặt theo từng ISO; với
+
+33
+00:01:39.387 --> 00:01:42.212
+Network Boot, preset lấy từ profile khớp máy.
+
+34
+00:01:44.600 --> 00:01:46.352
+Bước ba là nơi bạn chọn ứng dụng bằng
+
+35
+00:01:46.352 --> 00:01:48.261
+WinGet và xem lại những gì đi vào bản
+
+36
+00:01:48.261 --> 00:01:51.213
+triển khai. Hãy để ý phạm vi: app tick ở
+
+37
+00:01:51.213 --> 00:01:53.077
+đây chỉ áp dụng cho các preset mặc định.
+
+38
+00:01:53.825 --> 00:01:55.811
+Khi mọi thứ đã đúng, bấm Create.
+
+39
+00:01:56.559 --> 00:01:59.394
+Với USB, đây là bước ghi lên ổ — hãy chắc
+
+40
+00:01:59.394 --> 00:02:00.789
+chắn đó không phải ổ hệ thống.
+
+41
+00:02:02.100 --> 00:02:04.337
+Trong lúc chạy, bạn theo dõi tiến độ ngay
+
+42
+00:02:04.337 --> 00:02:07.338
+trên giao diện. Với Network Boot, badge
+
+43
+00:02:07.338 --> 00:02:09.225
+trên trang chủ chuyển xanh khi Boot Server
+
+44
+00:02:09.225 --> 00:02:11.275
+đang hoạt động, và mỗi máy khách xuất hiện
+
+45
+00:02:11.275 --> 00:02:12.925
+trong Monitor với trạng thái riêng.
+
+46
+00:02:14.100 --> 00:02:16.750
+Phía máy khách, firmware — Legacy hay
+
+47
+00:02:16.750 --> 00:02:20.000
+UEFI — tải bootloader qua mạng, vào menu
+
+48
+00:02:20.000 --> 00:02:22.350
+boot, rồi WinPE tải phần còn lại và
+
+49
+00:02:22.350 --> 00:02:26.113
+bắt đầu cài. Không USB, không thao tác tay —
+
+50
+00:02:26.275 --> 00:02:28.012
+miễn là profile khớp đúng máy.
+
+51
+00:02:30.100 --> 00:02:32.800
+Chỉ ba bước: thiết bị, ISO cùng chế độ
+
+52
+00:02:32.800 --> 00:02:34.925
+cài, rồi Create và theo dõi.
+
+53
+00:02:35.763 --> 00:02:37.763
+Tập tiếp theo sẽ đi sâu vào Profiles và
+
+54
+00:02:37.763 --> 00:02:39.938
+Unattend — bộ não quyết định mỗi máy nhận
+
+55
+00:02:39.938 --> 00:02:43.600
+cấu hình nào. Ghé tekdt chấm org để xem thêm.

@@ -1,0 +1,257 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.900
+Đây là lỗi phổ biến nhất khi mới dùng
+
+2
+00:00:01.900 --> 00:00:05.925
+SEZOY: bật Full DHCP trong một mạng đã có router cấp IP.
+
+3
+00:00:06.763 --> 00:00:09.250
+Hai server cùng trả lời một máy khách, và
+
+4
+00:00:09.250 --> 00:00:10.675
+buổi triển khai dừng giữa chừng.
+
+5
+00:00:11.512 --> 00:00:13.825
+SEZOY cảnh báo ngay trong workflow: chỉ
+
+6
+00:00:13.825 --> 00:00:16.587
+dùng Full DHCP trong mạng cô lập, như L2
+
+7
+00:00:16.587 --> 00:00:18.900
+VPN hoặc cáp chéo PC-to-PC.
+
+8
+00:00:23.100 --> 00:00:24.750
+Toàn bộ cấu hình hệ thống nằm trong
+
+9
+00:00:24.750 --> 00:00:26.837
+Settings, chia làm mười ba mục theo ba
+
+10
+00:00:26.837 --> 00:00:29.625
+nhóm: bảo mật và ngôn ngữ, mạng và boot,
+
+11
+00:00:29.838 --> 00:00:32.700
+và vận hành. Tập này tập trung vào nhóm
+
+12
+00:00:32.700 --> 00:00:35.363
+mạng — những mục quyết định máy khách có boot được hay không.
+
+13
+00:00:40.100 --> 00:00:42.188
+SEZOY có ba chế độ DHCP.
+
+14
+00:00:43.025 --> 00:00:46.200
+Full DHCP và ProxyDHCP đều phục vụ boot:
+
+15
+00:00:46.388 --> 00:00:48.938
+Full DHCP tự cấp IP nên chỉ dùng trong
+
+16
+00:00:48.938 --> 00:00:51.738
+mạng cô lập; ProxyDHCP chỉ trả lời phần
+
+17
+00:00:51.738 --> 00:00:53.387
+boot khi router đã cấp IP.
+
+18
+00:00:54.225 --> 00:00:57.125
+Còn External DHCP thì ngược lại: router
+
+19
+00:00:57.125 --> 00:01:00.775
+của bạn lo DHCP và đặt Option 66, 67;
+
+20
+00:01:00.950 --> 00:01:03.875
+SEZOY chỉ phục vụ file boot qua UDP 69 và
+
+21
+00:01:03.875 --> 00:01:05.500
+TCP 6824.
+
+22
+00:01:06.337 --> 00:01:08.525
+Chọn xong, thiết lập được lưu ngay và có
+
+23
+00:01:08.525 --> 00:01:10.875
+hiệu lực ở lần khởi động Boot Server kế tiếp.
+
+24
+00:01:16.100 --> 00:01:18.788
+External DHCP có quy trình an toàn bốn
+
+25
+00:01:18.788 --> 00:01:21.912
+nhịp. Một: chạy preflight để kiểm tra
+
+26
+00:01:21.912 --> 00:01:24.350
+mạng — SEZOY kiểm tra địa chỉ host, file
+
+27
+00:01:24.350 --> 00:01:26.325
+boot và DHCP server tranh chấp.
+
+28
+00:01:27.162 --> 00:01:30.125
+Hai: xem cấu hình router, với snippet sẵn
+
+29
+00:01:30.125 --> 00:01:32.938
+cho dnsmasq, isc và OpenWrt.
+
+30
+00:01:33.775 --> 00:01:35.900
+Ba: xác nhận thay đổi trong hộp thoại
+
+31
+00:01:35.900 --> 00:01:39.562
+rõ ràng. Và nếu có gì sai, quay lại chế độ
+
+32
+00:01:39.562 --> 00:01:42.962
+trước. Mọi thay đổi DHCP chỉ có hiệu lực
+
+33
+00:01:42.962 --> 00:01:44.887
+từ lần khởi động Boot Server kế tiếp.
+
+34
+00:01:48.100 --> 00:01:50.875
+Nói nhanh về Wi-Fi: SEZOY có thể phát
+
+35
+00:01:50.875 --> 00:01:53.400
+Wi-Fi Access Point, nhưng chỉ một số dòng
+
+36
+00:01:53.400 --> 00:01:55.150
+Dell mới hỗ trợ và boot không dây rất
+
+37
+00:01:55.150 --> 00:01:57.575
+chậm. Hãy dùng LAN có dây.
+
+38
+00:02:00.100 --> 00:02:02.962
+Với máy UEFI, SEZOY phục vụ bootloader
+
+39
+00:02:02.962 --> 00:02:05.237
+iPXE để máy khách vào menu boot.
+
+40
+00:02:06.075 --> 00:02:08.900
+Đó là lý do không cần USB: firmware tải
+
+41
+00:02:08.900 --> 00:02:12.350
+bootloader qua mạng, rồi bootloader tải tiếp phần còn lại.
+
+42
+00:02:13.188 --> 00:02:15.975
+Chọn SNP-only first cho Secure Boot, hoặc
+
+43
+00:02:15.975 --> 00:02:18.363
+Full iPXE khi cần đủ bộ driver.
+
+44
+00:02:19.200 --> 00:02:21.038
+Bảng theo từng MAC cho biết mỗi máy thực
+
+45
+00:02:21.038 --> 00:02:22.600
+tế đã nhận bootloader nào.
+
+46
+00:02:25.100 --> 00:02:26.800
+Đây là bản đồ cổng trong LAN.
+
+47
+00:02:27.638 --> 00:02:30.375
+DHCP dùng 67 và 68.
+
+48
+00:02:31.213 --> 00:02:33.637
+TFTP dùng 69 khi cần.
+
+49
+00:02:34.475 --> 00:02:37.000
+Boot HTTP dùng 6824.
+
+50
+00:02:37.838 --> 00:02:41.300
+Dashboard và API dùng 5893 qua HTTPS.
+
+51
+00:02:42.137 --> 00:02:45.500
+Ổ đĩa ảo đi qua 3260 cho iSCSI của WinPE,
+
+52
+00:02:45.675 --> 00:02:48.450
+và 10809 cho NBD của Linux.
+
+53
+00:02:49.288 --> 00:02:51.413
+Tường lửa chỉ cần mở đúng những cổng này.
+
+54
+00:02:55.100 --> 00:02:57.263
+Sau khi đổi bất kỳ thiết lập mạng nào, hãy
+
+55
+00:02:57.263 --> 00:02:59.325
+khởi động lại Boot Server rồi boot thử một
+
+56
+00:02:59.325 --> 00:03:02.125
+máy khách. Changes Log giúp bạn nhớ mình
+
+57
+00:03:02.125 --> 00:03:05.650
+đã đổi gì và khi nào — rất hữu ích khi có nhiều người cùng quản trị.
+
+58
+00:03:09.100 --> 00:03:12.975
+Nhớ kỹ: Full DHCP và ProxyDHCP đều phục vụ
+
+59
+00:03:12.975 --> 00:03:15.500
+boot — Full DHCP chỉ dùng trong mạng cô
+
+60
+00:03:15.500 --> 00:03:18.875
+lập. Khi router đã lo DHCP thì dùng
+
+61
+00:03:18.875 --> 00:03:20.100
+External DHCP.
+
+62
+00:03:20.938 --> 00:03:23.037
+Tập tiếp theo, chúng ta vào Dashboard và
+
+63
+00:03:23.037 --> 00:03:25.212
+quy trình ba bước để tạo USB hoặc
+
+64
+00:03:25.212 --> 00:03:28.738
+Network Boot. Xem thêm tại tekdt chấm org.

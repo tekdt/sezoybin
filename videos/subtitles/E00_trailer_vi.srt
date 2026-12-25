@@ -1,0 +1,39 @@
+﻿1
+00:00:00,100 --> 00:00:03,188
+Một nền tảng. Mọi cách cài đặt.
+
+2
+00:00:05,100 --> 00:00:08,000
+Cài Windows cho cả loạt máy — vẫn đang làm thủ công?
+
+3
+00:00:11,100 --> 00:00:14,625
+Đây là SEZOY — biến PC Windows thành máy chủ triển khai.
+
+4
+00:00:17,100 --> 00:00:20,188
+Ba bước: thiết bị, ISO, và Create.
+
+5
+00:00:23,100 --> 00:00:25,150
+Máy nào cũng tự nhận đúng cấu hình.
+
+6
+00:00:29,100 --> 00:00:31,600
+Theo dõi từng máy, xuất báo cáo khi xong.
+
+7
+00:00:35,100 --> 00:00:38,087
+Máy ở xa vẫn cài được — qua Internet, chỉ
+
+8
+00:00:38,087 --> 00:00:39,550
+443 hoặc 80.
+
+9
+00:00:43,100 --> 00:00:46,475
+Và một công cụ mã nguồn mở để tạo USB mang token.
+
+10
+00:00:49,100 --> 00:00:51,700
+Xem series đầy đủ tại tekdt chấm org.

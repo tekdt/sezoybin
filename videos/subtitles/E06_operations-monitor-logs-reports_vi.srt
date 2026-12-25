@@ -1,0 +1,263 @@
+﻿1
+00:00:00,100 --> 00:00:02,475
+Khi triển khai nhiều máy, câu hỏi luôn là:
+
+2
+00:00:02,663 --> 00:00:05,112
+máy nào đang tải, máy nào đang cài, máy
+
+3
+00:00:05,112 --> 00:00:08,100
+nào xong? SEZOY trả lời câu đó từ một
+
+4
+00:00:08,100 --> 00:00:10,375
+nơi — và lưu lại toàn bộ lịch sử nữa.
+
+5
+00:00:13,100 --> 00:00:15,225
+Trang Monitor là góc nhìn trực tiếp.
+
+6
+00:00:16,062 --> 00:00:18,600
+Nó có hai tab: Deploying cho máy đang
+
+7
+00:00:18,600 --> 00:00:21,162
+boot, và Deployed cho máy vừa báo về gần
+
+8
+00:00:21,162 --> 00:00:23,762
+đây. Phần đầu trang cho biết đang có bao
+
+9
+00:00:23,762 --> 00:00:26,975
+nhiêu client online và trang tự làm mới bao lâu một lần.
+
+10
+00:00:27,812 --> 00:00:30,500
+Khi không có máy nào kết nối, nó chỉ chờ.
+
+11
+00:00:31,337 --> 00:00:33,325
+Khi triển khai thật, từng client báo
+
+12
+00:00:33,325 --> 00:00:35,800
+trạng thái và tiến độ, kèm các hành động như tắt
+
+13
+00:00:35,800 --> 00:00:38,100
+máy, khởi động lại, hay bắt đầu phiên
+
+14
+00:00:38,100 --> 00:00:40,438
+remote — mỗi hành động đều có bước xác nhận.
+
+15
+00:00:44,100 --> 00:00:45,825
+Với những máy không ở ngay trước mắt,
+
+16
+00:00:46,038 --> 00:00:47,925
+Client Logs lưu lại từng lần boot.
+
+17
+00:00:48,763 --> 00:00:51,050
+Bảng hiển thị địa chỉ MAC, hostname,
+
+18
+00:00:51,225 --> 00:00:53,938
+trạng thái, giai đoạn và lần cuối máy được thấy.
+
+19
+00:00:54,775 --> 00:00:56,637
+Bạn tìm theo tên, hoặc lọc theo
+
+20
+00:00:56,637 --> 00:00:58,725
+trạng thái, profile hay giai đoạn.
+
+21
+00:00:59,562 --> 00:01:01,738
+Rồi mở nút Log trên một máy để đọc log
+
+22
+00:01:01,738 --> 00:01:05,413
+WinPE của nó, từng bước một, kèm tiến độ và thông báo.
+
+23
+00:01:11,100 --> 00:01:13,288
+Khi một đợt triển khai kết thúc, Reports
+
+24
+00:01:13,288 --> 00:01:14,712
+biến lịch sử đó thành tài liệu.
+
+25
+00:01:15,550 --> 00:01:19,512
+Chọn định dạng — CSV, HTML hoặc PDF — và
+
+26
+00:01:19,512 --> 00:01:21,575
+tuỳ chọn thu hẹp theo địa chỉ MAC, khoảng
+
+27
+00:01:21,575 --> 00:01:22,988
+ngày, hay loại sự kiện.
+
+28
+00:01:23,825 --> 00:01:26,150
+SEZOY tạo file ngay lập tức, và file xuất
+
+29
+00:01:26,150 --> 00:01:29,062
+hiện trong danh sách, sẵn sàng để tải về và chia sẻ.
+
+30
+00:01:34,100 --> 00:01:36,487
+Audit Logs trả lời một câu hỏi khác: ai đã
+
+31
+00:01:36,487 --> 00:01:38,263
+thay đổi cái gì, và khi nào.
+
+32
+00:01:39,100 --> 00:01:41,125
+Lọc theo loại sự kiện để xem các thao tác
+
+33
+00:01:41,125 --> 00:01:44,162
+quản trị, như tạo profile hay cấp API key.
+
+34
+00:01:45,000 --> 00:01:47,025
+Hoặc lọc theo địa chỉ MAC để theo dõi toàn
+
+35
+00:01:47,025 --> 00:01:48,275
+bộ lịch sử của một máy.
+
+36
+00:01:49,113 --> 00:01:51,400
+Bạn có thể đổi số dòng mỗi trang, chuyển
+
+37
+00:01:51,400 --> 00:01:53,137
+trang, và xuất phần đang xem.
+
+38
+00:01:58,100 --> 00:02:00,575
+Backup và Restore bảo vệ chính cấu hình:
+
+39
+00:02:00,775 --> 00:02:03,638
+cơ sở dữ liệu, profile, preset và thiết
+
+40
+00:02:03,638 --> 00:02:06,738
+lập. Tab Backup tạo bản sao lưu khi bạn
+
+41
+00:02:06,738 --> 00:02:09,925
+muốn và cho biết cơ sở dữ liệu đã được sao lưu mới nhất hay chưa.
+
+42
+00:02:10,762 --> 00:02:12,650
+Có thể bật sao lưu tự động theo lịch.
+
+43
+00:02:13,488 --> 00:02:16,012
+Tab Restore đưa bản sao lưu trở lại — và
+
+44
+00:02:16,012 --> 00:02:18,113
+cảnh báo rõ rằng khôi phục sẽ ghi đè cơ sở
+
+45
+00:02:18,113 --> 00:02:19,950
+dữ liệu hiện tại trước khi bạn tiếp tục.
+
+46
+00:02:25,100 --> 00:02:27,538
+Để tích hợp, API Keys cấp cho hệ thống
+
+47
+00:02:27,538 --> 00:02:29,325
+khác quyền truy cập có giới hạn mà không
+
+48
+00:02:29,325 --> 00:02:30,812
+cần chia sẻ tài khoản dashboard.
+
+49
+00:02:31,650 --> 00:02:33,650
+Hãy tạo khoá với quyền cần thiết — chỉ
+
+50
+00:02:33,650 --> 00:02:36,238
+đọc, đọc và ghi, hoặc có thêm điều khiển —
+
+51
+00:02:36,400 --> 00:02:37,800
+và tuỳ chọn ngày hết hạn.
+
+52
+00:02:38,637 --> 00:02:42,188
+Bản thân khoá chỉ hiện một lần, nên hãy lưu vào nơi an toàn.
+
+53
+00:02:43,025 --> 00:02:45,538
+Tab Documentation liệt kê mọi endpoint
+
+54
+00:02:45,538 --> 00:02:47,375
+công khai và header dùng để xác thực.
+
+55
+00:02:51,100 --> 00:02:53,337
+Cuối cùng, trang Update cho biết bạn đang
+
+56
+00:02:53,337 --> 00:02:55,050
+chạy phiên bản nào và ở kênh nào.
+
+57
+00:02:55,888 --> 00:02:58,537
+Beta là kênh đang dùng ở đây; Stable hiện
+
+58
+00:02:58,537 --> 00:03:01,762
+đang khoá. Khi có bản mới, bạn có thể tải
+
+59
+00:03:01,762 --> 00:03:04,213
+về và cài đặt, hoặc để SEZOY tự cài sau
+
+60
+00:03:04,213 --> 00:03:07,038
+khi tải xong. Và Changes Log cho biết
+
+61
+00:03:07,038 --> 00:03:09,500
+chính xác điều gì đã thay đổi trong từng phiên bản.
+
+62
+00:03:15,100 --> 00:03:17,237
+Ba thói quen vận hành: theo dõi trực tiếp
+
+63
+00:03:17,237 --> 00:03:19,562
+trong Monitor, truy vết bằng Client Logs,
+
+64
+00:03:19,787 --> 00:03:22,375
+Reports và Audit Logs, và bảo vệ cấu hình
+
+65
+00:03:22,375 --> 00:03:25,350
+bằng sao lưu. Tập tiếp theo: chế độ
+
+66
+00:03:25,350 --> 00:03:28,225
+Internet và tài khoản kỹ thuật trên tekdt chấm org.

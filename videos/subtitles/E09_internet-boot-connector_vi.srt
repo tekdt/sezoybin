@@ -1,0 +1,143 @@
+﻿1
+00:00:00,100 --> 00:00:02,612
+Với người dùng, máy vẫn chỉ boot và cài.
+
+2
+00:00:03,450 --> 00:00:07,075
+Nhưng ở chế độ Internet, đằng sau là một đường đi dài hơn nhiều.
+
+3
+00:00:11,100 --> 00:00:12,288
+Đây là toàn cảnh.
+
+4
+00:00:13,125 --> 00:00:15,800
+Máy khách mang token, mở kết nối tới SaaS
+
+5
+00:00:15,800 --> 00:00:17,400
+qua 443 hoặc 80.
+
+6
+00:00:18,237 --> 00:00:20,400
+SaaS nối tới Server Connector chạy cạnh
+
+7
+00:00:20,400 --> 00:00:23,463
+SEZOY. Connector chuyển tiếp vào SEZOY
+
+8
+00:00:23,463 --> 00:00:25,925
+trên loopback, và SEZOY phục vụ ổ đĩa qua
+
+9
+00:00:25,925 --> 00:00:28,050
+iSCSI hoặc NBD như trong LAN.
+
+10
+00:00:32,100 --> 00:00:34,350
+Mỗi boot media mang một token con.
+
+11
+00:00:35,188 --> 00:00:37,588
+Khi máy khởi động, nó dùng token đó để
+
+12
+00:00:37,588 --> 00:00:40,938
+xác thực với SaaS. Nếu token bị thu hồi hoặc
+
+13
+00:00:40,938 --> 00:00:43,238
+hết quota, máy sẽ dừng ngay ở bước này —
+
+14
+00:00:43,400 --> 00:00:45,825
+đó là lý do cần theo dõi quota trong portal.
+
+15
+00:00:50,100 --> 00:00:52,663
+Server Connector rất đơn giản: nó là một
+
+16
+00:00:52,663 --> 00:00:54,562
+ống dẫn byte hai chiều giữa SaaS và dịch
+
+17
+00:00:54,562 --> 00:00:58,338
+vụ nội bộ. Nó không hiểu iSCSI hay NBD,
+
+18
+00:00:58,512 --> 00:01:00,875
+không đọc đĩa, không quyết định gì — nên
+
+19
+00:01:00,875 --> 00:01:02,863
+bề mặt tấn công nhỏ và dễ kiểm tra.
+
+20
+00:01:10,100 --> 00:01:12,712
+Một chi tiết quan trọng: WinPE luôn dùng
+
+21
+00:01:12,712 --> 00:01:15,475
+iSCSI, còn Linux ở giai đoạn đầu luôn dùng
+
+22
+00:01:15,475 --> 00:01:18,425
+NBD. Hai đường khác nhau vì hai môi trường
+
+23
+00:01:18,425 --> 00:01:20,562
+tối giản khác nhau — và cả hai đều đi qua
+
+24
+00:01:20,562 --> 00:01:23,438
+cùng một đường hầm ở cổng 443 và 80 như trên.
+
+25
+00:01:32,100 --> 00:01:34,138
+Khi máy không lên, kiểm tra theo đúng thứ
+
+26
+00:01:34,138 --> 00:01:36,638
+tự: token còn hiệu lực không, SaaS có nhận
+
+27
+00:01:36,638 --> 00:01:38,575
+kết nối không, Connector có đang chạy
+
+28
+00:01:38,575 --> 00:01:41,175
+không, và dịch vụ iSCSI hoặc NBD phía
+
+29
+00:01:41,175 --> 00:01:42,450
+SEZOY có phản hồi không.
+
+30
+00:01:43,287 --> 00:01:45,475
+Đi từ ngoài vào trong sẽ nhanh hơn đoán.
+
+31
+00:01:52,100 --> 00:01:54,975
+Và đó là toàn bộ hệ sinh thái: USB cho máy
+
+32
+00:01:54,975 --> 00:01:57,800
+lẻ, Network Boot cho LAN, Internet Boot
+
+33
+00:01:57,800 --> 00:02:00,650
+cho máy ở xa, với Creator tạo media và
+
+34
+00:02:00,650 --> 00:02:01,900
+Connector nối đường về.
+
+35
+00:02:02,738 --> 00:02:04,175
+Cảm ơn bạn đã theo dõi.
+
+36
+00:02:05,012 --> 00:02:06,850
+Bắt đầu tại tekdt chấm org.

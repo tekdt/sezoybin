@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.225
+To the user, the machine just boots and
+
+2
+00:00:02.237 --> 00:00:05.138
+installs. But in Internet mode, there is a much
+
+3
+00:00:05.150 --> 00:00:06.388
+longer path behind it.
+
+4
+00:00:11.100 --> 00:00:13.513
+Here is the whole picture. The client carries a
+
+5
+00:00:13.525 --> 00:00:17.425
+token and connects to SaaS over 443 or 80.
+
+6
+00:00:17.787 --> 00:00:19.787
+SaaS connects to the Server Connector running
+
+7
+00:00:19.800 --> 00:00:22.750
+next to SEZOY. The Connector relays into SEZOY
+
+8
+00:00:22.762 --> 00:00:25.488
+over loopback, and SEZOY serves the disk over
+
+9
+00:00:25.500 --> 00:00:28.413
+iSCSI or NBD just like on a LAN.
+
+10
+00:00:32.100 --> 00:00:34.337
+Each boot media carries a child token.
+
+11
+00:00:34.700 --> 00:00:36.950
+When the machine starts, it uses that token to
+
+12
+00:00:36.963 --> 00:00:39.925
+authenticate with SaaS. If the token is revoked
+
+13
+00:00:40.000 --> 00:00:42.400
+or the quota is exhausted, the machine stops
+
+14
+00:00:42.412 --> 00:00:45.000
+right here — which is why you watch quota in the portal.
+
+15
+00:00:50.100 --> 00:00:52.688
+The Server Connector is deliberately simple: a
+
+16
+00:00:52.700 --> 00:00:55.237
+two-way byte pipe between SaaS and the local
+
+17
+00:00:55.250 --> 00:00:58.925
+service. It does not understand iSCSI or NBD,
+
+18
+00:00:59.175 --> 00:01:01.613
+does not read disks, and makes no decisions
+
+19
+00:01:01.812 --> 00:01:04.525
+— which keeps the attack surface small and easy to audit.
+
+20
+00:01:10.100 --> 00:01:13.825
+One important detail: WinPE always uses iSCSI,
+
+21
+00:01:14.225 --> 00:01:17.300
+while Linux in its first stage always uses NBD.
+
+22
+00:01:17.662 --> 00:01:19.787
+Two different paths because the two minimal
+
+23
+00:01:19.800 --> 00:01:21.988
+environments differ — and both travel through
+
+24
+00:01:22.000 --> 00:01:25.175
+the same 443 or 80 tunnel above.
+
+25
+00:01:32.100 --> 00:01:34.525
+When a machine does not come up, check in order:
+
+26
+00:01:34.850 --> 00:01:37.425
+is the token still valid, is SaaS receiving the
+
+27
+00:01:37.438 --> 00:01:39.900
+connection, is the Connector running, and is the
+
+28
+00:01:39.912 --> 00:01:43.312
+iSCSI or NBD service on the SEZOY side
+
+29
+00:01:43.325 --> 00:01:46.287
+responding. Going outside-in is faster than guessing.
+
+30
+00:01:52.100 --> 00:01:54.725
+And that is the whole ecosystem: USB for
+
+31
+00:01:54.737 --> 00:01:57.162
+standalone machines, Network Boot for the LAN,
+
+32
+00:01:57.500 --> 00:01:59.912
+Internet Boot for remote machines, with Creator
+
+33
+00:01:59.963 --> 00:02:02.075
+building the media and the Connector carrying
+
+34
+00:02:02.088 --> 00:02:05.525
+the path home. Thanks for watching. Start at tekdt dot org.

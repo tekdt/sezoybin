@@ -1,0 +1,131 @@
+﻿1
+00:00:00,100 --> 00:00:01,938
+Cài Windows một lần thì dễ.
+
+2
+00:00:02,775 --> 00:00:05,975
+Nhưng làm mười lần, trên mười máy khác nhau, thì không.
+
+3
+00:00:09,600 --> 00:00:10,700
+Đây là SEZOY.
+
+4
+00:00:11,538 --> 00:00:13,950
+Một ứng dụng Windows biến PC của bạn thành
+
+5
+00:00:13,950 --> 00:00:15,513
+máy chủ triển khai và bảng điều khiển
+
+6
+00:00:15,513 --> 00:00:18,062
+quản lý — không cần USB cho từng máy.
+
+7
+00:00:23,100 --> 00:00:24,200
+Có ba con đường.
+
+8
+00:00:25,038 --> 00:00:26,775
+USB cho vài máy độc lập.
+
+9
+00:00:27,612 --> 00:00:31,275
+Network Boot cho cả mạng LAN qua PXE, iPXE
+
+10
+00:00:31,275 --> 00:00:36,200
+hoặc HTTP, trên cổng 6824 và 5893.
+
+11
+00:00:37,037 --> 00:00:39,850
+Và Internet Boot cho máy từ xa qua HTTPS
+
+12
+00:00:39,850 --> 00:00:44,400
+443 hoặc HTTP 80 thông qua SaaS và Server Connector.
+
+13
+00:00:49,600 --> 00:00:52,438
+Quy trình gồm ba bước: chọn thiết bị, ISO
+
+14
+00:00:52,438 --> 00:00:54,750
+và chế độ triển khai, rồi nhấn Create.
+
+15
+00:00:55,588 --> 00:00:58,125
+Ở Network Boot, SEZOY tự khớp hồ sơ cho
+
+16
+00:00:58,125 --> 00:01:01,875
+từng máy — hãng, model, RAM, ổ đĩa, card
+
+17
+00:01:01,875 --> 00:01:04,275
+mạng — để mỗi client nhận đúng cấu hình.
+
+18
+00:01:12,100 --> 00:01:14,138
+Chiều sâu nằm bên trong: preset cài
+
+19
+00:01:14,138 --> 00:01:16,862
+tự động, ứng dụng WinGet, driver khớp theo
+
+20
+00:01:16,862 --> 00:01:19,088
+phần cứng; theo dõi client trực tiếp kèm
+
+21
+00:01:19,088 --> 00:01:21,562
+điều khiển từ xa; Linux đa bản phân phối
+
+22
+00:01:21,562 --> 00:01:25,088
+và chẩn đoán phần cứng; cùng nhật ký, báo cáo và sao lưu.
+
+23
+00:01:29,100 --> 00:01:31,000
+SEZOY nằm trong một hệ sinh thái.
+
+24
+00:01:31,837 --> 00:01:34,037
+Trong LAN, nó là máy chủ triển khai của
+
+25
+00:01:34,037 --> 00:01:37,262
+bạn. Qua Internet, tài khoản kỹ thuật viên
+
+26
+00:01:37,262 --> 00:01:40,275
+trên tekdt.org quản lý token, và client
+
+27
+00:01:40,275 --> 00:01:41,875
+kết nối qua Client Connector.
+
+28
+00:01:42,713 --> 00:01:45,462
+Còn sezoy-creator — công cụ mã nguồn mở —
+
+29
+00:01:45,650 --> 00:01:48,700
+tạo USB hoặc đĩa boot mang token cho từng máy.
+
+30
+00:01:53,100 --> 00:01:55,688
+Tóm lại: một bảng điều khiển, ba con đường
+
+31
+00:01:55,688 --> 00:01:58,013
+triển khai, và một hệ sinh thái phía sau.
+
+32
+00:01:58,850 --> 00:02:01,125
+Tiếp theo, hãy cài đặt và chạy SEZOY
+
+33
+00:02:01,125 --> 00:02:04,812
+lần đầu tiên. Tìm hiểu thêm tại tekdt chấm org.

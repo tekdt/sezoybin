@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.288
+One USB per machine, one image per USB — the old
+
+2
+00:00:03.300 --> 00:00:04.725
+way gets confusing fast.
+
+3
+00:00:05.088 --> 00:00:08.000
+SEZOY puts it all into a single three-step workflow.
+
+4
+00:00:10.100 --> 00:00:12.500
+Home splits the workflow into three clear steps:
+
+5
+00:00:12.862 --> 00:00:15.325
+pick the device, pick the ISO and install
+
+6
+00:00:15.338 --> 00:00:18.312
+method, then finish. Each step's state is kept,
+
+7
+00:00:18.713 --> 00:00:21.925
+so you can come back and continue without losing your configuration.
+
+8
+00:00:25.600 --> 00:00:27.150
+Step one picks the device.
+
+9
+00:00:27.513 --> 00:00:30.287
+USB Drive is for standalone machines and needs
+
+10
+00:00:30.300 --> 00:00:32.975
+no network. Network Boot uses the server's
+
+11
+00:00:32.987 --> 00:00:35.613
+network card so the whole LAN boots — clients
+
+12
+00:00:35.625 --> 00:00:37.575
+must be on the same LAN or Layer 2.
+
+13
+00:00:37.938 --> 00:00:40.425
+Internet Boot is for remote machines, going
+
+14
+00:00:40.438 --> 00:00:44.400
+through SaaS and using only ports 443 or 80.
+
+15
+00:00:48.600 --> 00:00:50.075
+Step two picks the ISO.
+
+16
+00:00:50.438 --> 00:00:53.575
+The list holds multiple ISOs at once — Windows,
+
+17
+00:00:53.838 --> 00:00:56.188
+several Linux distributions, and the hardware
+
+18
+00:00:56.200 --> 00:00:59.250
+diagnostics set — so one server can serve many
+
+19
+00:00:59.262 --> 00:01:02.450
+boot environments. For Windows, choose the exact
+
+20
+00:01:02.463 --> 00:01:05.500
+edition. Then choose the install method: SEZOY
+
+21
+00:01:05.512 --> 00:01:07.875
+mode prepares the disk and applies an answer
+
+22
+00:01:07.887 --> 00:01:10.775
+file for a hands-free install; Microsoft Setup
+
+23
+00:01:10.850 --> 00:01:13.188
+just hands the machine to Windows Setup so you
+
+24
+00:01:13.200 --> 00:01:15.775
+drive it yourself; and Manual covers special
+
+25
+00:01:15.788 --> 00:01:19.625
+cases. Clients can boot in both Legacy and UEFI mode.
+
+26
+00:01:23.100 --> 00:01:25.087
+Two more things make the install truly
+
+27
+00:01:25.100 --> 00:01:27.812
+automatic. Auto disk selection picks the right
+
+28
+00:01:27.825 --> 00:01:30.150
+disk instead of guessing, and in the Unattend
+
+29
+00:01:30.162 --> 00:01:32.963
+Generator a preset carries the answers for OOBE,
+
+30
+00:01:33.287 --> 00:01:35.287
+accounts, language and drivers.
+
+31
+00:01:35.650 --> 00:01:39.150
+On USB, the preset is set per ISO; on Network
+
+32
+00:01:39.163 --> 00:01:40.925
+Boot it comes from the matching profile.
+
+33
+00:01:44.600 --> 00:01:46.638
+Step three is where you pick apps with WinGet
+
+34
+00:01:46.688 --> 00:01:48.438
+and review what goes into the deployment.
+
+35
+00:01:48.800 --> 00:01:51.050
+Check the scope: apps ticked here apply to the
+
+36
+00:01:51.062 --> 00:01:53.637
+default presets. When everything looks correct,
+
+37
+00:01:53.800 --> 00:01:56.800
+press Create. For USB, this is the step that
+
+38
+00:01:56.812 --> 00:01:59.725
+writes to the drive — make sure it is not your system disk.
+
+39
+00:02:02.100 --> 00:02:04.612
+While it runs, progress is visible right in the
+
+40
+00:02:04.625 --> 00:02:07.588
+UI. With Network Boot, the Home badge turns
+
+41
+00:02:07.600 --> 00:02:10.175
+green while the Boot Server is active, and each
+
+42
+00:02:10.188 --> 00:02:12.500
+client appears in Monitor with its own status.
+
+43
+00:02:14.100 --> 00:02:17.663
+On the client, the firmware — Legacy or UEFI
+
+44
+00:02:17.925 --> 00:02:19.800
+— fetches the bootloader over the network,
+
+45
+00:02:20.188 --> 00:02:23.088
+reaches the boot menu, then WinPE loads the rest
+
+46
+00:02:23.213 --> 00:02:27.050
+and installation begins. No USB, no manual steps
+
+47
+00:02:27.250 --> 00:02:29.262
+— as long as the profile matches the machine.
+
+48
+00:02:30.100 --> 00:02:33.487
+Just three steps: device, ISO and install mode,
+
+49
+00:02:33.837 --> 00:02:36.650
+then Create and watch. The next episode goes
+
+50
+00:02:36.662 --> 00:02:39.225
+deep into Profiles and Unattend — the brain that
+
+51
+00:02:39.238 --> 00:02:41.562
+decides which machine gets which configuration.
+
+52
+00:02:41.925 --> 00:02:43.412
+Visit tekdt.org for more.

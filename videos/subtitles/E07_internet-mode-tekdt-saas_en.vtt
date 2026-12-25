@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:02.150
+If the client machine is not on your LAN
+
+2
+00:00:02.500 --> 00:00:05.025
+— another branch, a customer's site, a home
+
+3
+00:00:05.037 --> 00:00:07.987
+behind NAT — ordinary network boot cannot reach
+
+4
+00:00:08.000 --> 00:00:10.162
+it. That is where Internet mode comes in.
+
+5
+00:00:13.100 --> 00:00:16.000
+The reason is simple and practical: firewalls
+
+6
+00:00:16.013 --> 00:00:18.825
+and modems everywhere already allow ports 80 and
+
+7
+00:00:18.838 --> 00:00:20.263
+443.
+
+8
+00:00:20.625 --> 00:00:23.075
+So Internet mode deliberately uses only those
+
+9
+00:00:23.088 --> 00:00:25.762
+two. The client connects out to the SaaS service
+
+10
+00:00:25.775 --> 00:00:28.925
+at tekdt.org; the Server Connector running next
+
+11
+00:00:28.938 --> 00:00:31.538
+to your SEZOY server connects to the same SaaS;
+
+12
+00:00:31.825 --> 00:00:33.837
+and the connector relays the traffic into the
+
+13
+00:00:33.850 --> 00:00:35.525
+local services over loopback.
+
+14
+00:00:35.887 --> 00:00:38.400
+No extra inbound port is opened on your network.
+
+15
+00:00:41.100 --> 00:00:43.325
+In Settings, SaaS Connection is where this
+
+16
+00:00:43.337 --> 00:00:45.850
+server declares its SaaS address, its tenant
+
+17
+00:00:45.862 --> 00:00:48.888
+UUID, and its tenant token — and the switch that
+
+18
+00:00:48.900 --> 00:00:51.550
+enables the connection. The token field never
+
+19
+00:00:51.562 --> 00:00:54.262
+shows the stored secret again; it only says the
+
+20
+00:00:54.275 --> 00:00:55.588
+token is stored encrypted.
+
+21
+00:00:55.950 --> 00:00:59.025
+Treat the UUID and token like credentials: they
+
+22
+00:00:59.038 --> 00:01:01.387
+belong in the settings, not in screenshots.
+
+23
+00:01:05.100 --> 00:01:07.075
+Before you rely on it, press Test.
+
+24
+00:01:07.438 --> 00:01:10.050
+This lab server currently reports a failed test
+
+25
+00:01:10.175 --> 00:01:12.975
+— connection failed, invalid token — and shows
+
+26
+00:01:12.987 --> 00:01:15.100
+it honestly in the state panel: enabled,
+
+27
+00:01:15.338 --> 00:01:18.387
+configured, token stored, last error, and the
+
+28
+00:01:18.400 --> 00:01:20.113
+connector not running in LAN mode.
+
+29
+00:01:20.475 --> 00:01:23.125
+Fix the details, test again, then save.
+
+30
+00:01:28.100 --> 00:01:31.712
+The technician account lives at tekdt.org/saas,
+
+31
+00:01:31.913 --> 00:01:34.638
+the SEZOY service hub. There are two areas:
+
+32
+00:01:34.938 --> 00:01:37.475
+technicians, who issue boot tokens for customer
+
+33
+00:01:37.488 --> 00:01:39.887
+machines, and providers — the tenants who own
+
+34
+00:01:39.900 --> 00:01:41.850
+the business and manage their technicians.
+
+35
+00:01:42.213 --> 00:01:44.962
+Both areas share one CAPTCHA: solve it once,
+
+36
+00:01:45.188 --> 00:01:47.438
+then sign in or register in either area.
+
+37
+00:01:53.100 --> 00:01:54.875
+To register as a technician you need your
+
+38
+00:01:54.887 --> 00:01:57.312
+provider code — the tenant slug in the link your
+
+39
+00:01:57.325 --> 00:01:59.925
+provider sent you — plus a username, your full
+
+40
+00:01:59.938 --> 00:02:02.838
+name, an email address, and a password entered
+
+41
+00:02:02.850 --> 00:02:05.750
+twice. The account is activated immediately.
+
+42
+00:02:06.113 --> 00:02:08.425
+The form is quick, but use a real email you
+
+43
+00:02:08.438 --> 00:02:11.975
+control: this account is what issues tokens for the machines you deploy.
+
+44
+00:02:17.100 --> 00:02:19.275
+This is the technician portal after sign-in,
+
+45
+00:02:19.612 --> 00:02:22.375
+using a test account. It shows the account, the
+
+46
+00:02:22.388 --> 00:02:25.037
+remaining quota — here, zero of twenty machines
+
+47
+00:02:25.050 --> 00:02:27.100
+used — and the machines already issued.
+
+48
+00:02:27.463 --> 00:02:29.662
+To equip a new machine you add a label, like
+
+49
+00:02:29.675 --> 00:02:32.588
+Accounting PC 01, and press Issue token.
+
+50
+00:02:32.950 --> 00:02:35.450
+The token is bound to that machine, so it is not
+
+51
+00:02:35.462 --> 00:02:36.825
+typed again on every boot.
+
+52
+00:02:42.100 --> 00:02:44.862
+To recap: Internet mode goes out through ports
+
+53
+00:02:44.913 --> 00:02:49.112
+80 and 443 only; SaaS plus the Server Connector
+
+54
+00:02:49.125 --> 00:02:51.400
+carry the traffic; and a technician account
+
+55
+00:02:51.412 --> 00:02:52.850
+issues one token per machine.
+
+56
+00:02:53.213 --> 00:02:56.200
+Next: sezoy-creator, the tool that writes the
+
+57
+00:02:56.213 --> 00:03:00.750
+boot files — and the token — onto a USB stick. More at tekdt dot org.

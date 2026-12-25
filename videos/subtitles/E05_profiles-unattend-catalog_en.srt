@@ -1,0 +1,295 @@
+﻿1
+00:00:00,100 --> 00:00:02,438
+Ten machines, three different configurations:
+
+2
+00:00:02,788 --> 00:00:05,662
+office desktops, a kiosk, and one old machine.
+
+3
+00:00:06,025 --> 00:00:08,512
+SEZOY solves it with profiles — and you never
+
+4
+00:00:08,525 --> 00:00:09,825
+pick per machine by hand.
+
+5
+00:00:12,100 --> 00:00:14,550
+Each profile pairs two things: hardware
+
+6
+00:00:14,562 --> 00:00:17,037
+conditions that identify a machine, and the
+
+7
+00:00:17,050 --> 00:00:19,487
+install configuration applied when that machine
+
+8
+00:00:19,500 --> 00:00:22,137
+boots. The list shows enough to see at a glance
+
+9
+00:00:22,150 --> 00:00:25,475
+which profile wins: priority, name, preset,
+
+10
+00:00:25,738 --> 00:00:27,838
+conditions, and the actions on each row.
+
+11
+00:00:28,200 --> 00:00:31,350
+Use Create New Profile to add one, or Test Match
+
+12
+00:00:31,363 --> 00:00:34,175
+Sandbox to check what would happen before a machine boots.
+
+13
+00:00:39,100 --> 00:00:42,688
+Conditions can match vendor, model, CPU, RAM
+
+14
+00:00:42,700 --> 00:00:46,525
+size, disk size, MAC prefix, PCI vendor or
+
+15
+00:00:46,550 --> 00:00:49,188
+device, or EFI versus Legacy platform.
+
+16
+00:00:49,550 --> 00:00:52,325
+In the profile editor, add a condition row, pick
+
+17
+00:00:52,338 --> 00:00:55,400
+the field, the operator and the value, and mark
+
+18
+00:00:55,413 --> 00:00:57,837
+whether it is required. For numeric fields like
+
+19
+00:00:57,850 --> 00:01:00,825
+RAM or disk, you get greater-than, less-than and
+
+20
+00:01:00,837 --> 00:01:03,725
+between. Then choose the match mode: ALL means
+
+21
+00:01:03,750 --> 00:01:06,387
+every condition must match; ANY means just one.
+
+22
+00:01:06,750 --> 00:01:08,738
+Choosing the right mode is the single most
+
+23
+00:01:08,750 --> 00:01:11,312
+important thing to avoid matching the wrong machine.
+
+24
+00:01:17,100 --> 00:01:20,013
+When several profiles match, SEZOY picks the one
+
+25
+00:01:20,025 --> 00:01:22,263
+with the lower priority number — first match
+
+26
+00:01:22,275 --> 00:01:24,562
+wins. The same hint appears right under the
+
+27
+00:01:24,575 --> 00:01:27,150
+Priority field: lower number equals matched
+
+28
+00:01:27,162 --> 00:01:30,463
+first. So put specific profiles at low numbers,
+
+29
+00:01:30,675 --> 00:01:32,537
+and keep a catch-all at a high number as a
+
+30
+00:01:32,550 --> 00:01:36,400
+safety net. You can also reorder rows with the up and down buttons.
+
+31
+00:01:42,100 --> 00:01:44,862
+Before a real boot, use the Test Match Sandbox.
+
+32
+00:01:45,225 --> 00:01:47,275
+Enter the hardware details as the machine would
+
+33
+00:01:47,287 --> 00:01:51,475
+report them: manufacturer, product, CPU, RAM,
+
+34
+00:01:51,775 --> 00:01:54,750
+disk, MAC prefix, and PCI IDs.
+
+35
+00:01:55,113 --> 00:01:57,875
+SEZOY then shows which profile would match, the
+
+36
+00:01:57,887 --> 00:01:59,988
+winning priority, and each condition with the
+
+37
+00:02:00,025 --> 00:02:02,925
+actual value it saw. It is the fastest way to
+
+38
+00:02:02,938 --> 00:02:04,962
+catch conditions that are too broad or a
+
+39
+00:02:04,975 --> 00:02:06,438
+priority in the wrong order.
+
+40
+00:02:12,100 --> 00:02:14,413
+Finally, attach an Unattend preset to the
+
+41
+00:02:14,425 --> 00:02:17,600
+profile. Open the Unattend Preset Tag dropdown
+
+42
+00:02:17,612 --> 00:02:19,838
+in the profile editor and pick the preset that
+
+43
+00:02:19,850 --> 00:02:22,075
+clients using this profile will be deployed
+
+44
+00:02:22,088 --> 00:02:24,588
+with. When a machine matches this profile and
+
+45
+00:02:24,600 --> 00:02:27,225
+boots over the network, that preset is applied
+
+46
+00:02:27,613 --> 00:02:30,337
+— so you never pick it per boot. The preset tag
+
+47
+00:02:30,350 --> 00:02:32,550
+is also shown right on the profiles table.
+
+48
+00:02:38,100 --> 00:02:40,237
+The Unattend Generator is where presets are
+
+49
+00:02:40,250 --> 00:02:42,662
+built. Each tab is a group of answers:
+
+50
+00:02:42,950 --> 00:02:46,137
+deployment profile, basic info, language and
+
+51
+00:02:46,150 --> 00:02:49,450
+region, domain and network, driver and package
+
+52
+00:02:49,463 --> 00:02:53,275
+selection, user accounts, OOBE behavior, tweaks,
+
+53
+00:02:53,550 --> 00:02:56,938
+first logon commands, scripts, Windows features,
+
+54
+00:02:57,100 --> 00:03:00,475
+and personalization. For example, OOBE Behavior
+
+55
+00:03:00,488 --> 00:03:02,938
+hides the privacy screens and the online account
+
+56
+00:03:02,950 --> 00:03:05,175
+prompts, and sets the network location.
+
+57
+00:03:05,538 --> 00:03:07,825
+You can always open XML Preview to see the
+
+58
+00:03:07,837 --> 00:03:10,212
+generated unattend file before saving or
+
+59
+00:03:10,225 --> 00:03:12,650
+exporting, so nothing is a black box.
+
+60
+00:03:19,100 --> 00:03:21,300
+Catalog Manager handles what gets installed
+
+61
+00:03:21,325 --> 00:03:24,638
+alongside Windows. Winget Packages browses live
+
+62
+00:03:24,650 --> 00:03:26,588
+WinGet apps, with search and download.
+
+63
+00:03:26,950 --> 00:03:29,787
+CAB and MSU Updates pulls updates from the
+
+64
+00:03:29,800 --> 00:03:31,375
+Microsoft Update Catalog.
+
+65
+00:03:31,738 --> 00:03:33,825
+Custom Entries lets you add your own driver
+
+66
+00:03:33,838 --> 00:03:37,850
+packs, CAB or MSU packages, and applications,
+
+67
+00:03:38,062 --> 00:03:40,863
+with a path and a SHA-256 checksum.
+
+68
+00:03:41,225 --> 00:03:43,350
+That way a new machine leaves the process with
+
+69
+00:03:43,363 --> 00:03:45,500
+its apps and updates already in place.
+
+70
+00:03:51,100 --> 00:03:53,825
+To recap: conditions identify the machine,
+
+71
+00:03:54,050 --> 00:03:56,975
+priority decides who wins, and presets plus the
+
+72
+00:03:56,987 --> 00:03:58,763
+catalog decide what gets installed.
+
+73
+00:03:59,125 --> 00:04:02,700
+Next is operations: monitoring, logs, reports
+
+74
+00:04:02,713 --> 00:04:04,925
+and backups. More at tekdt dot org.

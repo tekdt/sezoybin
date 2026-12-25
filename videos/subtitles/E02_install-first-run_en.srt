@@ -1,0 +1,235 @@
+﻿1
+00:00:00,100 --> 00:00:03,150
+Before you begin, check the basics: a 64-bit
+
+2
+00:00:03,162 --> 00:00:05,478
+Windows machine, administrator rights, enough
+
+3
+00:00:05,490 --> 00:00:08,001
+disk space for your ISO files, and a network
+
+4
+00:00:08,013 --> 00:00:10,914
+card on the same LAN or Layer 2 network as your clients.
+
+5
+00:00:12,100 --> 00:00:14,638
+Install SEZOY like any Windows application.
+
+6
+00:00:15,000 --> 00:00:17,475
+When it starts, open your browser to localhost
+
+7
+00:00:17,487 --> 00:00:20,588
+on port 5893 and sign in with the local
+
+8
+00:00:20,600 --> 00:00:23,350
+password. The management interface opens right
+
+9
+00:00:23,363 --> 00:00:26,137
+after. On first run, Home walks you through
+
+10
+00:00:26,150 --> 00:00:29,312
+three steps: choose the device, choose the ISO,
+
+11
+00:00:29,562 --> 00:00:32,837
+and complete. You can change the password later in Settings.
+
+12
+00:00:37,100 --> 00:00:38,350
+Home is your control center.
+
+13
+00:00:38,712 --> 00:00:41,100
+Across the top are the three deployment steps:
+
+14
+00:00:41,388 --> 00:00:44,400
+Device, ISO, and Complete, with the Create
+
+15
+00:00:44,412 --> 00:00:47,725
+button. Below are four shortcuts: Dashboard for
+
+16
+00:00:47,738 --> 00:00:50,700
+profiles and clients, Monitor for live status,
+
+17
+00:00:50,988 --> 00:00:53,637
+ISO Library for boot images, and Settings.
+
+18
+00:00:54,000 --> 00:00:56,488
+The top-right corner shows Boot Server status
+
+19
+00:00:56,600 --> 00:00:58,587
+— green and Boot Server Active while it is
+
+20
+00:00:58,600 --> 00:01:01,400
+running — next to Close Application and Logout.
+
+21
+00:01:07,100 --> 00:01:09,462
+Dashboard gives you system health at a glance:
+
+22
+00:01:09,812 --> 00:01:13,287
+total clients, active jobs, service status, and
+
+23
+00:01:13,300 --> 00:01:16,625
+server resources such as CPU, RAM and storage.
+
+24
+00:01:16,988 --> 00:01:19,488
+The sidebar takes you further: Profiles for
+
+25
+00:01:19,500 --> 00:01:22,875
+deployment rules, Client Logs, Reports, Audit
+
+26
+00:01:22,887 --> 00:01:25,913
+Logs, Unattend Generator, and Catalog Manager.
+
+27
+00:01:26,275 --> 00:01:28,837
+Below, the deployment profiles table shows each
+
+28
+00:01:28,850 --> 00:01:31,725
+profile's priority, preset, and conditions.
+
+29
+00:01:38,100 --> 00:01:40,250
+Settings holds the rest of the configuration.
+
+30
+00:01:40,612 --> 00:01:42,325
+Change the interface language between
+
+31
+00:01:42,338 --> 00:01:45,463
+Vietnamese, English, Chinese and Japanese.
+
+32
+00:01:45,825 --> 00:01:47,537
+Pick a light or dark appearance.
+
+33
+00:01:47,900 --> 00:01:50,550
+Change the administrator password, and create
+
+34
+00:01:50,600 --> 00:01:53,787
+API keys for integrations — a key is shown only
+
+35
+00:01:53,800 --> 00:01:56,850
+once when created, so copy and store it safely.
+
+36
+00:01:57,212 --> 00:02:00,062
+The Documentation tab lists the API endpoints
+
+37
+00:02:00,075 --> 00:02:02,425
+available to your key. Paste a key into the
+
+38
+00:02:02,438 --> 00:02:06,238
+field to send test requests in this browser tab — the key is not stored.
+
+39
+00:02:10,100 --> 00:02:12,775
+SEZOY also manages the driver packs needed to
+
+40
+00:02:12,788 --> 00:02:15,263
+detect disks, Wi-Fi and hardware during
+
+41
+00:02:15,275 --> 00:02:18,600
+deployment. They cover storage, network, Wi-Fi,
+
+42
+00:02:18,963 --> 00:02:21,850
+Bluetooth, chipset, audio and more.
+
+43
+00:02:22,213 --> 00:02:25,113
+Each pack shows its size and status — downloaded
+
+44
+00:02:25,125 --> 00:02:27,600
+packs carry a green badge, while the rest stay
+
+45
+00:02:27,613 --> 00:02:30,375
+pending. In Update, check the beta channel for a
+
+46
+00:02:30,387 --> 00:02:32,788
+new version, then download and install it.
+
+47
+00:02:33,150 --> 00:02:35,300
+About shows the device fingerprint used for
+
+48
+00:02:35,312 --> 00:02:38,087
+license upgrades, and Changes Log records what
+
+49
+00:02:38,100 --> 00:02:39,337
+changed in each release.
+
+50
+00:02:43,100 --> 00:02:45,638
+Once installed, run through this checklist: in
+
+51
+00:02:45,650 --> 00:02:48,513
+Settings, check the DHCP mode for your network;
+
+52
+00:02:48,888 --> 00:02:51,762
+add your ISOs to the library; create a profile
+
+53
+00:02:51,775 --> 00:02:53,887
+or preset so each machine gets the right
+
+54
+00:02:53,900 --> 00:02:56,938
+configuration; and choose USB or Network Boot
+
+55
+00:02:56,950 --> 00:02:59,562
+from Home. You can change the local password and
+
+56
+00:02:59,575 --> 00:03:02,100
+review API keys in Settings at any time.
+
+57
+00:03:02,462 --> 00:03:04,950
+When a new version is out, Update handles it.
+
+58
+00:03:05,312 --> 00:03:08,488
+The next episode covers networking and DHCP in
+
+59
+00:03:08,500 --> 00:03:12,050
+depth. See you there — and visit tekdt dot org to learn more.

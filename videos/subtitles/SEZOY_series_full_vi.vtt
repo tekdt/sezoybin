@@ -1,0 +1,2045 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:03.188
+Một nền tảng. Mọi cách cài đặt.
+
+2
+00:00:05.100 --> 00:00:08.000
+Cài Windows cho cả loạt máy — vẫn đang làm thủ công?
+
+3
+00:00:11.100 --> 00:00:14.625
+Đây là SEZOY — biến PC Windows thành máy chủ triển khai.
+
+4
+00:00:17.100 --> 00:00:20.188
+Ba bước: thiết bị, ISO, và Create.
+
+5
+00:00:23.100 --> 00:00:25.150
+Máy nào cũng tự nhận đúng cấu hình.
+
+6
+00:00:29.100 --> 00:00:31.600
+Theo dõi từng máy, xuất báo cáo khi xong.
+
+7
+00:00:35.100 --> 00:00:38.087
+Máy ở xa vẫn cài được — qua Internet, chỉ
+
+8
+00:00:38.087 --> 00:00:39.550
+443 hoặc 80.
+
+9
+00:00:43.100 --> 00:00:46.475
+Và một công cụ mã nguồn mở để tạo USB mang token.
+
+10
+00:00:49.100 --> 00:00:51.700
+Xem series đầy đủ tại tekdt chấm org.
+
+11
+00:00:56.100 --> 00:00:57.938
+Cài Windows một lần thì dễ.
+
+12
+00:00:58.775 --> 00:01:01.975
+Nhưng làm mười lần, trên mười máy khác nhau, thì không.
+
+13
+00:01:05.600 --> 00:01:06.700
+Đây là SEZOY.
+
+14
+00:01:07.538 --> 00:01:09.950
+Một ứng dụng Windows biến PC của bạn thành
+
+15
+00:01:09.950 --> 00:01:11.513
+máy chủ triển khai và bảng điều khiển
+
+16
+00:01:11.513 --> 00:01:14.062
+quản lý — không cần USB cho từng máy.
+
+17
+00:01:19.100 --> 00:01:20.200
+Có ba con đường.
+
+18
+00:01:21.038 --> 00:01:22.775
+USB cho vài máy độc lập.
+
+19
+00:01:23.612 --> 00:01:27.275
+Network Boot cho cả mạng LAN qua PXE, iPXE
+
+20
+00:01:27.275 --> 00:01:32.200
+hoặc HTTP, trên cổng 6824 và 5893.
+
+21
+00:01:33.037 --> 00:01:35.850
+Và Internet Boot cho máy từ xa qua HTTPS
+
+22
+00:01:35.850 --> 00:01:40.400
+443 hoặc HTTP 80 thông qua SaaS và Server Connector.
+
+23
+00:01:45.600 --> 00:01:48.438
+Quy trình gồm ba bước: chọn thiết bị, ISO
+
+24
+00:01:48.438 --> 00:01:50.750
+và chế độ triển khai, rồi nhấn Create.
+
+25
+00:01:51.588 --> 00:01:54.125
+Ở Network Boot, SEZOY tự khớp hồ sơ cho
+
+26
+00:01:54.125 --> 00:01:57.875
+từng máy — hãng, model, RAM, ổ đĩa, card
+
+27
+00:01:57.875 --> 00:02:00.275
+mạng — để mỗi client nhận đúng cấu hình.
+
+28
+00:02:08.100 --> 00:02:10.138
+Chiều sâu nằm bên trong: preset cài
+
+29
+00:02:10.138 --> 00:02:12.862
+tự động, ứng dụng WinGet, driver khớp theo
+
+30
+00:02:12.862 --> 00:02:15.088
+phần cứng; theo dõi client trực tiếp kèm
+
+31
+00:02:15.088 --> 00:02:17.562
+điều khiển từ xa; Linux đa bản phân phối
+
+32
+00:02:17.562 --> 00:02:21.088
+và chẩn đoán phần cứng; cùng nhật ký, báo cáo và sao lưu.
+
+33
+00:02:25.100 --> 00:02:27.000
+SEZOY nằm trong một hệ sinh thái.
+
+34
+00:02:27.837 --> 00:02:30.037
+Trong LAN, nó là máy chủ triển khai của
+
+35
+00:02:30.037 --> 00:02:33.262
+bạn. Qua Internet, tài khoản kỹ thuật viên
+
+36
+00:02:33.262 --> 00:02:36.275
+trên tekdt.org quản lý token, và client
+
+37
+00:02:36.275 --> 00:02:37.875
+kết nối qua Client Connector.
+
+38
+00:02:38.713 --> 00:02:41.462
+Còn sezoy-creator — công cụ mã nguồn mở —
+
+39
+00:02:41.650 --> 00:02:44.700
+tạo USB hoặc đĩa boot mang token cho từng máy.
+
+40
+00:02:49.100 --> 00:02:51.688
+Tóm lại: một bảng điều khiển, ba con đường
+
+41
+00:02:51.688 --> 00:02:54.013
+triển khai, và một hệ sinh thái phía sau.
+
+42
+00:02:54.850 --> 00:02:57.125
+Tiếp theo, hãy cài đặt và chạy SEZOY
+
+43
+00:02:57.125 --> 00:03:00.812
+lần đầu tiên. Tìm hiểu thêm tại tekdt chấm org.
+
+44
+00:03:07.200 --> 00:03:09.050
+Trước khi bắt đầu, hãy kiểm tra các điều
+
+45
+00:03:09.050 --> 00:03:12.137
+kiện cơ bản: một máy Windows 64-bit, quyền
+
+46
+00:03:12.137 --> 00:03:14.137
+quản trị viên, đủ dung lượng đĩa cho các
+
+47
+00:03:14.137 --> 00:03:16.637
+file ISO, và card mạng cùng LAN hoặc cùng
+
+48
+00:03:16.637 --> 00:03:17.875
+Layer 2 với máy khách.
+
+49
+00:03:19.200 --> 00:03:21.488
+Cài SEZOY như một ứng dụng Windows thông
+
+50
+00:03:21.488 --> 00:03:24.575
+thường. Khi SEZOY chạy, mở trình duyệt tới
+
+51
+00:03:24.575 --> 00:03:27.850
+localhost cổng 5893 và đăng nhập bằng mật
+
+52
+00:03:27.850 --> 00:03:31.000
+khẩu cục bộ. Giao diện quản trị sẽ mở ra
+
+53
+00:03:31.000 --> 00:03:34.150
+ngay sau đó. Ở lần chạy đầu, trang Home
+
+54
+00:03:34.150 --> 00:03:36.700
+hướng dẫn ba bước: chọn thiết bị, chọn
+
+55
+00:03:36.700 --> 00:03:38.088
+ISO, và hoàn tất.
+
+56
+00:03:38.925 --> 00:03:41.088
+Bạn có thể đổi mật khẩu sau trong Settings.
+
+57
+00:03:44.200 --> 00:03:45.937
+Home là trung tâm điều khiển.
+
+58
+00:03:46.775 --> 00:03:49.225
+Phía trên là ba bước triển khai: Device,
+
+59
+00:03:49.412 --> 00:03:51.650
+ISO và Complete, cùng nút Create.
+
+60
+00:03:52.487 --> 00:03:54.662
+Bên dưới là bốn lối tắt: Dashboard để
+
+61
+00:03:54.662 --> 00:03:57.400
+quản lý profile và máy khách, Monitor để xem
+
+62
+00:03:57.400 --> 00:03:59.475
+trạng thái trực tiếp, thư viện ISO để
+
+63
+00:03:59.475 --> 00:04:01.338
+quản lý ảnh boot, và Settings.
+
+64
+00:04:02.175 --> 00:04:03.838
+Góc trên bên phải hiển thị trạng thái
+
+65
+00:04:03.838 --> 00:04:05.937
+Boot Server — xanh với dòng Boot Server
+
+66
+00:04:05.937 --> 00:04:08.325
+Active khi máy chủ đang chạy — cùng nút
+
+67
+00:04:08.325 --> 00:04:09.588
+đóng ứng dụng và đăng xuất.
+
+68
+00:04:14.200 --> 00:04:15.987
+Dashboard cho bạn sức khỏe hệ thống ngay
+
+69
+00:04:15.987 --> 00:04:18.337
+lập tức: tổng số máy khách, tác vụ đang
+
+70
+00:04:18.337 --> 00:04:20.212
+chạy, trạng thái dịch vụ và tài nguyên
+
+71
+00:04:20.212 --> 00:04:22.813
+máy chủ như CPU, RAM và bộ nhớ.
+
+72
+00:04:23.650 --> 00:04:25.938
+Thanh bên đưa bạn đi xa hơn: Profiles cho
+
+73
+00:04:25.938 --> 00:04:27.963
+quy tắc triển khai, nhật ký máy khách,
+
+74
+00:04:28.188 --> 00:04:31.450
+báo cáo, nhật ký kiểm toán, Unattend Generator
+
+75
+00:04:31.450 --> 00:04:32.850
+và Catalog Manager.
+
+76
+00:04:33.687 --> 00:04:36.050
+Bên dưới, bảng profile triển khai hiển thị
+
+77
+00:04:36.050 --> 00:04:39.075
+độ ưu tiên, preset và điều kiện của từng profile.
+
+78
+00:04:45.200 --> 00:04:47.200
+Settings chứa phần cấu hình còn lại.
+
+79
+00:04:48.038 --> 00:04:49.875
+Đổi ngôn ngữ giao diện giữa tiếng Việt,
+
+80
+00:04:50.075 --> 00:04:51.962
+English, tiếng Trung và tiếng Nhật.
+
+81
+00:04:52.800 --> 00:04:54.525
+Chọn giao diện sáng hoặc tối.
+
+82
+00:04:55.362 --> 00:04:58.075
+Đổi mật khẩu quản trị, và tạo API key cho
+
+83
+00:04:58.075 --> 00:05:00.075
+tích hợp — key chỉ hiển thị một lần khi
+
+84
+00:05:00.075 --> 00:05:02.538
+tạo, nên hãy sao chép và lưu an toàn.
+
+85
+00:05:03.375 --> 00:05:07.412
+Tab Documentation liệt kê các endpoint API cho key của bạn.
+
+86
+00:05:08.250 --> 00:05:10.612
+Dán key vào ô để thử gửi yêu cầu trong tab
+
+87
+00:05:10.612 --> 00:05:12.538
+trình duyệt — key không được lưu lại.
+
+88
+00:05:17.200 --> 00:05:19.488
+SEZOY cũng quản lý các gói driver cần
+
+89
+00:05:19.488 --> 00:05:21.912
+thiết để nhận diện ổ đĩa, Wi-Fi và
+
+90
+00:05:21.912 --> 00:05:23.525
+phần cứng trong quá trình triển khai.
+
+91
+00:05:24.363 --> 00:05:28.100
+Chúng gồm lưu trữ, mạng, Wi-Fi, Bluetooth,
+
+92
+00:05:28.275 --> 00:05:29.563
+chipset và âm thanh.
+
+93
+00:05:30.400 --> 00:05:31.938
+Mỗi gói hiển thị dung lượng và
+
+94
+00:05:31.938 --> 00:05:35.687
+trạng thái — gói đã tải có nhãn xanh, các gói còn lại đang chờ.
+
+95
+00:05:36.525 --> 00:05:39.025
+Trong Update, hãy kiểm tra kênh Beta xem
+
+96
+00:05:39.025 --> 00:05:41.213
+có phiên bản mới, rồi tải và cài đặt.
+
+97
+00:05:42.050 --> 00:05:44.100
+About hiển thị fingerprint thiết bị dùng
+
+98
+00:05:44.100 --> 00:05:46.162
+khi nâng cấp giấy phép, còn Changes Log
+
+99
+00:05:46.162 --> 00:05:48.412
+ghi lại những gì đã thay đổi trong mỗi phiên bản.
+
+100
+00:05:50.200 --> 00:05:52.100
+Sau khi cài xong, hãy đi qua danh sách
+
+101
+00:05:52.100 --> 00:05:54.900
+này: trong Settings, kiểm tra chế độ DHCP
+
+102
+00:05:54.900 --> 00:05:57.325
+cho mạng của bạn; thêm ISO vào thư viện;
+
+103
+00:05:57.512 --> 00:05:59.675
+tạo profile hoặc preset để mỗi máy nhận
+
+104
+00:05:59.675 --> 00:06:01.875
+đúng cấu hình; rồi chọn USB hay
+
+105
+00:06:01.875 --> 00:06:03.262
+Network Boot từ trang Home.
+
+106
+00:06:04.100 --> 00:06:06.687
+Bạn có thể đổi mật khẩu và xem lại API key
+
+107
+00:06:06.687 --> 00:06:08.263
+trong Settings bất cứ lúc nào.
+
+108
+00:06:09.100 --> 00:06:11.625
+Khi có phiên bản mới, Update sẽ lo việc
+
+109
+00:06:11.625 --> 00:06:14.500
+cập nhật. Tập tiếp theo sẽ đi sâu vào phần
+
+110
+00:06:14.500 --> 00:06:15.725
+mạng và DHCP.
+
+111
+00:06:16.562 --> 00:06:20.000
+Hẹn gặp bạn ở đó — và ghé tekdt chấm org để biết thêm.
+
+112
+00:06:22.210 --> 00:06:24.010
+Đây là lỗi phổ biến nhất khi mới dùng
+
+113
+00:06:24.010 --> 00:06:28.035
+SEZOY: bật Full DHCP trong một mạng đã có router cấp IP.
+
+114
+00:06:28.873 --> 00:06:31.360
+Hai server cùng trả lời một máy khách, và
+
+115
+00:06:31.360 --> 00:06:32.785
+buổi triển khai dừng giữa chừng.
+
+116
+00:06:33.622 --> 00:06:35.935
+SEZOY cảnh báo ngay trong workflow: chỉ
+
+117
+00:06:35.935 --> 00:06:38.697
+dùng Full DHCP trong mạng cô lập, như L2
+
+118
+00:06:38.697 --> 00:06:41.010
+VPN hoặc cáp chéo PC-to-PC.
+
+119
+00:06:45.210 --> 00:06:46.860
+Toàn bộ cấu hình hệ thống nằm trong
+
+120
+00:06:46.860 --> 00:06:48.947
+Settings, chia làm mười ba mục theo ba
+
+121
+00:06:48.947 --> 00:06:51.735
+nhóm: bảo mật và ngôn ngữ, mạng và boot,
+
+122
+00:06:51.948 --> 00:06:54.810
+và vận hành. Tập này tập trung vào nhóm
+
+123
+00:06:54.810 --> 00:06:57.473
+mạng — những mục quyết định máy khách có boot được hay không.
+
+124
+00:07:02.210 --> 00:07:04.298
+SEZOY có ba chế độ DHCP.
+
+125
+00:07:05.135 --> 00:07:08.310
+Full DHCP và ProxyDHCP đều phục vụ boot:
+
+126
+00:07:08.498 --> 00:07:11.048
+Full DHCP tự cấp IP nên chỉ dùng trong
+
+127
+00:07:11.048 --> 00:07:13.848
+mạng cô lập; ProxyDHCP chỉ trả lời phần
+
+128
+00:07:13.848 --> 00:07:15.497
+boot khi router đã cấp IP.
+
+129
+00:07:16.335 --> 00:07:19.235
+Còn External DHCP thì ngược lại: router
+
+130
+00:07:19.235 --> 00:07:22.885
+của bạn lo DHCP và đặt Option 66, 67;
+
+131
+00:07:23.060 --> 00:07:25.985
+SEZOY chỉ phục vụ file boot qua UDP 69 và
+
+132
+00:07:25.985 --> 00:07:27.610
+TCP 6824.
+
+133
+00:07:28.447 --> 00:07:30.635
+Chọn xong, thiết lập được lưu ngay và có
+
+134
+00:07:30.635 --> 00:07:32.985
+hiệu lực ở lần khởi động Boot Server kế tiếp.
+
+135
+00:07:38.210 --> 00:07:40.898
+External DHCP có quy trình an toàn bốn
+
+136
+00:07:40.898 --> 00:07:44.022
+nhịp. Một: chạy preflight để kiểm tra
+
+137
+00:07:44.022 --> 00:07:46.460
+mạng — SEZOY kiểm tra địa chỉ host, file
+
+138
+00:07:46.460 --> 00:07:48.435
+boot và DHCP server tranh chấp.
+
+139
+00:07:49.272 --> 00:07:52.235
+Hai: xem cấu hình router, với snippet sẵn
+
+140
+00:07:52.235 --> 00:07:55.048
+cho dnsmasq, isc và OpenWrt.
+
+141
+00:07:55.885 --> 00:07:58.010
+Ba: xác nhận thay đổi trong hộp thoại
+
+142
+00:07:58.010 --> 00:08:01.672
+rõ ràng. Và nếu có gì sai, quay lại chế độ
+
+143
+00:08:01.672 --> 00:08:05.072
+trước. Mọi thay đổi DHCP chỉ có hiệu lực
+
+144
+00:08:05.072 --> 00:08:06.997
+từ lần khởi động Boot Server kế tiếp.
+
+145
+00:08:10.210 --> 00:08:12.985
+Nói nhanh về Wi-Fi: SEZOY có thể phát
+
+146
+00:08:12.985 --> 00:08:15.510
+Wi-Fi Access Point, nhưng chỉ một số dòng
+
+147
+00:08:15.510 --> 00:08:17.260
+Dell mới hỗ trợ và boot không dây rất
+
+148
+00:08:17.260 --> 00:08:19.685
+chậm. Hãy dùng LAN có dây.
+
+149
+00:08:22.210 --> 00:08:25.072
+Với máy UEFI, SEZOY phục vụ bootloader
+
+150
+00:08:25.072 --> 00:08:27.347
+iPXE để máy khách vào menu boot.
+
+151
+00:08:28.185 --> 00:08:31.010
+Đó là lý do không cần USB: firmware tải
+
+152
+00:08:31.010 --> 00:08:34.460
+bootloader qua mạng, rồi bootloader tải tiếp phần còn lại.
+
+153
+00:08:35.298 --> 00:08:38.085
+Chọn SNP-only first cho Secure Boot, hoặc
+
+154
+00:08:38.085 --> 00:08:40.473
+Full iPXE khi cần đủ bộ driver.
+
+155
+00:08:41.310 --> 00:08:43.148
+Bảng theo từng MAC cho biết mỗi máy thực
+
+156
+00:08:43.148 --> 00:08:44.710
+tế đã nhận bootloader nào.
+
+157
+00:08:47.210 --> 00:08:48.910
+Đây là bản đồ cổng trong LAN.
+
+158
+00:08:49.748 --> 00:08:52.485
+DHCP dùng 67 và 68.
+
+159
+00:08:53.323 --> 00:08:55.747
+TFTP dùng 69 khi cần.
+
+160
+00:08:56.585 --> 00:08:59.110
+Boot HTTP dùng 6824.
+
+161
+00:08:59.948 --> 00:09:03.410
+Dashboard và API dùng 5893 qua HTTPS.
+
+162
+00:09:04.247 --> 00:09:07.610
+Ổ đĩa ảo đi qua 3260 cho iSCSI của WinPE,
+
+163
+00:09:07.785 --> 00:09:10.560
+và 10809 cho NBD của Linux.
+
+164
+00:09:11.398 --> 00:09:13.523
+Tường lửa chỉ cần mở đúng những cổng này.
+
+165
+00:09:17.210 --> 00:09:19.373
+Sau khi đổi bất kỳ thiết lập mạng nào, hãy
+
+166
+00:09:19.373 --> 00:09:21.435
+khởi động lại Boot Server rồi boot thử một
+
+167
+00:09:21.435 --> 00:09:24.235
+máy khách. Changes Log giúp bạn nhớ mình
+
+168
+00:09:24.235 --> 00:09:27.760
+đã đổi gì và khi nào — rất hữu ích khi có nhiều người cùng quản trị.
+
+169
+00:09:31.210 --> 00:09:35.085
+Nhớ kỹ: Full DHCP và ProxyDHCP đều phục vụ
+
+170
+00:09:35.085 --> 00:09:37.610
+boot — Full DHCP chỉ dùng trong mạng cô
+
+171
+00:09:37.610 --> 00:09:40.985
+lập. Khi router đã lo DHCP thì dùng
+
+172
+00:09:40.985 --> 00:09:42.210
+External DHCP.
+
+173
+00:09:43.048 --> 00:09:45.147
+Tập tiếp theo, chúng ta vào Dashboard và
+
+174
+00:09:45.147 --> 00:09:47.322
+quy trình ba bước để tạo USB hoặc
+
+175
+00:09:47.322 --> 00:09:50.848
+Network Boot. Xem thêm tại tekdt chấm org.
+
+176
+00:09:53.220 --> 00:09:56.682
+Mỗi máy một USB, mỗi USB một bản cài —
+
+177
+00:09:56.870 --> 00:09:58.070
+cách cũ rất dễ lẫn.
+
+178
+00:09:58.907 --> 00:10:01.507
+SEZOY gom tất cả vào một workflow ba bước.
+
+179
+00:10:03.220 --> 00:10:05.207
+Trang chủ chia workflow thành ba bước
+
+180
+00:10:05.207 --> 00:10:08.295
+rõ ràng: chọn thiết bị, chọn ISO và cách cài,
+
+181
+00:10:08.458 --> 00:10:11.120
+rồi hoàn tất. Trạng thái từng bước được
+
+182
+00:10:11.120 --> 00:10:14.720
+giữ lại, nên bạn có thể quay lại làm tiếp mà không mất cấu hình.
+
+183
+00:10:18.720 --> 00:10:20.020
+Bước một chọn thiết bị.
+
+184
+00:10:20.857 --> 00:10:23.883
+USB Drive dành cho máy lẻ, không cần mạng.
+
+185
+00:10:24.720 --> 00:10:27.058
+Network Boot dùng card mạng của máy chủ để
+
+186
+00:10:27.058 --> 00:10:29.020
+cả mạng cùng boot — máy khách phải nằm
+
+187
+00:10:29.020 --> 00:10:30.458
+cùng LAN hoặc cùng lớp 2.
+
+188
+00:10:31.295 --> 00:10:33.945
+Internet Boot dành cho máy ở xa, đi qua
+
+189
+00:10:33.945 --> 00:10:36.757
+SaaS và chỉ dùng cổng 443 hoặc 80.
+
+190
+00:10:41.720 --> 00:10:43.033
+Bước hai chọn ISO.
+
+191
+00:10:43.870 --> 00:10:45.682
+Danh sách giữ nhiều ISO cùng lúc —
+
+192
+00:10:45.883 --> 00:10:48.545
+Windows, nhiều bản Linux khác nhau, và cả
+
+193
+00:10:48.545 --> 00:10:50.757
+bộ chẩn đoán phần cứng — nên một máy chủ
+
+194
+00:10:50.757 --> 00:10:52.282
+phục vụ được nhiều môi trường boot.
+
+195
+00:10:53.120 --> 00:10:55.570
+Với Windows, bạn chọn đúng edition.
+
+196
+00:10:56.407 --> 00:10:58.345
+Rồi chọn cách cài: chế độ SEZOY
+
+197
+00:10:58.345 --> 00:11:00.970
+tự chuẩn bị ổ đĩa và áp dụng answer file để cài
+
+198
+00:11:00.970 --> 00:11:03.620
+không cần bấm; chế độ Microsoft Setup chỉ
+
+199
+00:11:03.620 --> 00:11:05.970
+đưa máy vào Windows Setup để bạn tự cài;
+
+200
+00:11:06.145 --> 00:11:07.795
+và chế độ thủ công cho các trường hợp
+
+201
+00:11:07.795 --> 00:11:11.870
+đặc biệt. Máy khách boot được cả Legacy lẫn UEFI.
+
+202
+00:11:16.220 --> 00:11:18.508
+Hai thứ nữa giúp cài đặt thật sự tự động.
+
+203
+00:11:19.345 --> 00:11:21.407
+Auto Disk Selection chọn đúng ổ thay vì
+
+204
+00:11:21.407 --> 00:11:24.382
+đoán, và trong Unattend Generator, preset
+
+205
+00:11:24.382 --> 00:11:27.007
+mang sẵn câu trả lời cho OOBE, tài khoản,
+
+206
+00:11:27.157 --> 00:11:28.395
+ngôn ngữ và driver.
+
+207
+00:11:29.233 --> 00:11:32.507
+Với USB, preset đặt theo từng ISO; với
+
+208
+00:11:32.507 --> 00:11:35.332
+Network Boot, preset lấy từ profile khớp máy.
+
+209
+00:11:37.720 --> 00:11:39.472
+Bước ba là nơi bạn chọn ứng dụng bằng
+
+210
+00:11:39.472 --> 00:11:41.381
+WinGet và xem lại những gì đi vào bản
+
+211
+00:11:41.381 --> 00:11:44.333
+triển khai. Hãy để ý phạm vi: app tick ở
+
+212
+00:11:44.333 --> 00:11:46.197
+đây chỉ áp dụng cho các preset mặc định.
+
+213
+00:11:46.945 --> 00:11:48.931
+Khi mọi thứ đã đúng, bấm Create.
+
+214
+00:11:49.679 --> 00:11:52.514
+Với USB, đây là bước ghi lên ổ — hãy chắc
+
+215
+00:11:52.514 --> 00:11:53.909
+chắn đó không phải ổ hệ thống.
+
+216
+00:11:55.220 --> 00:11:57.457
+Trong lúc chạy, bạn theo dõi tiến độ ngay
+
+217
+00:11:57.457 --> 00:12:00.458
+trên giao diện. Với Network Boot, badge
+
+218
+00:12:00.458 --> 00:12:02.345
+trên trang chủ chuyển xanh khi Boot Server
+
+219
+00:12:02.345 --> 00:12:04.395
+đang hoạt động, và mỗi máy khách xuất hiện
+
+220
+00:12:04.395 --> 00:12:06.045
+trong Monitor với trạng thái riêng.
+
+221
+00:12:07.220 --> 00:12:09.870
+Phía máy khách, firmware — Legacy hay
+
+222
+00:12:09.870 --> 00:12:13.120
+UEFI — tải bootloader qua mạng, vào menu
+
+223
+00:12:13.120 --> 00:12:15.470
+boot, rồi WinPE tải phần còn lại và
+
+224
+00:12:15.470 --> 00:12:19.233
+bắt đầu cài. Không USB, không thao tác tay —
+
+225
+00:12:19.395 --> 00:12:21.132
+miễn là profile khớp đúng máy.
+
+226
+00:12:23.220 --> 00:12:25.920
+Chỉ ba bước: thiết bị, ISO cùng chế độ
+
+227
+00:12:25.920 --> 00:12:28.045
+cài, rồi Create và theo dõi.
+
+228
+00:12:28.883 --> 00:12:30.883
+Tập tiếp theo sẽ đi sâu vào Profiles và
+
+229
+00:12:30.883 --> 00:12:33.058
+Unattend — bộ não quyết định mỗi máy nhận
+
+230
+00:12:33.058 --> 00:12:36.720
+cấu hình nào. Ghé tekdt chấm org để xem thêm.
+
+231
+00:12:38.230 --> 00:12:41.018
+Mười máy, ba cấu hình khác nhau: máy văn
+
+232
+00:12:41.018 --> 00:12:43.480
+phòng, máy kiosk, và một máy cũ.
+
+233
+00:12:44.318 --> 00:12:46.792
+SEZOY giải quyết bằng profile — và bạn
+
+234
+00:12:46.792 --> 00:12:48.330
+không phải chọn tay cho từng máy.
+
+235
+00:12:50.230 --> 00:12:52.555
+Mỗi profile ghép hai thứ: điều kiện
+
+236
+00:12:52.555 --> 00:12:55.030
+phần cứng để nhận diện máy, và cấu hình cài đặt
+
+237
+00:12:55.030 --> 00:12:56.480
+sẽ áp dụng khi máy đó boot.
+
+238
+00:12:57.318 --> 00:12:59.330
+Danh sách hiển thị đủ để bạn nhìn ra ngay
+
+239
+00:12:59.330 --> 00:13:02.205
+profile nào đang thắng: độ ưu tiên, tên,
+
+240
+00:13:02.368 --> 00:13:04.555
+preset, điều kiện và các hành động trên
+
+241
+00:13:04.555 --> 00:13:07.618
+từng dòng. Dùng Create New Profile để thêm
+
+242
+00:13:07.618 --> 00:13:09.793
+mới, hoặc Test Match Sandbox để xem điều
+
+243
+00:13:09.793 --> 00:13:11.368
+gì sẽ xảy ra trước khi máy boot.
+
+244
+00:13:17.230 --> 00:13:20.617
+Điều kiện có thể là hãng, model, CPU, dung
+
+245
+00:13:20.617 --> 00:13:23.105
+lượng RAM, dung lượng ổ, tiền tố MAC,
+
+246
+00:13:23.330 --> 00:13:27.618
+vendor hoặc device PCI, hay nền tảng EFI hoặc Legacy.
+
+247
+00:13:28.455 --> 00:13:30.805
+Trong trình sửa profile, bạn thêm một dòng
+
+248
+00:13:30.805 --> 00:13:33.230
+điều kiện, chọn trường, toán tử và giá
+
+249
+00:13:33.230 --> 00:13:35.342
+trị, rồi đánh dấu điều kiện bắt buộc.
+
+250
+00:13:36.180 --> 00:13:38.730
+Với trường số như RAM hay ổ đĩa, bạn có
+
+251
+00:13:38.730 --> 00:13:40.830
+lớn hơn, nhỏ hơn và khoảng giữa.
+
+252
+00:13:41.668 --> 00:13:43.980
+Sau đó chọn chế độ khớp: ALL nghĩa là mọi
+
+253
+00:13:43.980 --> 00:13:46.192
+điều kiện phải đúng; ANY chỉ cần một điều
+
+254
+00:13:46.192 --> 00:13:49.143
+kiện đúng. Chọn đúng chế độ là điều quan
+
+255
+00:13:49.143 --> 00:13:50.830
+trọng nhất để không khớp nhầm máy.
+
+256
+00:13:55.230 --> 00:13:57.605
+Khi nhiều profile cùng khớp, SEZOY chọn
+
+257
+00:13:57.605 --> 00:13:59.330
+profile có độ ưu tiên nhỏ hơn —
+
+258
+00:13:59.468 --> 00:14:02.367
+first match wins. Gợi ý này cũng hiện ngay
+
+259
+00:14:02.367 --> 00:14:04.930
+dưới ô Priority: số nhỏ hơn được khớp
+
+260
+00:14:04.930 --> 00:14:08.093
+trước. Vì vậy hãy để profile đặc thù ở số
+
+261
+00:14:08.093 --> 00:14:10.855
+nhỏ, và một profile tổng quát ở số lớn làm
+
+262
+00:14:10.855 --> 00:14:13.793
+lưới an toàn. Bạn cũng có thể đổi thứ tự
+
+263
+00:14:13.793 --> 00:14:15.330
+dòng bằng nút lên và xuống.
+
+264
+00:14:20.230 --> 00:14:22.692
+Trước khi boot thật, hãy dùng Test Match Sandbox.
+
+265
+00:14:23.530 --> 00:14:25.630
+Nhập thông số phần cứng như máy sẽ báo:
+
+266
+00:14:25.830 --> 00:14:31.267
+hãng, model, CPU, RAM, ổ đĩa, tiền tố MAC và mã PCI.
+
+267
+00:14:32.105 --> 00:14:34.855
+SEZOY sẽ cho biết profile nào khớp, độ ưu
+
+268
+00:14:34.855 --> 00:14:37.017
+tiên thắng, và từng điều kiện cùng giá trị
+
+269
+00:14:37.017 --> 00:14:39.755
+thực tế. Đây là cách kiểm tra nhanh nhất
+
+270
+00:14:39.755 --> 00:14:42.780
+để phát hiện điều kiện quá rộng hoặc độ ưu tiên sai thứ tự.
+
+271
+00:14:50.230 --> 00:14:52.605
+Cuối cùng, gắn một preset Unattend vào
+
+272
+00:14:52.605 --> 00:14:56.105
+profile. Mở dropdown Unattend Preset Tag
+
+273
+00:14:56.105 --> 00:14:58.555
+trong trình sửa profile và chọn preset mà
+
+274
+00:14:58.555 --> 00:15:00.392
+máy dùng profile này sẽ được triển khai
+
+275
+00:15:00.392 --> 00:15:03.380
+cùng. Khi máy khớp profile và boot qua
+
+276
+00:15:03.380 --> 00:15:06.118
+mạng, preset đó được áp dụng — nên bạn
+
+277
+00:15:06.118 --> 00:15:07.668
+không cần chọn preset mỗi lần.
+
+278
+00:15:08.505 --> 00:15:10.918
+Thẻ preset cũng hiện ngay trên bảng Profiles.
+
+279
+00:15:16.230 --> 00:15:18.717
+Unattend Generator là nơi tạo preset.
+
+280
+00:15:19.555 --> 00:15:21.480
+Mỗi tab là một nhóm câu trả lời:
+
+281
+00:15:21.655 --> 00:15:24.117
+deployment profile, thông tin cơ bản,
+
+282
+00:15:24.280 --> 00:15:27.517
+ngôn ngữ và khu vực, domain và mạng, driver và
+
+283
+00:15:27.517 --> 00:15:30.055
+gói cài đặt, tài khoản người dùng, OOBE,
+
+284
+00:15:30.243 --> 00:15:32.605
+tweaks, lệnh đăng nhập đầu tiên, scripts,
+
+285
+00:15:32.793 --> 00:15:34.668
+tính năng Windows và cá nhân hoá.
+
+286
+00:15:35.505 --> 00:15:38.305
+Ví dụ, OOBE Behavior ẩn các màn hình riêng
+
+287
+00:15:38.305 --> 00:15:41.493
+tư và màn hình tài khoản trực tuyến, đồng thời đặt vị trí mạng.
+
+288
+00:15:42.330 --> 00:15:45.155
+Bạn luôn có thể mở XML Preview để xem file
+
+289
+00:15:45.155 --> 00:15:47.068
+unattend được sinh ra trước khi lưu hoặc
+
+290
+00:15:47.068 --> 00:15:49.030
+xuất, nên không có gì là hộp đen.
+
+291
+00:15:57.230 --> 00:16:00.430
+Catalog Manager quản lý những gì được cài kèm Windows.
+
+292
+00:16:01.268 --> 00:16:03.667
+Winget Packages duyệt ứng dụng WinGet trực
+
+293
+00:16:03.667 --> 00:16:05.680
+tiếp, có tìm kiếm và tải xuống.
+
+294
+00:16:06.517 --> 00:16:11.068
+CAB và MSU Updates lấy bản vá từ Microsoft Update Catalog.
+
+295
+00:16:11.905 --> 00:16:14.168
+Custom Entries cho phép bạn thêm driver
+
+296
+00:16:14.168 --> 00:16:16.955
+pack, gói CAB hoặc MSU và ứng dụng của
+
+297
+00:16:16.955 --> 00:16:19.668
+riêng mình, kèm đường dẫn và mã SHA-256.
+
+298
+00:16:20.505 --> 00:16:22.467
+Nhờ vậy một máy mới có thể ra khỏi quy
+
+299
+00:16:22.467 --> 00:16:25.330
+trình với đủ ứng dụng và bản vá, không cần cài tay.
+
+300
+00:16:29.230 --> 00:16:31.793
+Tóm lại: điều kiện nhận diện máy, độ ưu
+
+301
+00:16:31.793 --> 00:16:33.893
+tiên quyết định ai thắng, preset và
+
+302
+00:16:33.893 --> 00:16:35.343
+catalog quyết định cài gì.
+
+303
+00:16:36.180 --> 00:16:39.017
+Tập tiếp theo là vận hành: theo dõi, log,
+
+304
+00:16:39.180 --> 00:16:40.542
+báo cáo và sao lưu.
+
+305
+00:16:41.380 --> 00:16:43.392
+Xem thêm tại tekdt chấm org.
+
+306
+00:16:47.230 --> 00:16:49.605
+Khi triển khai nhiều máy, câu hỏi luôn là:
+
+307
+00:16:49.793 --> 00:16:52.242
+máy nào đang tải, máy nào đang cài, máy
+
+308
+00:16:52.242 --> 00:16:55.230
+nào xong? SEZOY trả lời câu đó từ một
+
+309
+00:16:55.230 --> 00:16:57.505
+nơi — và lưu lại toàn bộ lịch sử nữa.
+
+310
+00:17:00.230 --> 00:17:02.355
+Trang Monitor là góc nhìn trực tiếp.
+
+311
+00:17:03.192 --> 00:17:05.730
+Nó có hai tab: Deploying cho máy đang
+
+312
+00:17:05.730 --> 00:17:08.292
+boot, và Deployed cho máy vừa báo về gần
+
+313
+00:17:08.292 --> 00:17:10.892
+đây. Phần đầu trang cho biết đang có bao
+
+314
+00:17:10.892 --> 00:17:14.105
+nhiêu client online và trang tự làm mới bao lâu một lần.
+
+315
+00:17:14.942 --> 00:17:17.630
+Khi không có máy nào kết nối, nó chỉ chờ.
+
+316
+00:17:18.467 --> 00:17:20.455
+Khi triển khai thật, từng client báo
+
+317
+00:17:20.455 --> 00:17:22.930
+trạng thái và tiến độ, kèm các hành động như tắt
+
+318
+00:17:22.930 --> 00:17:25.230
+máy, khởi động lại, hay bắt đầu phiên
+
+319
+00:17:25.230 --> 00:17:27.568
+remote — mỗi hành động đều có bước xác nhận.
+
+320
+00:17:31.230 --> 00:17:32.955
+Với những máy không ở ngay trước mắt,
+
+321
+00:17:33.168 --> 00:17:35.055
+Client Logs lưu lại từng lần boot.
+
+322
+00:17:35.893 --> 00:17:38.180
+Bảng hiển thị địa chỉ MAC, hostname,
+
+323
+00:17:38.355 --> 00:17:41.068
+trạng thái, giai đoạn và lần cuối máy được thấy.
+
+324
+00:17:41.905 --> 00:17:43.767
+Bạn tìm theo tên, hoặc lọc theo
+
+325
+00:17:43.767 --> 00:17:45.855
+trạng thái, profile hay giai đoạn.
+
+326
+00:17:46.692 --> 00:17:48.868
+Rồi mở nút Log trên một máy để đọc log
+
+327
+00:17:48.868 --> 00:17:52.543
+WinPE của nó, từng bước một, kèm tiến độ và thông báo.
+
+328
+00:17:58.230 --> 00:18:00.418
+Khi một đợt triển khai kết thúc, Reports
+
+329
+00:18:00.418 --> 00:18:01.842
+biến lịch sử đó thành tài liệu.
+
+330
+00:18:02.680 --> 00:18:06.642
+Chọn định dạng — CSV, HTML hoặc PDF — và
+
+331
+00:18:06.642 --> 00:18:08.705
+tuỳ chọn thu hẹp theo địa chỉ MAC, khoảng
+
+332
+00:18:08.705 --> 00:18:10.118
+ngày, hay loại sự kiện.
+
+333
+00:18:10.955 --> 00:18:13.280
+SEZOY tạo file ngay lập tức, và file xuất
+
+334
+00:18:13.280 --> 00:18:16.192
+hiện trong danh sách, sẵn sàng để tải về và chia sẻ.
+
+335
+00:18:21.230 --> 00:18:23.617
+Audit Logs trả lời một câu hỏi khác: ai đã
+
+336
+00:18:23.617 --> 00:18:25.393
+thay đổi cái gì, và khi nào.
+
+337
+00:18:26.230 --> 00:18:28.255
+Lọc theo loại sự kiện để xem các thao tác
+
+338
+00:18:28.255 --> 00:18:31.292
+quản trị, như tạo profile hay cấp API key.
+
+339
+00:18:32.130 --> 00:18:34.155
+Hoặc lọc theo địa chỉ MAC để theo dõi toàn
+
+340
+00:18:34.155 --> 00:18:35.405
+bộ lịch sử của một máy.
+
+341
+00:18:36.243 --> 00:18:38.530
+Bạn có thể đổi số dòng mỗi trang, chuyển
+
+342
+00:18:38.530 --> 00:18:40.267
+trang, và xuất phần đang xem.
+
+343
+00:18:45.230 --> 00:18:47.705
+Backup và Restore bảo vệ chính cấu hình:
+
+344
+00:18:47.905 --> 00:18:50.768
+cơ sở dữ liệu, profile, preset và thiết
+
+345
+00:18:50.768 --> 00:18:53.868
+lập. Tab Backup tạo bản sao lưu khi bạn
+
+346
+00:18:53.868 --> 00:18:57.055
+muốn và cho biết cơ sở dữ liệu đã được sao lưu mới nhất hay chưa.
+
+347
+00:18:57.892 --> 00:18:59.780
+Có thể bật sao lưu tự động theo lịch.
+
+348
+00:19:00.618 --> 00:19:03.142
+Tab Restore đưa bản sao lưu trở lại — và
+
+349
+00:19:03.142 --> 00:19:05.243
+cảnh báo rõ rằng khôi phục sẽ ghi đè cơ sở
+
+350
+00:19:05.243 --> 00:19:07.080
+dữ liệu hiện tại trước khi bạn tiếp tục.
+
+351
+00:19:12.230 --> 00:19:14.668
+Để tích hợp, API Keys cấp cho hệ thống
+
+352
+00:19:14.668 --> 00:19:16.455
+khác quyền truy cập có giới hạn mà không
+
+353
+00:19:16.455 --> 00:19:17.942
+cần chia sẻ tài khoản dashboard.
+
+354
+00:19:18.780 --> 00:19:20.780
+Hãy tạo khoá với quyền cần thiết — chỉ
+
+355
+00:19:20.780 --> 00:19:23.368
+đọc, đọc và ghi, hoặc có thêm điều khiển —
+
+356
+00:19:23.530 --> 00:19:24.930
+và tuỳ chọn ngày hết hạn.
+
+357
+00:19:25.767 --> 00:19:29.318
+Bản thân khoá chỉ hiện một lần, nên hãy lưu vào nơi an toàn.
+
+358
+00:19:30.155 --> 00:19:32.668
+Tab Documentation liệt kê mọi endpoint
+
+359
+00:19:32.668 --> 00:19:34.505
+công khai và header dùng để xác thực.
+
+360
+00:19:38.230 --> 00:19:40.467
+Cuối cùng, trang Update cho biết bạn đang
+
+361
+00:19:40.467 --> 00:19:42.180
+chạy phiên bản nào và ở kênh nào.
+
+362
+00:19:43.018 --> 00:19:45.667
+Beta là kênh đang dùng ở đây; Stable hiện
+
+363
+00:19:45.667 --> 00:19:48.892
+đang khoá. Khi có bản mới, bạn có thể tải
+
+364
+00:19:48.892 --> 00:19:51.343
+về và cài đặt, hoặc để SEZOY tự cài sau
+
+365
+00:19:51.343 --> 00:19:54.168
+khi tải xong. Và Changes Log cho biết
+
+366
+00:19:54.168 --> 00:19:56.630
+chính xác điều gì đã thay đổi trong từng phiên bản.
+
+367
+00:20:02.230 --> 00:20:04.367
+Ba thói quen vận hành: theo dõi trực tiếp
+
+368
+00:20:04.367 --> 00:20:06.692
+trong Monitor, truy vết bằng Client Logs,
+
+369
+00:20:06.917 --> 00:20:09.505
+Reports và Audit Logs, và bảo vệ cấu hình
+
+370
+00:20:09.505 --> 00:20:12.480
+bằng sao lưu. Tập tiếp theo: chế độ
+
+371
+00:20:12.480 --> 00:20:15.355
+Internet và tài khoản kỹ thuật trên tekdt chấm org.
+
+372
+00:20:19.240 --> 00:20:21.027
+Nếu máy khách không nằm trong LAN của
+
+373
+00:20:21.027 --> 00:20:23.490
+bạn — ở một chi nhánh khác, tại nhà khách
+
+374
+00:20:23.490 --> 00:20:26.952
+hàng, hay sau NAT — thì network boot thông thường không tới được.
+
+375
+00:20:27.790 --> 00:20:29.952
+Đó là lúc chế độ Internet xuất hiện.
+
+376
+00:20:32.240 --> 00:20:34.840
+Lý do rất thực tế: tường lửa và modem ở
+
+377
+00:20:34.840 --> 00:20:37.590
+khắp nơi đều đã cho phép cổng 80 và 443 đi
+
+378
+00:20:37.590 --> 00:20:41.140
+qua. Vì vậy chế độ Internet cố ý chỉ dùng
+
+379
+00:20:41.140 --> 00:20:44.078
+hai cổng này. Máy khách kết nối ra ngoài
+
+380
+00:20:44.078 --> 00:20:46.078
+tới dịch vụ SaaS tại tekdt chấm org;
+
+381
+00:20:46.253 --> 00:20:48.428
+Server Connector chạy cạnh máy chủ SEZOY
+
+382
+00:20:48.428 --> 00:20:50.852
+của bạn cũng kết nối tới cùng SaaS đó; và
+
+383
+00:20:50.852 --> 00:20:52.578
+connector chuyển tiếp lưu lượng vào các
+
+384
+00:20:52.578 --> 00:20:53.977
+dịch vụ nội bộ qua loopback.
+
+385
+00:20:54.815 --> 00:20:57.615
+Không cần mở thêm cổng inbound nào trên mạng của bạn.
+
+386
+00:21:00.240 --> 00:21:02.828
+Trong Settings, mục SaaS Connection là nơi
+
+387
+00:21:02.828 --> 00:21:05.115
+máy chủ này khai báo địa chỉ SaaS, tenant
+
+388
+00:21:05.115 --> 00:21:07.715
+UUID và tenant token — cùng với công tắc
+
+389
+00:21:07.715 --> 00:21:10.677
+bật kết nối. Ô token không bao giờ hiện
+
+390
+00:21:10.677 --> 00:21:14.290
+lại bí mật đã lưu; nó chỉ cho biết token đã được lưu mã hoá.
+
+391
+00:21:15.128 --> 00:21:17.840
+Hãy coi UUID và token như thông tin mật:
+
+392
+00:21:18.078 --> 00:21:20.902
+chúng thuộc về phần cài đặt, không thuộc về ảnh chụp màn hình.
+
+393
+00:21:24.240 --> 00:21:26.440
+Trước khi dùng tới nó, hãy bấm Test.
+
+394
+00:21:27.278 --> 00:21:29.228
+Máy chủ lab này hiện báo kiểm tra thất
+
+395
+00:21:29.228 --> 00:21:31.603
+bại — kết nối thất bại, token không hợp
+
+396
+00:21:31.603 --> 00:21:33.515
+lệ — và thể hiện trung thực trong bảng
+
+397
+00:21:33.515 --> 00:21:36.452
+trạng thái: đã bật, đã cấu hình, token đã
+
+398
+00:21:36.452 --> 00:21:40.128
+lưu, lỗi gần nhất, và connector chưa chạy trong chế độ LAN.
+
+399
+00:21:40.965 --> 00:21:44.115
+Sửa lại thông tin, kiểm tra lại, rồi bấm Save.
+
+400
+00:21:47.240 --> 00:21:49.678
+Tài khoản kỹ thuật viên nằm tại tekdt chấm
+
+401
+00:21:49.678 --> 00:21:52.403
+org/saas, trung tâm dịch vụ SEZOY.
+
+402
+00:21:53.240 --> 00:21:55.677
+Có hai khu vực: technician — những người
+
+403
+00:21:55.677 --> 00:21:57.940
+cấp boot token cho máy của khách hàng — và
+
+404
+00:21:57.940 --> 00:22:00.328
+provider, tức tenant sở hữu doanh nghiệp
+
+405
+00:22:00.328 --> 00:22:02.040
+và quản lý đội kỹ thuật viên của mình.
+
+406
+00:22:02.878 --> 00:22:05.078
+Cả hai khu dùng chung một CAPTCHA: giải
+
+407
+00:22:05.078 --> 00:22:08.740
+một lần ở trên, rồi đăng nhập hoặc đăng ký ở khu vực nào cũng được.
+
+408
+00:22:12.240 --> 00:22:14.715
+Để đăng ký technician, bạn cần provider
+
+409
+00:22:14.715 --> 00:22:16.728
+code — chính là tenant slug trong đường
+
+410
+00:22:16.728 --> 00:22:18.765
+link nhà cung cấp gửi cho bạn — cùng tên
+
+411
+00:22:18.765 --> 00:22:22.253
+đăng nhập, họ tên, địa chỉ email và mật khẩu nhập hai lần.
+
+412
+00:22:23.090 --> 00:22:24.615
+Tài khoản được kích hoạt ngay.
+
+413
+00:22:25.452 --> 00:22:27.677
+Form điền rất nhanh, nhưng hãy dùng email
+
+414
+00:22:27.677 --> 00:22:29.977
+thật do bạn quản lý: tài khoản này là thứ
+
+415
+00:22:29.977 --> 00:22:31.828
+cấp token cho các máy bạn triển khai.
+
+416
+00:22:36.240 --> 00:22:38.477
+Đây là portal của technician sau khi đăng
+
+417
+00:22:38.477 --> 00:22:39.977
+nhập, bằng tài khoản test.
+
+418
+00:22:40.815 --> 00:22:43.677
+Nó hiển thị tài khoản, quota còn lại — ở
+
+419
+00:22:43.677 --> 00:22:46.215
+đây là 0 trên 20 máy — và các máy đã được
+
+420
+00:22:46.215 --> 00:22:49.415
+cấp. Để trang bị cho một máy mới, bạn thêm
+
+421
+00:22:49.415 --> 00:22:53.515
+nhãn, ví dụ Accounting PC 01, rồi bấm Issue token.
+
+422
+00:22:54.352 --> 00:22:57.952
+Token gắn với đúng máy đó, nên không phải gõ lại mỗi lần boot.
+
+423
+00:23:01.240 --> 00:23:03.678
+Tóm lại: chế độ Internet chỉ đi ra ngoài
+
+424
+00:23:03.678 --> 00:23:06.165
+qua cổng 80 và 443; SaaS cùng với
+
+425
+00:23:06.165 --> 00:23:08.353
+Server Connector chuyển tải lưu lượng; và
+
+426
+00:23:08.353 --> 00:23:10.540
+tài khoản technician cấp một token riêng
+
+427
+00:23:10.540 --> 00:23:12.853
+cho từng máy. Tập tiếp theo:
+
+428
+00:23:13.003 --> 00:23:15.590
+sezoy-creator — công cụ ghi file boot và
+
+429
+00:23:15.590 --> 00:23:16.927
+token lên USB.
+
+430
+00:23:17.765 --> 00:23:19.765
+Xem thêm tại tekdt chấm org.
+
+431
+00:23:23.240 --> 00:23:25.815
+Khi máy ở quá xa để boot qua LAN, bạn cần
+
+432
+00:23:25.815 --> 00:23:28.215
+một vật mang theo: USB có token.
+
+433
+00:23:29.052 --> 00:23:30.978
+Đó là việc của sezoy-creator.
+
+434
+00:23:34.240 --> 00:23:38.328
+sezoy-creator là công cụ mã nguồn mở, chạy cục bộ trên máy bạn.
+
+435
+00:23:39.165 --> 00:23:42.865
+Nó mở một giao diện web nhỏ ở cổng 8765 và
+
+436
+00:23:42.865 --> 00:23:45.140
+hướng dẫn bạn tạo boot media qua bốn bước.
+
+437
+00:23:45.978 --> 00:23:48.103
+Không cần cài đặt phức tạp, và mã nguồn
+
+438
+00:23:48.103 --> 00:23:49.840
+công khai để ai cũng kiểm tra được.
+
+439
+00:23:53.740 --> 00:23:55.952
+Bạn đăng nhập bằng parent token lấy từ
+
+440
+00:23:55.952 --> 00:23:58.103
+tekdt chấm org, hoặc bằng tài khoản
+
+441
+00:23:58.103 --> 00:24:01.228
+kỹ thuật viên. Tuỳ chọn ghi nhớ đăng nhập 30
+
+442
+00:24:01.228 --> 00:24:03.353
+ngày mặc định tắt — chỉ bật trên máy cá
+
+443
+00:24:03.353 --> 00:24:05.828
+nhân, vì nó lưu phiên đăng nhập trên máy đó.
+
+444
+00:24:09.740 --> 00:24:10.990
+Bước một chọn ổ đích.
+
+445
+00:24:11.828 --> 00:24:14.427
+Hãy đọc kỹ tên, dung lượng và nhãn: chọn
+
+446
+00:24:14.427 --> 00:24:16.190
+nhầm ổ hệ thống là mất dữ liệu.
+
+447
+00:24:17.028 --> 00:24:19.015
+Ở đây chúng ta chỉ chọn USB.
+
+448
+00:24:19.853 --> 00:24:22.277
+Creator đánh dấu ổ hệ thống để bạn tránh,
+
+449
+00:24:22.503 --> 00:24:24.503
+nhưng quyết định cuối cùng vẫn là của bạn.
+
+450
+00:24:28.240 --> 00:24:31.365
+Bước hai chọn cách chia ổ: MBR hay GPT,
+
+451
+00:24:31.553 --> 00:24:33.877
+hệ thống file cho vùng dữ liệu, kiến trúc máy
+
+452
+00:24:33.877 --> 00:24:36.365
+đích, và nhãn ổ. Nếu bạn không chắc, hãy
+
+453
+00:24:36.365 --> 00:24:38.890
+theo mặc định — chúng được chọn cho trường hợp phổ biến nhất.
+
+454
+00:24:44.740 --> 00:24:46.102
+Bước ba là xác nhận.
+
+455
+00:24:46.940 --> 00:24:49.615
+Đọc lại toàn bộ: ổ nào, kiểu bảng,
+
+456
+00:24:49.790 --> 00:24:51.265
+hệ thống file, kiến trúc.
+
+457
+00:24:52.103 --> 00:24:54.690
+Tick cả hai ô xác nhận, rồi mới đi tiếp.
+
+458
+00:24:55.527 --> 00:24:58.253
+Sau bước này, dữ liệu trên ổ sẽ bị ghi đè.
+
+459
+00:24:59.090 --> 00:25:01.428
+Với USB không có ô thời gian chờ menu
+
+460
+00:25:01.428 --> 00:25:04.678
+boot — USB tự boot, không cần mục chờ trong firmware.
+
+461
+00:25:08.740 --> 00:25:11.215
+Bước bốn chọn token con cho máy này, rồi
+
+462
+00:25:11.215 --> 00:25:15.140
+bấm Create boot media. Trong lúc chạy, bạn thấy tiến độ và log.
+
+463
+00:25:15.978 --> 00:25:18.840
+Nếu cần dừng, nút Stop vẫn ở đó — nhưng
+
+464
+00:25:18.840 --> 00:25:20.565
+đừng rút USB giữa chừng.
+
+465
+00:25:24.740 --> 00:25:27.202
+Một điểm an toàn quan trọng: trong toàn bộ
+
+466
+00:25:27.202 --> 00:25:29.940
+video này, chúng ta chỉ ghi lên USB.
+
+467
+00:25:30.778 --> 00:25:33.452
+Đĩa gắn trong và ổ hệ thống không bao giờ được chọn.
+
+468
+00:25:34.290 --> 00:25:36.515
+Creator có cơ chế bảo vệ riêng cho ổ
+
+469
+00:25:36.515 --> 00:25:38.527
+hệ thống, nhưng đừng dựa vào đó để thử
+
+470
+00:25:38.527 --> 00:25:40.665
+nghiệm — hãy chọn đúng thiết bị ngay từ đầu.
+
+471
+00:25:44.740 --> 00:25:47.465
+Tóm lại: đăng nhập bằng parent token, đi
+
+472
+00:25:47.465 --> 00:25:49.815
+qua bốn bước, và chọn token con cho đúng
+
+473
+00:25:49.815 --> 00:25:52.802
+máy. Tập tiếp theo sẽ ghép tất cả lại:
+
+474
+00:25:52.990 --> 00:25:55.015
+luồng boot Internet từ đầu đến cuối.
+
+475
+00:25:55.853 --> 00:25:57.865
+Xem thêm tại tekdt chấm org.
+
+476
+00:26:01.340 --> 00:26:03.852
+Với người dùng, máy vẫn chỉ boot và cài.
+
+477
+00:26:04.690 --> 00:26:08.315
+Nhưng ở chế độ Internet, đằng sau là một đường đi dài hơn nhiều.
+
+478
+00:26:12.340 --> 00:26:13.528
+Đây là toàn cảnh.
+
+479
+00:26:14.365 --> 00:26:17.040
+Máy khách mang token, mở kết nối tới SaaS
+
+480
+00:26:17.040 --> 00:26:18.640
+qua 443 hoặc 80.
+
+481
+00:26:19.477 --> 00:26:21.640
+SaaS nối tới Server Connector chạy cạnh
+
+482
+00:26:21.640 --> 00:26:24.703
+SEZOY. Connector chuyển tiếp vào SEZOY
+
+483
+00:26:24.703 --> 00:26:27.165
+trên loopback, và SEZOY phục vụ ổ đĩa qua
+
+484
+00:26:27.165 --> 00:26:29.290
+iSCSI hoặc NBD như trong LAN.
+
+485
+00:26:33.340 --> 00:26:35.590
+Mỗi boot media mang một token con.
+
+486
+00:26:36.428 --> 00:26:38.828
+Khi máy khởi động, nó dùng token đó để
+
+487
+00:26:38.828 --> 00:26:42.178
+xác thực với SaaS. Nếu token bị thu hồi hoặc
+
+488
+00:26:42.178 --> 00:26:44.478
+hết quota, máy sẽ dừng ngay ở bước này —
+
+489
+00:26:44.640 --> 00:26:47.065
+đó là lý do cần theo dõi quota trong portal.
+
+490
+00:26:51.340 --> 00:26:53.903
+Server Connector rất đơn giản: nó là một
+
+491
+00:26:53.903 --> 00:26:55.802
+ống dẫn byte hai chiều giữa SaaS và dịch
+
+492
+00:26:55.802 --> 00:26:59.578
+vụ nội bộ. Nó không hiểu iSCSI hay NBD,
+
+493
+00:26:59.752 --> 00:27:02.115
+không đọc đĩa, không quyết định gì — nên
+
+494
+00:27:02.115 --> 00:27:04.103
+bề mặt tấn công nhỏ và dễ kiểm tra.
+
+495
+00:27:11.340 --> 00:27:13.952
+Một chi tiết quan trọng: WinPE luôn dùng
+
+496
+00:27:13.952 --> 00:27:16.715
+iSCSI, còn Linux ở giai đoạn đầu luôn dùng
+
+497
+00:27:16.715 --> 00:27:19.665
+NBD. Hai đường khác nhau vì hai môi trường
+
+498
+00:27:19.665 --> 00:27:21.802
+tối giản khác nhau — và cả hai đều đi qua
+
+499
+00:27:21.802 --> 00:27:24.678
+cùng một đường hầm ở cổng 443 và 80 như trên.
+
+500
+00:27:33.340 --> 00:27:35.378
+Khi máy không lên, kiểm tra theo đúng thứ
+
+501
+00:27:35.378 --> 00:27:37.878
+tự: token còn hiệu lực không, SaaS có nhận
+
+502
+00:27:37.878 --> 00:27:39.815
+kết nối không, Connector có đang chạy
+
+503
+00:27:39.815 --> 00:27:42.415
+không, và dịch vụ iSCSI hoặc NBD phía
+
+504
+00:27:42.415 --> 00:27:43.690
+SEZOY có phản hồi không.
+
+505
+00:27:44.527 --> 00:27:46.715
+Đi từ ngoài vào trong sẽ nhanh hơn đoán.
+
+506
+00:27:53.340 --> 00:27:56.215
+Và đó là toàn bộ hệ sinh thái: USB cho máy
+
+507
+00:27:56.215 --> 00:27:59.040
+lẻ, Network Boot cho LAN, Internet Boot
+
+508
+00:27:59.040 --> 00:28:01.890
+cho máy ở xa, với Creator tạo media và
+
+509
+00:28:01.890 --> 00:28:03.140
+Connector nối đường về.
+
+510
+00:28:03.978 --> 00:28:05.415
+Cảm ơn bạn đã theo dõi.
+
+511
+00:28:06.252 --> 00:28:08.090
+Bắt đầu tại tekdt chấm org.

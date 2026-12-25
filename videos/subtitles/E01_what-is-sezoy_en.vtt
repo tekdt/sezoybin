@@ -1,0 +1,129 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.850
+Installing Windows once is easy.
+
+2
+00:00:02.212 --> 00:00:05.600
+Doing it ten times, on ten different machines, is not.
+
+3
+00:00:09.600 --> 00:00:12.663
+This is SEZOY. A Windows application that turns
+
+4
+00:00:12.675 --> 00:00:15.338
+your PC into a deployment server and management
+
+5
+00:00:15.350 --> 00:00:17.512
+console — no USB per machine.
+
+6
+00:00:23.100 --> 00:00:24.325
+There are three paths.
+
+7
+00:00:24.688 --> 00:00:26.975
+USB for a few standalone machines.
+
+8
+00:00:27.338 --> 00:00:30.862
+Network Boot for the whole LAN over PXE, iPXE or
+
+9
+00:00:30.925 --> 00:00:35.488
+HTTP, on ports 6824 and 5893.
+
+10
+00:00:35.850 --> 00:00:39.038
+And Internet Boot for remote machines over HTTPS
+
+11
+00:00:39.050 --> 00:00:43.438
+443 or HTTP 80 through SaaS and the Server Connector.
+
+12
+00:00:49.600 --> 00:00:52.987
+The workflow is three steps: device, ISO and
+
+13
+00:00:53.000 --> 00:00:54.737
+deployment mode, then Create.
+
+14
+00:00:55.100 --> 00:00:58.062
+On Network Boot, SEZOY matches a profile to each
+
+15
+00:00:58.075 --> 00:01:02.100
+machine — vendor, model, RAM, disk, network card
+
+16
+00:01:02.488 --> 00:01:05.500
+— so every client gets the right configuration automatically.
+
+17
+00:01:12.100 --> 00:01:14.788
+The depth is under the hood: unattended presets,
+
+18
+00:01:15.062 --> 00:01:17.737
+WinGet apps, hardware-matched drivers; live
+
+19
+00:01:17.750 --> 00:01:19.588
+client monitoring with remote control;
+
+20
+00:01:19.912 --> 00:01:22.412
+multi-distro Linux and hardware diagnostics;
+
+21
+00:01:22.637 --> 00:01:25.000
+plus logs, reports and backups.
+
+22
+00:01:29.100 --> 00:01:31.013
+SEZOY is part of an ecosystem.
+
+23
+00:01:31.375 --> 00:01:33.475
+On the LAN, it is your deployment server.
+
+24
+00:01:33.838 --> 00:01:36.175
+Over the Internet, a technician account on
+
+25
+00:01:36.188 --> 00:01:39.825
+tekdt.org manages tokens, and clients connect
+
+26
+00:01:39.838 --> 00:01:42.425
+through the Client Connector. And sezoy-creator
+
+27
+00:01:42.700 --> 00:01:45.425
+— an open-source tool — builds the USB or boot
+
+28
+00:01:45.438 --> 00:01:47.500
+disk that carries a token for each machine.
+
+29
+00:01:53.100 --> 00:01:56.337
+In short: one dashboard, three deployment paths,
+
+30
+00:01:56.550 --> 00:01:58.025
+and an ecosystem behind it.
+
+31
+00:01:58.388 --> 00:02:01.000
+Next, we install and run SEZOY for the first
+
+32
+00:02:01.012 --> 00:02:03.113
+time. Learn more at tekdt dot org.

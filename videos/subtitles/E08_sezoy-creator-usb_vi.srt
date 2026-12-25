@@ -1,0 +1,179 @@
+﻿1
+00:00:00,100 --> 00:00:02,675
+Khi máy ở quá xa để boot qua LAN, bạn cần
+
+2
+00:00:02,675 --> 00:00:05,075
+một vật mang theo: USB có token.
+
+3
+00:00:05,912 --> 00:00:07,838
+Đó là việc của sezoy-creator.
+
+4
+00:00:11,100 --> 00:00:15,188
+sezoy-creator là công cụ mã nguồn mở, chạy cục bộ trên máy bạn.
+
+5
+00:00:16,025 --> 00:00:19,725
+Nó mở một giao diện web nhỏ ở cổng 8765 và
+
+6
+00:00:19,725 --> 00:00:22,000
+hướng dẫn bạn tạo boot media qua bốn bước.
+
+7
+00:00:22,838 --> 00:00:24,963
+Không cần cài đặt phức tạp, và mã nguồn
+
+8
+00:00:24,963 --> 00:00:26,700
+công khai để ai cũng kiểm tra được.
+
+9
+00:00:30,600 --> 00:00:32,812
+Bạn đăng nhập bằng parent token lấy từ
+
+10
+00:00:32,812 --> 00:00:34,963
+tekdt chấm org, hoặc bằng tài khoản
+
+11
+00:00:34,963 --> 00:00:38,088
+kỹ thuật viên. Tuỳ chọn ghi nhớ đăng nhập 30
+
+12
+00:00:38,088 --> 00:00:40,213
+ngày mặc định tắt — chỉ bật trên máy cá
+
+13
+00:00:40,213 --> 00:00:42,688
+nhân, vì nó lưu phiên đăng nhập trên máy đó.
+
+14
+00:00:46,600 --> 00:00:47,850
+Bước một chọn ổ đích.
+
+15
+00:00:48,688 --> 00:00:51,287
+Hãy đọc kỹ tên, dung lượng và nhãn: chọn
+
+16
+00:00:51,287 --> 00:00:53,050
+nhầm ổ hệ thống là mất dữ liệu.
+
+17
+00:00:53,888 --> 00:00:55,875
+Ở đây chúng ta chỉ chọn USB.
+
+18
+00:00:56,713 --> 00:00:59,137
+Creator đánh dấu ổ hệ thống để bạn tránh,
+
+19
+00:00:59,363 --> 00:01:01,363
+nhưng quyết định cuối cùng vẫn là của bạn.
+
+20
+00:01:05,100 --> 00:01:08,225
+Bước hai chọn cách chia ổ: MBR hay GPT,
+
+21
+00:01:08,413 --> 00:01:10,737
+hệ thống file cho vùng dữ liệu, kiến trúc máy
+
+22
+00:01:10,737 --> 00:01:13,225
+đích, và nhãn ổ. Nếu bạn không chắc, hãy
+
+23
+00:01:13,225 --> 00:01:15,750
+theo mặc định — chúng được chọn cho trường hợp phổ biến nhất.
+
+24
+00:01:21,600 --> 00:01:22,962
+Bước ba là xác nhận.
+
+25
+00:01:23,800 --> 00:01:26,475
+Đọc lại toàn bộ: ổ nào, kiểu bảng,
+
+26
+00:01:26,650 --> 00:01:28,125
+hệ thống file, kiến trúc.
+
+27
+00:01:28,963 --> 00:01:31,550
+Tick cả hai ô xác nhận, rồi mới đi tiếp.
+
+28
+00:01:32,387 --> 00:01:35,113
+Sau bước này, dữ liệu trên ổ sẽ bị ghi đè.
+
+29
+00:01:35,950 --> 00:01:38,288
+Với USB không có ô thời gian chờ menu
+
+30
+00:01:38,288 --> 00:01:41,538
+boot — USB tự boot, không cần mục chờ trong firmware.
+
+31
+00:01:45,600 --> 00:01:48,075
+Bước bốn chọn token con cho máy này, rồi
+
+32
+00:01:48,075 --> 00:01:52,000
+bấm Create boot media. Trong lúc chạy, bạn thấy tiến độ và log.
+
+33
+00:01:52,838 --> 00:01:55,700
+Nếu cần dừng, nút Stop vẫn ở đó — nhưng
+
+34
+00:01:55,700 --> 00:01:57,425
+đừng rút USB giữa chừng.
+
+35
+00:02:01,600 --> 00:02:04,062
+Một điểm an toàn quan trọng: trong toàn bộ
+
+36
+00:02:04,062 --> 00:02:06,800
+video này, chúng ta chỉ ghi lên USB.
+
+37
+00:02:07,638 --> 00:02:10,312
+Đĩa gắn trong và ổ hệ thống không bao giờ được chọn.
+
+38
+00:02:11,150 --> 00:02:13,375
+Creator có cơ chế bảo vệ riêng cho ổ
+
+39
+00:02:13,375 --> 00:02:15,387
+hệ thống, nhưng đừng dựa vào đó để thử
+
+40
+00:02:15,387 --> 00:02:17,525
+nghiệm — hãy chọn đúng thiết bị ngay từ đầu.
+
+41
+00:02:21,600 --> 00:02:24,325
+Tóm lại: đăng nhập bằng parent token, đi
+
+42
+00:02:24,325 --> 00:02:26,675
+qua bốn bước, và chọn token con cho đúng
+
+43
+00:02:26,675 --> 00:02:29,662
+máy. Tập tiếp theo sẽ ghép tất cả lại:
+
+44
+00:02:29,850 --> 00:02:31,875
+luồng boot Internet từ đầu đến cuối.
+
+45
+00:02:32,713 --> 00:02:34,725
+Xem thêm tại tekdt chấm org.

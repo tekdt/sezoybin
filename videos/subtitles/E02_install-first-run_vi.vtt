@@ -1,0 +1,273 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:01.950
+Trước khi bắt đầu, hãy kiểm tra các điều
+
+2
+00:00:01.950 --> 00:00:05.037
+kiện cơ bản: một máy Windows 64-bit, quyền
+
+3
+00:00:05.037 --> 00:00:07.037
+quản trị viên, đủ dung lượng đĩa cho các
+
+4
+00:00:07.037 --> 00:00:09.537
+file ISO, và card mạng cùng LAN hoặc cùng
+
+5
+00:00:09.537 --> 00:00:10.775
+Layer 2 với máy khách.
+
+6
+00:00:12.100 --> 00:00:14.388
+Cài SEZOY như một ứng dụng Windows thông
+
+7
+00:00:14.388 --> 00:00:17.475
+thường. Khi SEZOY chạy, mở trình duyệt tới
+
+8
+00:00:17.475 --> 00:00:20.750
+localhost cổng 5893 và đăng nhập bằng mật
+
+9
+00:00:20.750 --> 00:00:23.900
+khẩu cục bộ. Giao diện quản trị sẽ mở ra
+
+10
+00:00:23.900 --> 00:00:27.050
+ngay sau đó. Ở lần chạy đầu, trang Home
+
+11
+00:00:27.050 --> 00:00:29.600
+hướng dẫn ba bước: chọn thiết bị, chọn
+
+12
+00:00:29.600 --> 00:00:30.988
+ISO, và hoàn tất.
+
+13
+00:00:31.825 --> 00:00:33.988
+Bạn có thể đổi mật khẩu sau trong Settings.
+
+14
+00:00:37.100 --> 00:00:38.837
+Home là trung tâm điều khiển.
+
+15
+00:00:39.675 --> 00:00:42.125
+Phía trên là ba bước triển khai: Device,
+
+16
+00:00:42.312 --> 00:00:44.550
+ISO và Complete, cùng nút Create.
+
+17
+00:00:45.387 --> 00:00:47.562
+Bên dưới là bốn lối tắt: Dashboard để
+
+18
+00:00:47.562 --> 00:00:50.300
+quản lý profile và máy khách, Monitor để xem
+
+19
+00:00:50.300 --> 00:00:52.375
+trạng thái trực tiếp, thư viện ISO để
+
+20
+00:00:52.375 --> 00:00:54.238
+quản lý ảnh boot, và Settings.
+
+21
+00:00:55.075 --> 00:00:56.738
+Góc trên bên phải hiển thị trạng thái
+
+22
+00:00:56.738 --> 00:00:58.837
+Boot Server — xanh với dòng Boot Server
+
+23
+00:00:58.837 --> 00:01:01.225
+Active khi máy chủ đang chạy — cùng nút
+
+24
+00:01:01.225 --> 00:01:02.488
+đóng ứng dụng và đăng xuất.
+
+25
+00:01:07.100 --> 00:01:08.887
+Dashboard cho bạn sức khỏe hệ thống ngay
+
+26
+00:01:08.887 --> 00:01:11.237
+lập tức: tổng số máy khách, tác vụ đang
+
+27
+00:01:11.237 --> 00:01:13.112
+chạy, trạng thái dịch vụ và tài nguyên
+
+28
+00:01:13.112 --> 00:01:15.713
+máy chủ như CPU, RAM và bộ nhớ.
+
+29
+00:01:16.550 --> 00:01:18.838
+Thanh bên đưa bạn đi xa hơn: Profiles cho
+
+30
+00:01:18.838 --> 00:01:20.863
+quy tắc triển khai, nhật ký máy khách,
+
+31
+00:01:21.088 --> 00:01:24.350
+báo cáo, nhật ký kiểm toán, Unattend Generator
+
+32
+00:01:24.350 --> 00:01:25.750
+và Catalog Manager.
+
+33
+00:01:26.587 --> 00:01:28.950
+Bên dưới, bảng profile triển khai hiển thị
+
+34
+00:01:28.950 --> 00:01:31.975
+độ ưu tiên, preset và điều kiện của từng profile.
+
+35
+00:01:38.100 --> 00:01:40.100
+Settings chứa phần cấu hình còn lại.
+
+36
+00:01:40.938 --> 00:01:42.775
+Đổi ngôn ngữ giao diện giữa tiếng Việt,
+
+37
+00:01:42.975 --> 00:01:44.862
+English, tiếng Trung và tiếng Nhật.
+
+38
+00:01:45.700 --> 00:01:47.425
+Chọn giao diện sáng hoặc tối.
+
+39
+00:01:48.262 --> 00:01:50.975
+Đổi mật khẩu quản trị, và tạo API key cho
+
+40
+00:01:50.975 --> 00:01:52.975
+tích hợp — key chỉ hiển thị một lần khi
+
+41
+00:01:52.975 --> 00:01:55.438
+tạo, nên hãy sao chép và lưu an toàn.
+
+42
+00:01:56.275 --> 00:02:00.312
+Tab Documentation liệt kê các endpoint API cho key của bạn.
+
+43
+00:02:01.150 --> 00:02:03.512
+Dán key vào ô để thử gửi yêu cầu trong tab
+
+44
+00:02:03.512 --> 00:02:05.438
+trình duyệt — key không được lưu lại.
+
+45
+00:02:10.100 --> 00:02:12.388
+SEZOY cũng quản lý các gói driver cần
+
+46
+00:02:12.388 --> 00:02:14.812
+thiết để nhận diện ổ đĩa, Wi-Fi và
+
+47
+00:02:14.812 --> 00:02:16.425
+phần cứng trong quá trình triển khai.
+
+48
+00:02:17.263 --> 00:02:21.000
+Chúng gồm lưu trữ, mạng, Wi-Fi, Bluetooth,
+
+49
+00:02:21.175 --> 00:02:22.463
+chipset và âm thanh.
+
+50
+00:02:23.300 --> 00:02:24.838
+Mỗi gói hiển thị dung lượng và
+
+51
+00:02:24.838 --> 00:02:28.587
+trạng thái — gói đã tải có nhãn xanh, các gói còn lại đang chờ.
+
+52
+00:02:29.425 --> 00:02:31.925
+Trong Update, hãy kiểm tra kênh Beta xem
+
+53
+00:02:31.925 --> 00:02:34.113
+có phiên bản mới, rồi tải và cài đặt.
+
+54
+00:02:34.950 --> 00:02:37.000
+About hiển thị fingerprint thiết bị dùng
+
+55
+00:02:37.000 --> 00:02:39.062
+khi nâng cấp giấy phép, còn Changes Log
+
+56
+00:02:39.062 --> 00:02:41.312
+ghi lại những gì đã thay đổi trong mỗi phiên bản.
+
+57
+00:02:43.100 --> 00:02:45.000
+Sau khi cài xong, hãy đi qua danh sách
+
+58
+00:02:45.000 --> 00:02:47.800
+này: trong Settings, kiểm tra chế độ DHCP
+
+59
+00:02:47.800 --> 00:02:50.225
+cho mạng của bạn; thêm ISO vào thư viện;
+
+60
+00:02:50.412 --> 00:02:52.575
+tạo profile hoặc preset để mỗi máy nhận
+
+61
+00:02:52.575 --> 00:02:54.775
+đúng cấu hình; rồi chọn USB hay
+
+62
+00:02:54.775 --> 00:02:56.162
+Network Boot từ trang Home.
+
+63
+00:02:57.000 --> 00:02:59.587
+Bạn có thể đổi mật khẩu và xem lại API key
+
+64
+00:02:59.587 --> 00:03:01.163
+trong Settings bất cứ lúc nào.
+
+65
+00:03:02.000 --> 00:03:04.525
+Khi có phiên bản mới, Update sẽ lo việc
+
+66
+00:03:04.525 --> 00:03:07.400
+cập nhật. Tập tiếp theo sẽ đi sâu vào phần
+
+67
+00:03:07.400 --> 00:03:08.625
+mạng và DHCP.
+
+68
+00:03:09.462 --> 00:03:12.900
+Hẹn gặp bạn ở đó — và ghé tekdt chấm org để biết thêm.
