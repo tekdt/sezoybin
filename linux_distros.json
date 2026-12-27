@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-20T03:36:17Z",
+  "updated_utc": "2026-12-27T04:10:50Z",
   "source_repo": "https://github.com/tekdt/sezoybin",
   "note": "Data file for the SEZOY 'Linux Distro' download tab. SEZOY downloads urls[0] first and falls through to the next URL on failure. Run update_linux_distros.py to refresh automatically.",
   "distros": [
@@ -232,6 +232,24 @@
           "name": "Installer (full offline)",
           "versions": [
             {
+              "version": "2026.4",
+              "arch": "amd64",
+              "iso": "kali-linux-2026.4-installer-amd64.iso",
+              "urls": [
+                "https://cdimage.kali.org/current/kali-linux-2026.4-installer-amd64.iso"
+              ],
+              "sha256": "d5adef136e9d94ab207dd4d12418907b839692ceb759516cd2eeb65bef7da56e"
+            },
+            {
+              "version": "2026.4",
+              "arch": "arm64",
+              "iso": "kali-linux-2026.4-installer-arm64.iso",
+              "urls": [
+                "https://cdimage.kali.org/current/kali-linux-2026.4-installer-arm64.iso"
+              ],
+              "sha256": "5a3119d57adec751e2ab017983ad1fa924e5369339ac20012d78665d81a67ddc"
+            },
+            {
               "version": "2026.3",
               "arch": "amd64",
               "iso": "kali-linux-2026.3-installer-amd64.iso",
@@ -274,6 +292,24 @@
           "name": "NetInstaller (small)",
           "versions": [
             {
+              "version": "2026.4",
+              "arch": "amd64",
+              "iso": "kali-linux-2026.4-installer-netinst-amd64.iso",
+              "urls": [
+                "https://cdimage.kali.org/current/kali-linux-2026.4-installer-netinst-amd64.iso"
+              ],
+              "sha256": "8ea71439566a95a8eee88ee169ecef7e2b570c96d9298ee49a891c5256980006"
+            },
+            {
+              "version": "2026.4",
+              "arch": "arm64",
+              "iso": "kali-linux-2026.4-installer-netinst-arm64.iso",
+              "urls": [
+                "https://cdimage.kali.org/current/kali-linux-2026.4-installer-netinst-arm64.iso"
+              ],
+              "sha256": "7093eb60074304067c3e50a0b44dfea146970846b055355d9ed3348d7c266eda"
+            },
+            {
               "version": "2026.3",
               "arch": "amd64",
               "iso": "kali-linux-2026.3-installer-netinst-amd64.iso",
@@ -315,6 +351,24 @@
           "id": "live",
           "name": "Live (try without installing)",
           "versions": [
+            {
+              "version": "2026.4",
+              "arch": "amd64",
+              "iso": "kali-linux-2026.4-live-amd64.iso",
+              "urls": [
+                "https://cdimage.kali.org/current/kali-linux-2026.4-live-amd64.iso"
+              ],
+              "sha256": "4e0eaf7b2db2a4c229a4e1c67a4e8883374c596a5646fb013b2d776a50923600"
+            },
+            {
+              "version": "2026.4",
+              "arch": "arm64",
+              "iso": "kali-linux-2026.4-live-arm64.iso",
+              "urls": [
+                "https://cdimage.kali.org/current/kali-linux-2026.4-live-arm64.iso"
+              ],
+              "sha256": "2056cc27d995ea16cd9ce8924f6c5282ed2db117c267fb866eb8b6233bb6ec2b"
+            },
             {
               "version": "2026.3",
               "arch": "amd64",
@@ -408,6 +462,16 @@
           "name": "Cinnamon (flagship)",
           "versions": [
             {
+              "version": "27",
+              "arch": "amd64",
+              "iso": "linuxmint-27-cinnamon-64bit.iso",
+              "urls": [
+                "https://mirrors.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso",
+                "https://mirror.clarkson.edu/linuxmint-images/stable/27/linuxmint-27-cinnamon-64bit.iso"
+              ],
+              "sha256": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec"
+            },
+            {
               "version": "22.3",
               "arch": "amd64",
               "iso": "linuxmint-22.3-cinnamon-64bit.iso",
@@ -424,6 +488,16 @@
           "name": "MATE (classic desktop)",
           "versions": [
             {
+              "version": "27",
+              "arch": "amd64",
+              "iso": "linuxmint-27-mate-64bit.iso",
+              "urls": [
+                "https://mirrors.kernel.org/linuxmint/stable/27/linuxmint-27-mate-64bit.iso",
+                "https://mirror.clarkson.edu/linuxmint-images/stable/27/linuxmint-27-mate-64bit.iso"
+              ],
+              "sha256": "0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18"
+            },
+            {
               "version": "22.3",
               "arch": "amd64",
               "iso": "linuxmint-22.3-mate-64bit.iso",
@@ -439,6 +513,16 @@
           "id": "xfce",
           "name": "Xfce (lightweight)",
           "versions": [
+            {
+              "version": "27",
+              "arch": "amd64",
+              "iso": "linuxmint-27-xfce-64bit.iso",
+              "urls": [
+                "https://mirrors.kernel.org/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso",
+                "https://mirror.clarkson.edu/linuxmint-images/stable/27/linuxmint-27-xfce-64bit.iso"
+              ],
+              "sha256": "fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25"
+            },
             {
               "version": "22.3",
               "arch": "amd64",
@@ -620,6 +704,15 @@
           "name": "DVD snapshot",
           "versions": [
             {
+              "version": "20261225",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261225-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261225-Media.iso"
+              ],
+              "sha256": "730ba0ae2b847458d0990a5ed18e86d6f12c09382bac80f625d31d3536e82994"
+            },
+            {
               "version": "20261218",
               "arch": "x86_64",
               "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso",
@@ -636,15 +729,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso"
               ],
               "sha256": "231a92dcbe4bf78bd4c0528c77d1532489b06fd80560c3541b9c7e5761a4a153"
-            },
-            {
-              "version": "20261204",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso"
-              ],
-              "sha256": "3a4061c2a9be7fcd0d3600ea0501e13e576dabf4d49fa42ff6c0660c9e94f90f"
             }
           ]
         },
@@ -652,6 +736,15 @@
           "id": "net",
           "name": "Net installer snapshot",
           "versions": [
+            {
+              "version": "20261225",
+              "arch": "x86_64",
+              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261225-Media.iso",
+              "urls": [
+                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261225-Media.iso"
+              ],
+              "sha256": "74e1a8cfad80ae44a199884446ed7bcade53611a78eff3194e3d3512766e25ba"
+            },
             {
               "version": "20261218",
               "arch": "x86_64",
@@ -669,15 +762,6 @@
                 "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261210-Media.iso"
               ],
               "sha256": "2cc6b1ba8698f5562a01bf0d9aa54f8933a685ea56bece4711e40ea7acfd1f9b"
-            },
-            {
-              "version": "20261204",
-              "arch": "x86_64",
-              "iso": "openSUSE-Tumbleweed-NET-x86_64-Snapshot20261204-Media.iso",
-              "urls": [
-                "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Snapshot20261204-Media.iso"
-              ],
-              "sha256": "1e4f8fd590308fd693ec896ad09dc85f4d200941af307f8cd5fe069d7c06df9c"
             }
           ]
         }
@@ -1017,6 +1101,16 @@
           "name": "Xfce (flagship)",
           "versions": [
             {
+              "version": "25.4",
+              "arch": "amd64",
+              "iso": "MX-25.4_Xfce_x64.iso",
+              "urls": [
+                "https://mirror.math.princeton.edu/pub/mxlinux-iso/MX/Final/Xfce/MX-25.4_Xfce_x64.iso",
+                "https://downloads.sourceforge.net/project/mx-linux/MX/Final/Xfce/MX-25.4_Xfce_x64.iso"
+              ],
+              "sha256": "578e63acfdc1a4bea1499bdc5188039a8fd7c9fc088c28cad72f26a9b142561f"
+            },
+            {
               "version": "25.3",
               "arch": "amd64",
               "iso": "MX-25.3_Xfce_x64.iso",
@@ -1033,6 +1127,16 @@
           "name": "KDE Plasma",
           "versions": [
             {
+              "version": "25.4",
+              "arch": "amd64",
+              "iso": "MX-25.4_KDE_x64.iso",
+              "urls": [
+                "https://mirror.math.princeton.edu/pub/mxlinux-iso/MX/Final/KDE/MX-25.4_KDE_x64.iso",
+                "https://downloads.sourceforge.net/project/mx-linux/MX/Final/KDE/MX-25.4_KDE_x64.iso"
+              ],
+              "sha256": "60e54daf045fe9eaba0a1c0a3043da6b40600fe27214bae334e016afb2cd20f8"
+            },
+            {
               "version": "25.3",
               "arch": "amd64",
               "iso": "MX-25.3_KDE_x64.iso",
@@ -1048,6 +1152,16 @@
           "id": "fluxbox",
           "name": "Fluxbox (lightweight)",
           "versions": [
+            {
+              "version": "25.4",
+              "arch": "amd64",
+              "iso": "MX-25.4_fluxbox_x64.iso",
+              "urls": [
+                "https://mirror.math.princeton.edu/pub/mxlinux-iso/MX/Final/Fluxbox/MX-25.4_fluxbox_x64.iso",
+                "https://downloads.sourceforge.net/project/mx-linux/MX/Final/Fluxbox/MX-25.4_fluxbox_x64.iso"
+              ],
+              "sha256": "b821faec1cbdd2211e3a9aed1824a1902f68e665bff8bfc5607f9095907a1ea4"
+            },
             {
               "version": "25.3",
               "arch": "amd64",
@@ -1126,6 +1240,15 @@
           "name": "Dr460nized (KDE gaming)",
           "versions": [
             {
+              "version": "261227",
+              "arch": "x86_64",
+              "iso": "garuda-dr460nized-linux-garuda-261227.iso",
+              "urls": [
+                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261227/garuda-dr460nized-linux-garuda-261227.iso"
+              ],
+              "sha256": "03c621b11d2741f73c7457c9c7280612f8f584d2ad6b158d201221987184246c"
+            },
+            {
               "version": "261220",
               "arch": "x86_64",
               "iso": "garuda-dr460nized-linux-garuda-261220.iso",
@@ -1133,15 +1256,6 @@
                 "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261220/garuda-dr460nized-linux-garuda-261220.iso"
               ],
               "sha256": "20afae7b3ea96b0370ce52d23143433f41d2f14a8bb0721aa07b3fffbd2aa719"
-            },
-            {
-              "version": "261213",
-              "arch": "x86_64",
-              "iso": "garuda-dr460nized-linux-garuda-261213.iso",
-              "urls": [
-                "https://iso.builds.garudalinux.org/iso/garuda/dr460nized/261213/garuda-dr460nized-linux-garuda-261213.iso"
-              ],
-              "sha256": "2ca5d5155b5681c45ee478428908e52d361d7c3486c6eaac2290da989ad9ec96"
             }
           ]
         },
@@ -1286,19 +1400,19 @@
           "name": "Base (OpenRC)",
           "versions": [
             {
+              "version": "20261225",
+              "arch": "amd64",
+              "iso": "artix-base-openrc-20261225-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-base-openrc-20261225-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261214",
               "arch": "amd64",
               "iso": "artix-base-openrc-20261214-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-base-openrc-20261214-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261205",
-              "arch": "amd64",
-              "iso": "artix-base-openrc-20261205-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-base-openrc-20261205-x86_64.iso"
               ]
             }
           ]
@@ -1308,19 +1422,19 @@
           "name": "Cinnamon (OpenRC)",
           "versions": [
             {
+              "version": "20261225",
+              "arch": "amd64",
+              "iso": "artix-cinnamon-openrc-20261225-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261225-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261214",
               "arch": "amd64",
               "iso": "artix-cinnamon-openrc-20261214-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261214-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261202",
-              "arch": "amd64",
-              "iso": "artix-cinnamon-openrc-20261202-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-cinnamon-openrc-20261202-x86_64.iso"
               ]
             }
           ]
@@ -1330,19 +1444,19 @@
           "name": "MATE (OpenRC)",
           "versions": [
             {
+              "version": "20261226",
+              "arch": "amd64",
+              "iso": "artix-mate-openrc-20261226-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-mate-openrc-20261226-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261214",
               "arch": "amd64",
               "iso": "artix-mate-openrc-20261214-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-mate-openrc-20261214-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261202",
-              "arch": "amd64",
-              "iso": "artix-mate-openrc-20261202-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-mate-openrc-20261202-x86_64.iso"
               ]
             }
           ]
@@ -1352,19 +1466,19 @@
           "name": "Plasma (OpenRC)",
           "versions": [
             {
+              "version": "20261226",
+              "arch": "amd64",
+              "iso": "artix-plasma-openrc-20261226-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-plasma-openrc-20261226-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261214",
               "arch": "amd64",
               "iso": "artix-plasma-openrc-20261214-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-plasma-openrc-20261214-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261202",
-              "arch": "amd64",
-              "iso": "artix-plasma-openrc-20261202-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-plasma-openrc-20261202-x86_64.iso"
               ]
             }
           ]
@@ -1374,19 +1488,19 @@
           "name": "Xfce (OpenRC)",
           "versions": [
             {
+              "version": "20261226",
+              "arch": "amd64",
+              "iso": "artix-xfce-openrc-20261226-x86_64.iso",
+              "urls": [
+                "https://download.artixlinux.org/iso/artix-xfce-openrc-20261226-x86_64.iso"
+              ]
+            },
+            {
               "version": "20261214",
               "arch": "amd64",
               "iso": "artix-xfce-openrc-20261214-x86_64.iso",
               "urls": [
                 "https://download.artixlinux.org/iso/artix-xfce-openrc-20261214-x86_64.iso"
-              ]
-            },
-            {
-              "version": "20261202",
-              "arch": "amd64",
-              "iso": "artix-xfce-openrc-20261202-x86_64.iso",
-              "urls": [
-                "https://download.artixlinux.org/iso/artix-xfce-openrc-20261202-x86_64.iso"
               ]
             }
           ]
@@ -3212,10 +3326,12 @@
             {
               "version": "6.11",
               "arch": "amd64",
-              "iso": "stable/q4os-6.11-x64.r1.iso",
-              "size": 1855488000,
-              "sha256": "e29032193ac73f97184e520935ce6af24dbb2cd3bbf813fe25d4c33b89775463",
+              "iso": "stable/q4os-6.11-x64.r2.iso",
+              "size": 1847296000,
+              "sha256": "b2bfb7dcc51be15526a1b0d62ac1e448ffd78fcad93e954d9a758115f2c5fef0",
               "urls": [
+                "https://downloads.sourceforge.net/project/q4os/stable/q4os-6.11-x64.r2.iso",
+                "https://sourceforge.net/projects/q4os/files/stable/q4os-6.11-x64.r2.iso/download",
                 "https://downloads.sourceforge.net/project/q4os/stable/q4os-6.11-x64.r1.iso",
                 "https://sourceforge.net/projects/q4os/files/stable/q4os-6.11-x64.r1.iso/download"
               ]
@@ -3594,13 +3710,13 @@
           "name": "Minimal Installation CD",
           "versions": [
             {
-              "version": "20261217T134558Z",
+              "version": "20261220T170102Z",
               "arch": "amd64",
-              "iso": "install-amd64-minimal-20261217T134558Z.iso",
+              "iso": "install-amd64-minimal-20261220T170102Z.iso",
               "urls": [
-                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso"
+                "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso"
               ],
-              "sha256": "c785ee6454deaa93165499bd65b18a3f78c73ae0b1ffa85782174102db071ca1"
+              "sha256": "6bef4fe43d80b0c05db6c120553fdb3a2e7e92814a95b53454544bfe19b01ab1"
             }
           ]
         }
